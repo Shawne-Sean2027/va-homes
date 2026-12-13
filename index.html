@@ -1612,9 +1612,7 @@ a.title{text-decoration:none;color:#1a365d;font-weight:600;font-size:17px;} a.ti
       const wl = getWL();
       const items = Object.values(wl);
       if (!items.length) { alert('Tap "Save" on a few houses first to build your Watchlist!'); return; }
-      const text = 'Our Top VA Home Picks:
-' + items.map((x, i) => (i+1) + '. ' + x.title + ' (' + x.price + ')').join('
-');
+      const text = 'Our Top VA Home Picks:\\n' + items.map((x, i) => (i+1) + '. ' + x.title + ' (' + x.price + ')').join('\\n');
       const ta = document.createElement('textarea');
       ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
       document.body.appendChild(ta); ta.select();
