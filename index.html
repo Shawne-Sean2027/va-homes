@@ -31,7 +31,7 @@ a.title{text-decoration:none;color:#1a365d;font-weight:600;font-size:17px;} a.ti
 <button class='tab' onclick="filterSt('MO', this)">Missouri (MO)</button>
 <button class='tab' onclick="filterSt('FENCE', this)">&#128021; Fenced Yard</button>
 <button class='tab' id='wlTab' onclick="filterSt('WATCH', this)">&#9733; Watchlist (0)</button>
-<button class='tab' style='background:#fef3c7;color:#92400e;border-color:#f59e0b;' onclick="shareWatchlist()">Copy Watchlist to Text</button>
+<button class='tab' style='background:#fef3c7;color:#92400e;border-color:#f59e0b;' onclick="shareWatchlist()">Share Watchlist Link</button>
 </div>
 <h3>New Matches Today (0)</h3>
 <p>None in this section today.</p>
@@ -792,19 +792,58 @@ a.title{text-decoration:none;color:#1a365d;font-weight:600;font-size:17px;} a.ti
         if (currentFilter === 'WATCH') { c.style.display = wl[u] ? 'flex' : 'none'; }
       });
     }
+    function importWLFromUrl(){
+      try {
+        const params = new URLSearchParams(window.location.search);
+        const raw = params.get('wl');
+        if (!raw) return;
+        const ids = raw.split(',').filter(Boolean);
+        if (!ids.length) return;
+        const wl = getWL();
+        let added = 0;
+        document.querySelectorAll('.card').forEach(c => {
+          const u = c.dataset.url || '';
+          const m = u.match(/\/home\/(\d+)/);
+          const key = m ? m[1] : u;
+          if (ids.includes(key) && !wl[u]) {
+            wl[u] = { title: c.dataset.title || u, price: c.dataset.price || '', saved: new Date().toLocaleDateString() };
+            added++;
+          }
+        });
+        if (added > 0) {
+          saveWL(wl);
+          const t = document.getElementById('copyToast');
+          if (t) {
+            t.innerText = 'Synced ' + added + ' Watchlist home(s) from shared link!';
+            t.style.display = 'block';
+            setTimeout(() => { t.style.display = 'none'; }, 6000);
+          }
+        }
+        window.history.replaceState({}, document.title, window.location.pathname);
+      } catch(e) {}
+    }
     function shareWatchlist(){
       const wl = getWL();
+      const urls = Object.keys(wl);
       const items = Object.values(wl);
       if (!items.length) { alert('Tap "Save" on a few houses first to build your Watchlist!'); return; }
-      const text = 'Our Top VA Home Picks:\\n' + items.map((x, i) => (i+1) + '. ' + x.title + ' (' + x.price + ')').join('\\n');
+      const ids = urls.map(u => { const m = u.match(/\/home\/(\d+)/); return m ? m[1] : u; });
+      const baseUrl = window.location.origin + window.location.pathname;
+      const syncUrl = baseUrl + '?wl=' + encodeURIComponent(ids.join(','));
+      const text = 'Our Top VA Home Picks (' + items.length + '):
+' + items.map((x, i) => (i+1) + '. ' + x.title + ' (' + x.price + ')').join('
+') + '
+
+Tap to sync Watchlist:
+' + syncUrl;
       const ta = document.createElement('textarea');
       ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
       document.body.appendChild(ta); ta.select();
       try { document.execCommand('copy'); } catch(e) {}
       document.body.removeChild(ta);
-      alert('Copied ' + items.length + ' Watchlist homes to your clipboard! Paste into a text/iMessage to share.');
+      alert('Copied ' + items.length + ' Watchlist homes + Sync Link! Paste into a text/iMessage—when tapped, it auto-stars them on the other device.');
     }
-    window.addEventListener('DOMContentLoaded', refreshWLUI);
+    window.addEventListener('DOMContentLoaded', () => { importWLFromUrl(); refreshWLUI(); });
     function filterSt(st, btn){
       currentFilter = st;
       document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
