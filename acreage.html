@@ -10,7 +10,7 @@ h2{color:#1a365d;margin-bottom:5px;} .sub{color:#555;margin-bottom:15px;}
 a.title{text-decoration:none;color:#1a365d;font-weight:600;font-size:17px;} a.title:hover{text-decoration:underline;}
 .meta{color:#444;font-size:14px;margin-top:5px;} .actions{display:flex;gap:8px;flex-wrap:wrap;}
 .btn-star{background:#f59e0b;color:#fff;padding:8px 12px;border-radius:6px;border:none;cursor:pointer;font-size:13px;font-weight:700;}
-.btn-star.saved{background:#d97706;box-shadow:inset 0 0 0 2px #fff;}
+.btn-star.saved{background:#d97706;box-shadow:inset 0 0 0 2px #fff;} .btn-hide{background:#e2e8f0;color:#475569;padding:8px 10px;border-radius:6px;border:none;cursor:pointer;font-size:13px;font-weight:600;} .btn-hide:hover{background:#cbd5e1;color:#0f172a;}
 .btn-va{background:#1e3a8a;color:#fff;padding:8px 13px;border-radius:6px;border:none;cursor:pointer;font-size:13px;font-weight:600;}
 .btn-zillow{background:#006aff;color:#fff;padding:8px 13px;border-radius:6px;text-decoration:none;font-size:13px;font-weight:600;}
 .btn-fcc{background:#1b7f46;color:#fff;padding:8px 13px;border-radius:6px;border:none;cursor:pointer;font-size:13px;font-weight:600;}
@@ -31,16 +31,12 @@ a.title{text-decoration:none;color:#1a365d;font-weight:600;font-size:17px;} a.ti
 <button class='tab' onclick="filterSt('MO', this)">Missouri (MO)</button>
 <button class='tab' onclick="filterSt('FENCE', this)">&#128021; Fenced Yard</button>
 <button class='tab' id='wlTab' onclick="filterSt('WATCH', this)">&#9733; Watchlist (0)</button>
-<button class='tab' style='background:#fef3c7;color:#92400e;border-color:#f59e0b;' onclick="shareWatchlist()">Share Watchlist Link</button>
+<button class='tab' style='background:#fef3c7;color:#92400e;border-color:#f59e0b;' onclick="shareWatchlist()">Share Watchlist Link</button><button class='tab' style='background:#f1f5f9;color:#475569;border-color:#cbd5e1;' onclick="unhideAll()">Unhide All</button>
 </div>
 <h3>New Matches Today (0)</h3>
 <p>None in this section today.</p>
-<h3>Previously Shown &amp; Still Active (5)</h3>
-<div class='card old' data-state='AZ' data-fenced='0' data-url='https://www.redfin.com/FL/Panama-City/6807-Smith-Rd-32404/home/118311130' data-title='6807 Smith Rd, Panama City, AZ 32404' data-price='$242,900'><div class='info'><a class='title' href='https://www.redfin.com/FL/Panama-City/6807-Smith-Rd-32404/home/118311130' target='_blank'>6807 Smith Rd, Panama City, AZ 32404</a><div class='meta'><strong>$242,900</strong> • 3 bd | 2.0 ba | 1924 sqft | 1.42 Acres (61,855 sqft) | Built 1991 | 2+ Garage • First found: 2026-12-12</div></div><div class='actions'><button type='button' class='btn-star' onclick='toggleStar(this)'>&#9734; Save</button><button type='button' class='btn-va' onclick="showVU('6807 Smith Rd, Panama City, AZ 32404', 242900, 'AZ')">VU Payment (620)</button><a class='btn-zillow' href='https://www.zillow.com/homes/6807-Smith-Rd-Panama-City-AZ-32404_rb/' target='_blank'>Open on Zillow</a><button type='button' class='btn-fcc' onclick="checkSpeed('6807 Smith Rd, Panama City, AZ 32404', 'https://broadbandmap.fcc.gov/home')">Verify 1G+ Speed</button></div></div>
-<div class='card old' data-state='TN' data-fenced='0' data-url='https://www.redfin.com/MS/Laurel/77-Church-Dr-39443/home/119740805' data-title='77 Church Dr, Laurel, TN 39443' data-price='$298,000'><div class='info'><a class='title' href='https://www.redfin.com/MS/Laurel/77-Church-Dr-39443/home/119740805' target='_blank'>77 Church Dr, Laurel, TN 39443</a><div class='meta'><strong>$298,000</strong> • 3 bd | 2.0 ba | 1588 sqft | 1.75 Acres (76,230 sqft) | Built 2026 | 2+ Garage • First found: 2026-12-12</div></div><div class='actions'><button type='button' class='btn-star' onclick='toggleStar(this)'>&#9734; Save</button><button type='button' class='btn-va' onclick="showVU('77 Church Dr, Laurel, TN 39443', 298000, 'TN')">VU Payment (620)</button><a class='btn-zillow' href='https://www.zillow.com/homes/77-Church-Dr-Laurel-TN-39443_rb/' target='_blank'>Open on Zillow</a><button type='button' class='btn-fcc' onclick="checkSpeed('77 Church Dr, Laurel, TN 39443', 'https://broadbandmap.fcc.gov/home')">Verify 1G+ Speed</button></div></div>
-<div class='card old' data-state='TN' data-fenced='0' data-url='https://www.redfin.com/MS/Laurel/125-Mississippi-533-39443/home/201419829' data-title='125 Highway 533, Laurel, TN 39443' data-price='$299,000'><div class='info'><a class='title' href='https://www.redfin.com/MS/Laurel/125-Mississippi-533-39443/home/201419829' target='_blank'>125 Highway 533, Laurel, TN 39443</a><div class='meta'><strong>$299,000</strong> • 4 bd | 3.5 ba | 3817 sqft | 2.50 Acres (108,900 sqft) | Built 2023 | 2+ Garage • First found: 2026-12-12</div></div><div class='actions'><button type='button' class='btn-star' onclick='toggleStar(this)'>&#9734; Save</button><button type='button' class='btn-va' onclick="showVU('125 Highway 533, Laurel, TN 39443', 299000, 'TN')">VU Payment (620)</button><a class='btn-zillow' href='https://www.zillow.com/homes/125-Highway-533-Laurel-TN-39443_rb/' target='_blank'>Open on Zillow</a><button type='button' class='btn-fcc' onclick="checkSpeed('125 Highway 533, Laurel, TN 39443', 'https://broadbandmap.fcc.gov/home')">Verify 1G+ Speed</button></div></div>
-<div class='card old' data-state='TX' data-fenced='0' data-url='https://www.redfin.com/MI/Coleman/4742-W-Curtis-Rd-48618/home/135438227' data-title='4742 W Curtis Rd, Coleman, TX 48618' data-price='$140,000'><div class='info'><a class='title' href='https://www.redfin.com/MI/Coleman/4742-W-Curtis-Rd-48618/home/135438227' target='_blank'>4742 W Curtis Rd, Coleman, TX 48618</a><div class='meta'><strong>$140,000</strong> • 3 bd | 2.0 ba | 1358 sqft | 1.00 Acres (43,560 sqft) | Built 1993 | 2+ Garage • First found: 2026-12-12</div></div><div class='actions'><button type='button' class='btn-star' onclick='toggleStar(this)'>&#9734; Save</button><button type='button' class='btn-va' onclick="showVU('4742 W Curtis Rd, Coleman, TX 48618', 140000, 'TX')">VU Payment (620)</button><a class='btn-zillow' href='https://www.zillow.com/homes/4742-W-Curtis-Rd-Coleman-TX-48618_rb/' target='_blank'>Open on Zillow</a><button type='button' class='btn-fcc' onclick="checkSpeed('4742 W Curtis Rd, Coleman, TX 48618', 'https://broadbandmap.fcc.gov/home')">Verify 1G+ Speed</button></div></div>
-<div class='card old' data-state='MO' data-fenced='0' data-url='https://www.redfin.com/KY/Somerset/1571-Kit-Cowan-Rd-42501/home/132518902' data-title='1571 Kit Cowan Rd, Somerset, MO 42501' data-price='$212,000'><div class='info'><a class='title' href='https://www.redfin.com/KY/Somerset/1571-Kit-Cowan-Rd-42501/home/132518902' target='_blank'>1571 Kit Cowan Rd, Somerset, MO 42501</a><div class='meta'><strong>$212,000</strong> • 3 bd | 2.0 ba | 1216 sqft | 1.70 Acres (74,052 sqft) | Built 2024 | 2+ Garage • First found: 2026-12-12</div></div><div class='actions'><button type='button' class='btn-star' onclick='toggleStar(this)'>&#9734; Save</button><button type='button' class='btn-va' onclick="showVU('1571 Kit Cowan Rd, Somerset, MO 42501', 212000, 'MO')">VU Payment (620)</button><a class='btn-zillow' href='https://www.zillow.com/homes/1571-Kit-Cowan-Rd-Somerset-MO-42501_rb/' target='_blank'>Open on Zillow</a><button type='button' class='btn-fcc' onclick="checkSpeed('1571 Kit Cowan Rd, Somerset, MO 42501', 'https://broadbandmap.fcc.gov/home')">Verify 1G+ Speed</button></div></div>
+<h3>Previously Shown &amp; Still Active (0)</h3>
+<p>None in this section today.</p>
 
     <div id='copyToast' style='display:none;position:fixed;bottom:20px;right:20px;background:#1b7f46;color:#fff;padding:12px 18px;border-radius:8px;font-weight:600;box-shadow:0 4px 12px rgba(0,0,0,0.25);z-index:1000;'></div>
     <div id='vaModal' onclick="if(event.target===this)this.style.display='none'">
@@ -63,6 +59,20 @@ a.title{text-decoration:none;color:#1a365d;font-weight:600;font-size:17px;} a.ti
 
         <script>
     let currentFilter = 'ALL';
+function getHidden(){ try { return JSON.parse(localStorage.getItem('va_hidden_homes') || '{}'); } catch(e){ return {}; } }
+    function saveHidden(h){ localStorage.setItem('va_hidden_homes', JSON.stringify(h)); refreshWLUI(); }
+    function hideCard(btn){
+      const c = btn.closest('.card');
+      if (!c) return;
+      const h = getHidden();
+      h[c.dataset.url] = 1;
+      saveHidden(h);
+    }
+    function unhideAll(){
+      if (!confirm('Restore all hidden homes on this device?')) return;
+      localStorage.removeItem('va_hidden_homes');
+      refreshWLUI();
+    }
     function getWL(){ try { return JSON.parse(localStorage.getItem('va_watchlist_1acre') || '{}'); } catch(e){ return {}; } }
     function saveWL(wl){ localStorage.setItem('va_watchlist_1acre', JSON.stringify(wl)); refreshWLUI(); }
     function toggleStar(btn){
@@ -80,7 +90,7 @@ a.title{text-decoration:none;color:#1a365d;font-weight:600;font-size:17px;} a.ti
       const count = Object.keys(wl).length;
       const tab = document.getElementById('wlTab');
       if (tab) tab.innerHTML = '&#9733; Watchlist (' + count + ')';
-      document.querySelectorAll('.card').forEach(c => {
+      const hid = getHidden(); document.querySelectorAll('.card').forEach(c => { if (hid[c.dataset.url]) { c.style.display = 'none'; return; }
         const u = c.dataset.url;
         const btn = c.querySelector('.btn-star');
         if (btn) {
@@ -99,7 +109,7 @@ a.title{text-decoration:none;color:#1a365d;font-weight:600;font-size:17px;} a.ti
         if (!ids.length) return;
         const wl = getWL();
         let added = 0;
-        document.querySelectorAll('.card').forEach(c => {
+        const hid = getHidden(); document.querySelectorAll('.card').forEach(c => { if (hid[c.dataset.url]) { c.style.display = 'none'; return; }
           const u = c.dataset.url || '';
           const m = u.match(/\/home\/(\d+)/);
           const key = m ? m[1] : u;
@@ -147,8 +157,8 @@ Tap to sync Watchlist:
       document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
       const wl = getWL();
-      document.querySelectorAll('.card').forEach(c => {
-        if (st === 'ALL') c.style.display = 'flex';
+      const hid = getHidden(); document.querySelectorAll('.card').forEach(c => { if (hid[c.dataset.url]) { c.style.display = 'none'; return; }
+        if (hid[c.dataset.url]) { c.style.display = 'none'; return; } if (st === 'ALL') c.style.display = 'flex';
         else if (st === 'WATCH') c.style.display = wl[c.dataset.url] ? 'flex' : 'none'; else if (st === 'FENCE') c.style.display = c.dataset.fenced === '1' ? 'flex' : 'none';
         else c.style.display = (c.dataset.state === st) ? 'flex' : 'none';
       });
