@@ -1579,7 +1579,7 @@ a.title{text-decoration:none;color:#1a365d;font-weight:600;font-size:17px;} a.ti
     </div>
     
 
-    <script>
+        <script>
     let currentFilter = 'ALL';
     function getWL(){ try { return JSON.parse(localStorage.getItem('va_watchlist') || '{}'); } catch(e){ return {}; } }
     function saveWL(wl){ localStorage.setItem('va_watchlist', JSON.stringify(wl)); refreshWLUI(); }
