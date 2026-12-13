@@ -59,6 +59,57 @@ a.title{text-decoration:none;color:#1a365d;font-weight:600;font-size:17px;} a.ti
 
         <script>
     let currentFilter = 'ALL';
+const SYNC_BIN = '6b1e2c8d9ae09061bbaaee85';
+    const SYNC_KEY = '$2a$10$1PGjX5QqpkGaoenRtcW5huzMz8ovFXSJuGbn60NNlK4FV52BzhL/e';
+    const SYNC_API = 'https://api.jsonbin.io/v3/b/';
+    let isSyncing = false;
+    let lastAction = '';
+    async function pullCloudSync(){
+      if (!SYNC_BIN || isSyncing) return;
+      try {
+        const res = await fetch(SYNC_API + SYNC_BIN + '/latest', {
+          headers: { 'X-Master-Key': SYNC_KEY, 'X-Bin-Meta': 'false' }
+        });
+        if (!res.ok) return;
+        const data = await res.json();
+        const remoteWL = data.wl || {};
+        const remoteHid = data.hid || {};
+        const localWL = getWL();
+        const localHid = getHidden();
+        let changed = false;
+        for (const k in remoteWL) { if (!localWL[k]) { localWL[k] = remoteWL[k]; changed = true; } }
+        for (const k in remoteHid) { if (!localHid[k]) { localHid[k] = remoteHid[k]; changed = true; } }
+        if (changed) {
+          localStorage.setItem('va_watchlist', JSON.stringify(localWL));
+          localStorage.setItem('va_hidden_homes', JSON.stringify(localHid));
+          refreshWLUI();
+        }
+      } catch(e) {}
+    }
+    async function pushCloudSync(){
+      if (!SYNC_BIN) return;
+      isSyncing = true;
+      try {
+        const res = await fetch(SYNC_API + SYNC_BIN + '/latest', {
+          headers: { 'X-Master-Key': SYNC_KEY, 'X-Bin-Meta': 'false' }
+        });
+        const cur = res.ok ? await res.json() : { wl: {}, hid: {} };
+        const mergedWL = Object.assign({}, cur.wl || {}, getWL());
+        const mergedHid = Object.assign({}, cur.hid || {}, getHidden());
+        const localWL = getWL();
+        const localHid = getHidden();
+        for (const k in mergedWL) { if (!localWL[k] && lastAction === 'unstar:' + k) delete mergedWL[k]; }
+        for (const k in mergedHid) { if (!localHid[k] && lastAction === 'unhideAll') delete mergedHid[k]; }
+        lastAction = '';
+        await fetch(SYNC_API + SYNC_BIN, {
+          method: 'PUT',
+          headers: { 'Content-Type': 'application/json', 'X-Master-Key': SYNC_KEY },
+          body: JSON.stringify({ wl: mergedWL, hid: mergedHid })
+        });
+      } catch(e) {}
+      isSyncing = false;
+    }
+    setInterval(pullCloudSync, 30000);
 function getHidden(){ try { return JSON.parse(localStorage.getItem('va_hidden_homes') || '{}'); } catch(e){ return {}; } }
     function saveHidden(h){ localStorage.setItem('va_hidden_homes', JSON.stringify(h)); refreshWLUI(); }
     function hideCard(btn){
@@ -66,11 +117,11 @@ function getHidden(){ try { return JSON.parse(localStorage.getItem('va_hidden_ho
       if (!c) return;
       const h = getHidden();
       h[c.dataset.url] = 1;
-      saveHidden(h);
+      saveHidden(h); pushCloudSync();
     }
     function unhideAll(){
       if (!confirm('Restore all hidden homes on this device?')) return;
-      localStorage.removeItem('va_hidden_homes');
+      localStorage.removeItem('va_hidden_homes'); lastAction = 'unhideAll'; pushCloudSync();
       refreshWLUI();
     }
     function getWL(){ try { return JSON.parse(localStorage.getItem('va_watchlist_1acre') || '{}'); } catch(e){ return {}; } }
@@ -82,8 +133,8 @@ function getHidden(){ try { return JSON.parse(localStorage.getItem('va_hidden_ho
       const title = c.dataset.title || (c.querySelector('a.title') ? c.querySelector('a.title').innerText : url);
       const price = c.dataset.price || (c.querySelector('strong') ? c.querySelector('strong').innerText : '');
       const wl = getWL();
-      if (wl[url]) { delete wl[url]; } else { wl[url] = { title: title, price: price, saved: new Date().toLocaleDateString() }; }
-      saveWL(wl);
+      if (wl[url]) { delete wl[url]; lastAction = 'unstar:' + url; } else { wl[url] = { title: title, price: price, saved: new Date().toLocaleDateString() }; }
+      saveWL(wl); pushCloudSync();
     }
     function refreshWLUI(){
       const wl = getWL();
@@ -119,7 +170,7 @@ function getHidden(){ try { return JSON.parse(localStorage.getItem('va_hidden_ho
           }
         });
         if (added > 0) {
-          saveWL(wl);
+          saveWL(wl); pushCloudSync();
           const t = document.getElementById('copyToast');
           if (t) {
             t.innerText = 'Synced ' + added + ' Watchlist home(s) from shared link!';
@@ -151,7 +202,7 @@ Tap to sync Watchlist:
       document.body.removeChild(ta);
       alert('Copied ' + items.length + ' Watchlist homes + Sync Link! Paste into a text/iMessage—when tapped, it auto-stars them on the other device.');
     }
-    window.addEventListener('DOMContentLoaded', () => { importWLFromUrl(); refreshWLUI(); });
+    window.addEventListener('DOMContentLoaded', () => { importWLFromUrl(); refreshWLUI(); pullCloudSync(); });
     function filterSt(st, btn){
       currentFilter = st;
       document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
