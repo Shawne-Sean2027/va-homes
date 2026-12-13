@@ -1583,14 +1583,6 @@ a.title{text-decoration:none;color:#1a365d;font-weight:600;font-size:17px;} a.ti
     let currentFilter = 'ALL';
     function getWL(){ try { return JSON.parse(localStorage.getItem('va_watchlist') || '{}'); } catch(e){ return {}; } }
     function saveWL(wl){ localStorage.setItem('va_watchlist', JSON.stringify(wl)); refreshWLUI(); }
-                f"<div class='actions'><button type='button' class='btn-star' onclick='toggleStar(this)'>&#9734; Save</button><button type='button' class='btn-va' onclick="showVU('{safe_t}', {p_num}, '{st}')">VU Payment (620)</button>"
-      const wl = getWL();
-      if (wl[url]) { delete wl[url]; } else { wl[url] = { title: title, price: price, saved: new Date().toLocaleDateString() }; }
-      saveWL(wl);
-    }
-    let currentFilter = 'ALL';
-    function getWL(){ try { return JSON.parse(localStorage.getItem('va_watchlist') || '{}'); } catch(e){ return {}; } }
-    function saveWL(wl){ localStorage.setItem('va_watchlist', JSON.stringify(wl)); refreshWLUI(); }
     function toggleStar(btn){
       const c = btn.closest('.card');
       if (!c) return;
