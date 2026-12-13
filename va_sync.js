@@ -1,0 +1,191 @@
+﻿let currentFilter = 'ALL';
+const SYNC_BIN = '6b1e2c8d9ae09061bbaaee85';
+const SYNC_KEY = '$2a$10$1PGjX5QqpkGaoenRtcW5huzMz8ovFXSJuGbn60NNlK4FV52BzhL/e';
+const SYNC_API = 'https://api.jsonbin.io/v3/b/';
+let isSyncing = false;
+let lastAction = '';
+
+function getHidden(){ try { return JSON.parse(localStorage.getItem('va_hidden_homes') || '{}'); } catch(e){ return {}; } }
+function saveHidden(h){ localStorage.setItem('va_hidden_homes', JSON.stringify(h)); refreshWLUI(); }
+function hideCard(btn){
+  const c = btn.closest('.card');
+  if (!c) return;
+  const h = getHidden();
+  h[c.dataset.url] = 1;
+  saveHidden(h);
+  pushCloudSync();
+}
+function unhideAll(){
+  if (!confirm('Restore all hidden homes on this device?')) return;
+  localStorage.removeItem('va_hidden_homes');
+  lastAction = 'unhideAll';
+  refreshWLUI();
+  pushCloudSync();
+}
+
+function getWL(){ try { return JSON.parse(localStorage.getItem(WL_KEY) || '{}'); } catch(e){ return {}; } }
+function saveWL(wl){ localStorage.setItem(WL_KEY, JSON.stringify(wl)); refreshWLUI(); }
+function toggleStar(btn){
+  const c = btn.closest('.card');
+  if (!c) return;
+  const url = c.dataset.url;
+  const title = c.dataset.title || (c.querySelector('a.title') ? c.querySelector('a.title').innerText : url);
+  const price = c.dataset.price || (c.querySelector('strong') ? c.querySelector('strong').innerText : '');
+  const wl = getWL();
+  if (wl[url]) { delete wl[url]; lastAction = 'unstar:' + url; }
+  else { wl[url] = { title: title, price: price, saved: new Date().toLocaleDateString() }; }
+  saveWL(wl);
+  pushCloudSync();
+}
+
+async function pullCloudSync(){
+  if (!SYNC_BIN || isSyncing) return;
+  try {
+    const res = await fetch(SYNC_API + SYNC_BIN + '/latest', {
+      headers: { 'X-Master-Key': SYNC_KEY, 'X-Bin-Meta': 'false' }
+    });
+    if (!res.ok) return;
+    const data = await res.json();
+    const remoteWL = data.wl || {};
+    const remoteHid = data.hid || {};
+    const localWL = getWL();
+    const localHid = getHidden();
+    let changed = false;
+    for (const k in remoteWL) { if (!localWL[k]) { localWL[k] = remoteWL[k]; changed = true; } }
+    for (const k in remoteHid) { if (!localHid[k]) { localHid[k] = remoteHid[k]; changed = true; } }
+    if (changed) {
+      localStorage.setItem(WL_KEY, JSON.stringify(localWL));
+      localStorage.setItem('va_hidden_homes', JSON.stringify(localHid));
+      refreshWLUI();
+    }
+  } catch(e) {}
+}
+
+async function pushCloudSync(){
+  if (!SYNC_BIN) return;
+  isSyncing = true;
+  try {
+    const res = await fetch(SYNC_API + SYNC_BIN + '/latest', {
+      headers: { 'X-Master-Key': SYNC_KEY, 'X-Bin-Meta': 'false' }
+    });
+    const cur = res.ok ? await res.json() : { wl: {}, hid: {} };
+    const mergedWL = Object.assign({}, cur.wl || {}, getWL());
+    const mergedHid = Object.assign({}, cur.hid || {}, getHidden());
+    const localWL = getWL();
+    const localHid = getHidden();
+    for (const k in mergedWL) { if (!localWL[k] && lastAction === 'unstar:' + k) delete mergedWL[k]; }
+    for (const k in mergedHid) { if (!localHid[k] && lastAction === 'unhideAll') delete mergedHid[k]; }
+    lastAction = '';
+    await fetch(SYNC_API + SYNC_BIN, {
+      method: 'PUT',
+      headers: { 'Content-Type': 'application/json', 'X-Master-Key': SYNC_KEY },
+      body: JSON.stringify({ wl: mergedWL, hid: mergedHid })
+    });
+  } catch(e) {}
+  isSyncing = false;
+}
+setInterval(pullCloudSync, 30000);
+
+function refreshWLUI(){
+  const wl = getWL();
+  const hid = getHidden();
+  const count = Object.keys(wl).length;
+  const tab = document.getElementById('wlTab');
+  if (tab) tab.innerHTML = '&#9733; Watchlist (' + count + ')';
+  document.querySelectorAll('.card').forEach(c => {
+    const u = c.dataset.url;
+    if (hid[u]) { c.style.display = 'none'; return; }
+    const btn = c.querySelector('.btn-star');
+    if (btn) {
+      if (wl[u]) { btn.classList.add('saved'); btn.innerHTML = '&#9733; Saved'; }
+      else { btn.classList.remove('saved'); btn.innerHTML = '&#9734; Save'; }
+    }
+    if (currentFilter === 'ALL') c.style.display = 'flex';
+    else if (currentFilter === 'WATCH') c.style.display = wl[u] ? 'flex' : 'none';
+    else if (currentFilter === 'FENCE') c.style.display = c.dataset.fenced === '1' ? 'flex' : 'none';
+    else c.style.display = (c.dataset.state === currentFilter) ? 'flex' : 'none';
+  });
+}
+
+function importWLFromUrl(){
+  try {
+    const params = new URLSearchParams(window.location.search);
+    const raw = params.get('wl');
+    if (!raw) return;
+    const ids = raw.split(',').filter(Boolean);
+    if (!ids.length) return;
+    const wl = getWL();
+    let added = 0;
+    document.querySelectorAll('.card').forEach(c => {
+      const u = c.dataset.url || '';
+      const m = u.match(/home\/(\d+)/);
+      const key = m ? m[1] : u;
+      if (ids.includes(key) && !wl[u]) {
+        wl[u] = { title: c.dataset.title || u, price: c.dataset.price || '', saved: new Date().toLocaleDateString() };
+        added++;
+      }
+    });
+    if (added > 0) { saveWL(wl); pushCloudSync(); }
+    window.history.replaceState({}, document.title, window.location.pathname);
+  } catch(e) {}
+}
+
+function shareWatchlist(){
+  const wl = getWL();
+  const urls = Object.keys(wl);
+  const items = Object.values(wl);
+  if (!items.length) { alert('Tap "Save" on a few houses first to build your Watchlist!'); return; }
+  const ids = urls.map(u => { const m = u.match(/home\/(\d+)/); return m ? m[1] : u; });
+  const syncUrl = window.location.origin + window.location.pathname + '?wl=' + encodeURIComponent(ids.join(','));
+  const text = 'Our Top VA Home Picks (' + items.length + '):\n' + items.map((x, i) => (i+1) + '. ' + x.title + ' (' + x.price + ')').join('\n') + '\n\nSync Link:\n' + syncUrl;
+  const ta = document.createElement('textarea');
+  ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+  document.body.appendChild(ta); ta.select();
+  try { document.execCommand('copy'); } catch(e) {}
+  document.body.removeChild(ta);
+  alert('Copied ' + items.length + ' Watchlist homes + Sync Link to your clipboard!');
+}
+
+function filterSt(st, btn){
+  currentFilter = st;
+  document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  refreshWLUI();
+}
+
+function checkSpeed(addr, url){
+  const ta = document.createElement('textarea');
+  ta.value = addr; ta.style.position = 'fixed'; ta.style.opacity = '0';
+  document.body.appendChild(ta); ta.focus(); ta.select();
+  try { document.execCommand('copy'); } catch(e) {}
+  document.body.removeChild(ta);
+  const t = document.getElementById('copyToast');
+  if (t) {
+    t.innerText = 'Copied: ' + addr + ' — Click FCC search box & press Ctrl+V!';
+    t.style.display = 'block';
+    setTimeout(() => { t.style.display = 'none'; }, 7000);
+  }
+  window.open(url, '_blank');
+}
+
+function fmt(n){ return '$' + Math.round(n).toLocaleString(); }
+function showVU(title, price, st){
+  const r = VU_RATE / 100 / 12;
+  const pi = price * (r * Math.pow(1 + r, 360)) / (Math.pow(1 + r, 360) - 1);
+  const ins = st === 'TX' ? 285 : (st === 'MO' ? 235 : (st === 'TN' ? 210 : 185));
+  const total = pi + ins;
+  document.getElementById('mTitle').innerText = title;
+  document.getElementById('mPrice').innerText = fmt(price);
+  document.getElementById('mClose').innerText = fmt(price * 0.0325) + ' (Covered by Seller)';
+  document.getElementById('mConc').innerText = 'Up to ' + fmt(price * 0.04) + ' extra room';
+  document.getElementById('mPI').innerText = fmt(pi) + ' / mo';
+  document.getElementById('mIns').innerText = fmt(ins) + ' / mo (' + st + ' avg)';
+  document.getElementById('mTotal').innerText = fmt(total) + ' / mo';
+  const diff = DTI_CAP - total;
+  document.getElementById('mNote').innerHTML = diff >= 0
+    ? '<b>Veterans United DTI Fit:</b> Leaves <b>' + fmt(diff) + '/mo</b> cushion ' + DTI_OK
+    : '<b>Veterans United DTI Tip:</b> Exceeds $' + DTI_CAP + '/mo by <b>' + fmt(Math.abs(diff)) + '/mo</b> at ' + VU_RATE + '%. Use ~' + fmt(price*0.015) + ' of seller concessions for a rate buydown ' + DTI_TIP + '!';
+  document.getElementById('vaModal').style.display = 'flex';
+}
+
+window.addEventListener('DOMContentLoaded', () => { importWLFromUrl(); refreshWLUI(); pullCloudSync(); });
