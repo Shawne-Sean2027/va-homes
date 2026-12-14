@@ -127,7 +127,7 @@ function renderTable(){
       '<button type="button" class="u-btn" onclick="openUtilities(\'' + safeUrl + '\')">&#9889; Utilities</button>' +
       (r.st === 'AZ' ? '<button type="button" class="f-btn" onclick="openFlightCheck(\'' + safeUrl + '\')">&#9992;&#65039; Flights (MEM)</button>' : '') +
       '<a class="lz" href="' + zUrl + '" target="_blank">Zillow</a><a class="lr" href="' + rUrl + '" target="_blank">Realtor</a>';
-    return '<tr><td><strong>#' + (idx + 1) + '</strong></td><td><a class="addr" href="' + r.url + '" target="_blank">' + r.title + '</a></td><td><strong>' + fmt(r.price) + '</strong><br><span style="font-size:12px;color:#4ade80;font-weight:600;">' + (r.sqft > 0 ? '$' + Math.round(r.ppsf) + '/sqft (' + r.sqft.toLocaleString() + ' sqft)' : 'SqFt n/a') + '</span></td><td><strong>' + fmt(r.total) + '/mo</strong><br><span style="font-size:12px;color:#94a3b8;">P&amp;I ' + fmt(r.pi) + ' + Ins ' + fmt(r.ins) + ' (' + r.st + ')</span></td><td>' + fmt(r.price * 0.0325) + '<br><span style="font-size:12px;color:#94a3b8;">4% max: ' + fmt(r.price * 0.04) + '</span></td><td>' + badge + '</td><td class="links">' + btns + '</td></tr>';
+    return '<tr><td><strong>#' + (idx + 1) + '</strong></td><td><a class="addr" href="' + r.url + '" target="_blank">' + r.title + '</a></td><td><strong>' + fmt(r.price) + '</strong><br><span style="font-size:12px;color:#4ade80;font-weight:600;">' + (r.sqft > 0 ? '$' + Math.round(r.ppsf) + '/sqft (' + r.sqft.toLocaleString() + ' sqft)' : 'SqFt n/a') + '</span></td><td><strong>' + fmt(r.total) + '/mo</strong><br><span style="font-size:12px;color:#94a3b8;">P&amp;I ' + fmt(r.pi) + ' + Ins ' + fmt(r.ins) + ' (' + r.st + ')</span></td><td><strong>Start Escrow (1%): ' + fmt(r.price * 0.01) + '</strong><br><span style="font-size:12px;color:#4ade80;font-weight:600;">At Closing: $0 Due (+' + fmt(r.price * 0.01) + ' Refund)</span><br><span style="font-size:11px;color:#94a3b8;">Seller Credit: ' + fmt(r.price * 0.0325) + ' (4% max: ' + fmt(r.price * 0.04) + ')</span></td><td>' + badge + '</td><td class="links">' + btns + '</td></tr>';
   }).join('');
 }
 
@@ -199,4 +199,5 @@ function openFlightCheck(url){
   document.getElementById('flLinks').innerHTML = '<a href="' + gf1 + '" target="_blank" style="background:#1d4ed8;color:#fff;border-color:#2563eb;">Google Flights: MEM &rarr; ' + ap.p + '</a><a href="' + gf2 + '" target="_blank">Alternate: MEM &rarr; ' + ap.b + '</a><a href="https://kayak.com' + ap.p + '" target="_blank">Rental Cars at ' + ap.p + '</a>';
   document.getElementById('flightModal').style.display = 'flex';
 }
+
 
