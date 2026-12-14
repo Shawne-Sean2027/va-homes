@@ -6,7 +6,7 @@ h2,h3{color:#93c5fd;margin-bottom:5px;} .sub{color:#94a3b8;margin-bottom:15px;}
 .tab{padding:8px 14px;border-radius:6px;border:1px solid #334155;background:#1e293b;cursor:pointer;font-weight:600;color:#93c5fd;font-size:13px;}
 .tab.active{background:#2563eb;color:#fff;border-color:#2563eb;}
 .card{background:#1e293b;padding:16px;margin:12px 0;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,0.35);border-left:4px solid #3b82f6;display:flex;justify-content:space-between;align-items:center;gap:15px;}
-.card.old{border-left-color:#475569;} .info{flex:1;}
+.card.old{border-left-color:#475569;} .card.gen{border-left:5px solid #10b981;background:#132a24;box-shadow:0 0 12px rgba(16,185,129,0.22);} .info{flex:1;}
 a.title{text-decoration:none;color:#93c5fd;font-weight:600;font-size:17px;} a.title:hover{text-decoration:underline;color:#bfdbfe;}
 .meta{color:#cbd5e1;font-size:14px;margin-top:5px;} .actions{display:flex;gap:8px;flex-wrap:wrap;}
 .btn-star{background:#d97706;color:#fff;padding:8px 12px;border-radius:6px;border:none;cursor:pointer;font-size:13px;font-weight:700;}
@@ -30,7 +30,7 @@ a.title{text-decoration:none;color:#93c5fd;font-weight:600;font-size:17px;} a.ti
 <button class='tab' onclick="filterSt('TN', this)">Tennessee (TN)</button>
 <button class='tab' onclick="filterSt('TX', this)">Texas (TX)</button>
 <button class='tab' onclick="filterSt('MO', this)">Missouri (MO)</button>
-<button class='tab' onclick="filterSt('FENCE', this)">&#128021; Fenced Yard</button>
+<button class='tab' onclick="filterSt('FENCE', this)">&#128021; Fenced Yard</button><button class='tab' style='background:#064e3b;color:#6ee7b7;border-color:#10b981;' onclick="filterSt('GEN', this)">&#9889; Generator</button>
 <button class='tab' id='wlTab' onclick="filterSt('WATCH', this)">&#9733; Watchlist (0)</button>
 <button class='tab' style='background:#451a03;color:#fde68a;border-color:#d97706;' onclick="shareWatchlist()">Share Watchlist Link</button><a class='tab' style='background:#064e3b;color:#6ee7b7;border-color:#10b981;text-decoration:none;' href='compare.html'>Compare Watchlist Costs</a><button class='tab' style='background:#1e293b;color:#cbd5e1;border-color:#475569;' onclick="unhideAll()">Unhide All</button>
 </div>
@@ -65,5 +65,5 @@ const DTI_CAP = 2217;
 const DTI_OK = 'under your $2,217/mo (50% stretch) cap with your $475 car payment.';
 const DTI_TIP = '(or pay down your car loan at closing)';
 </script>
-<script src="va_sync.js?v=5"></script></body></html>
+<script src="va_sync.js?v=6"></script></body></html>
     
