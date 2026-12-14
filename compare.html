@@ -28,6 +28,15 @@
   .p4 { background: #7f1d1d; color: #fecaca; }
   .links a { display: inline-block; padding: 5px 9px; border-radius: 5px; font-size: 12px; font-weight: 600; color: #fff; text-decoration: none; margin-right: 4px; }
   .lz { background: #0284c7; } .lr { background: #b91c1c; }
+.o-btn { padding: 5px 9px; border-radius: 5px; font-size: 12px; font-weight: 700; border: 1px solid #059669; background: #064e3b; color: #6ee7b7; cursor: pointer; margin-right: 4px; }
+  .o-btn:hover { background: #047857; color: #fff; }
+  #offerModal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.8); z-index: 999; align-items: center; justify-content: center; padding: 16px; }
+  .offer-box { background: #1e293b; color: #e2e8f0; max-width: 680px; width: 100%; max-height: 90vh; overflow-y: auto; padding: 24px; border-radius: 12px; border: 1px solid #334155; box-shadow: 0 12px 30px rgba(0,0,0,0.6); }
+  .offer-box h3 { margin: 0 0 6px 0; color: #93c5fd; font-size: 18px; }
+  .offer-lbl { font-size: 12px; font-weight: 700; color: #94a3b8; text-transform: uppercase; margin: 14px 0 6px 0; display: flex; justify-content: space-between; align-items: center; }
+  textarea.draft { width: 100%; height: 155px; background: #0f172a; color: #e2e8f0; border: 1px solid #334155; border-radius: 6px; padding: 10px; font-family: 'Segoe UI', sans-serif; font-size: 13px; line-height: 1.45; box-sizing: border-box; resize: vertical; }
+  .copy-mini { background: #2563eb; color: #fff; border: none; padding: 5px 10px; border-radius: 5px; font-size: 12px; font-weight: 600; cursor: pointer; }
+  .close-offer { margin-top: 16px; width: 100%; padding: 10px; background: #334155; color: #fff; border: none; border-radius: 6px; font-weight: 600; cursor: pointer; }
 </style>
 </head>
 <body>
@@ -60,6 +69,27 @@
       <tr><td colspan="7" style="text-align:center;padding:24px;color:#94a3b8;">Loading your synced Watchlist homes...</td></tr>
     </tbody>
   </table>
+
+<div id="offerModal">
+    <div class="offer-box">
+      <h3 id="offTitle">VA Offer &amp; Veterans United Request</h3>
+      <div style="font-size:13px;color:#94a3b8;" id="offSub"></div>
+
+      <div class="offer-lbl">
+        <span>1. Send to Your Real Estate Agent (Offer Terms)</span>
+        <button type="button" class="copy-mini" onclick="copyBox('agentDraft', this)">Copy for Agent</button>
+      </div>
+      <textarea id="agentDraft" class="draft"></textarea>
+
+      <div class="offer-lbl">
+        <span>2. Send to Your Veterans United Loan Officer</span>
+        <button type="button" class="copy-mini" onclick="copyBox('vuDraft', this)">Copy for Veterans United</button>
+      </div>
+      <textarea id="vuDraft" class="draft"></textarea>
+
+      <button type="button" class="close-offer" onclick="document.getElementById('offerModal').style.display='none'">Close</button>
+    </div>
+  </div>
 
 <script>
 const SYNC_BIN = '6b1e2c8d9ae09061bbaaee85';
@@ -190,13 +220,70 @@ function renderTable(){
       '<td><strong>' + fmt(r.total) + '/mo</strong><br><span style="font-size:12px;color:#94a3b8;">P&amp;I ' + fmt(r.pi) + ' + Ins ' + fmt(r.ins) + ' (' + r.st + ')</span></td>' +
       '<td>' + fmt(r.price * 0.0325) + '<br><span style="font-size:12px;color:#94a3b8;">4% max: ' + fmt(r.price * 0.04) + '</span></td>' +
       '<td>' + badge + '</td>' +
-      '<td class="links"><button type="button" class="w-btn' + (waitMap[r.url] ? ' saved' : '') + '" onclick="toggleWorthWait(\'' + r.url.replace(/'/g, "\\'") + '\')">' + (waitMap[r.url] ? '&#9203; Worth Wait' : '+ Worth Wait') + '</button><a class="lz" href="' + zUrl + '" target="_blank">Zillow</a><a class="lr" href="' + rUrl + '" target="_blank">Realtor</a></td>' +
+      '<td class="links"><button type="button" class="w-btn' + (waitMap[r.url] ? ' saved' : '') + '" onclick="toggleWorthWait(\'' + r.url.replace(/'/g, "\\'") + '\')">' + (waitMap[r.url] ? '&#9203; Worth Wait' : '+ Worth Wait') + '</button><button type="button" class="o-btn" onclick="openOfferDraft('' + r.url.replace(/'/g, "\\'") + '')">&#128221; Draft Offer</button><a class="lz" href="' + zUrl + '" target="_blank">Zillow</a><a class="lr" href="' + rUrl + '" target="_blank">Realtor</a></td>' +
       '</tr>';
   }).join('');
+}
+
+function copyBox(id, btn){
+  const el = document.getElementById(id);
+  if (!el) return;
+  el.select();
+  try { document.execCommand('copy'); } catch(e) {}
+  const orig = btn.innerText;
+  btn.innerText = 'Copied!';
+  setTimeout(() => { btn.innerText = orig; }, 2000);
+}
+
+function openOfferDraft(url){
+  const r = cachedRows.find(x => x.url === url);
+  if (!r) return;
+  const closeEst = fmt(r.price * 0.0325);
+  const concMax = fmt(r.price * 0.04);
+  const buydownEst = fmt(r.price * 0.015);
+
+  let scenarioNote = 'Fits within our current $2,217/mo budget (with our $475/mo car payment).';
+  let concessionAsk = 'Seller to pay all standard buyer closing costs (est. ' + closeEst + ', including lender origination) plus up to ' + concMax + ' (4% VA max) in seller concessions toward prepaid homeowners insurance and any needed rate buydown.';
+  if (r.total > 2217 && r.total <= 2692) {
+    scenarioNote = 'Fits our $2,692/mo no-car-payment budget (or can use ' + buydownEst + ' of seller concessions to buy down the rate / pay off car loan at closing).';
+  } else if (r.total > 2692 && r.total <= 4035) {
+    scenarioNote = 'Prepared under our no-car-payment + SSDI ($4,035/mo) budget tier.';
+  }
+
+  document.getElementById('offTitle').innerText = 'Draft Offer: ' + r.title;
+  document.getElementById('offSub').innerText = 'List Price: ' + fmt(r.price) + ' • Est. Payment: ' + fmt(r.total) + '/mo • ' + scenarioNote;
+
+  document.getElementById('agentDraft').value =
+    'Hi [Agent Name],\n\n' +
+    'We are ready to submit a VA Zero-Down offer on:\n' +
+    'Property: ' + r.title + '\n' +
+    'Offer Price: ' + fmt(r.price) + ' (100% VA Financing, $0 Down)\n' +
+    'Listing Link: ' + r.url + '\n\n' +
+    'Please include these mandatory VA terms in the contract:\n' +
+    '1. VA Amendatory / Escape Clause & VA Financing Contingency.\n' +
+    '2. ' + concessionAsk + '\n' +
+    '3. Seller-paid Wood-Destroying Insect (Termite / WDI) inspection and treatment/repairs if required by VA.\n' +
+    '4. Please also confirm county/city road maintenance, city water/sewer (or well/septic clearance), and pull the MLS/builder floor plan for us.\n\n' +
+    'I am copying our Veterans United loan officer so they can send over the updated property-specific Pre-Approval Letter right away.\n\n' +
+    'Thanks,\nSean';
+
+  document.getElementById('vuDraft').value =
+    'Hi [Veterans United Loan Officer],\n\n' +
+    'We are preparing to submit an offer on the property below and need an updated Pre-Approval Letter and property-specific Loan Estimate:\n\n' +
+    'Property Address: ' + r.title + '\n' +
+    'Purchase Price: ' + fmt(r.price) + '\n' +
+    'Loan Type: VA 30-Year Fixed ($0 Down)\n' +
+    'VA Status: 100% P&T Disabled Veteran ($0 VA Funding Fee & $0 ' + r.st + ' Property Tax Exempt)\n' +
+    'Requested Seller Concessions: Seller-paid closing costs (est. ' + closeEst + ') + up to ' + concMax + ' (4% VA concessions) for prepaids / rate buydown if needed for DTI.\n\n' +
+    'Please send the Pre-Approval Letter over so our agent can attach it to the offer.\n\n' +
+    'Thank you,\nSean';
+
+  document.getElementById('offerModal').style.display = 'flex';
 }
 
 window.addEventListener('DOMContentLoaded', loadComparison);
 </script>
 </body>
 </html>
+
 
