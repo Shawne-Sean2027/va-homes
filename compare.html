@@ -63,7 +63,7 @@
     <a class="btn" href="acreage.html">1+ Acre List</a>
     <a class="btn" href="nocar.html">No-Car List</a>
     <a class="btn" href="ssdi.html">No-Car + SSDI List</a>
-    <button class="btn wait" id="waitTabBtn" onclick="toggleWaitFilter()">&#9203; Worth the Wait Only (0)</button><button class="btn" onclick="loadComparison()">Refresh Sync</button>
+    <button class="btn wait" id="waitTabBtn" onclick="toggleWaitFilter()">&#9203; Worth the Wait Only (0)</button><button class="btn" id="sortModeBtn" onclick="toggleSortMode()">Sort: Best Value ($/SqFt)</button><button class="btn" onclick="loadComparison()">Refresh Sync</button>
   </div>
 
   <div class="summary" id="summaryCards"></div>
@@ -145,9 +145,10 @@
     </div>
   </div>
 
-<script src="compare_app.js?v=2"></script>
+<script src="compare_app.js?v=3"></script>
 </body>
 </html>
+
 
 
 
