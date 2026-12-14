@@ -85,7 +85,7 @@ async function loadComparison(){
     const sqft = mSq ? parseInt(mSq[1].replace(/,/g, ''), 10) : 0;
     const ppsf = sqft > 0 ? (price / sqft) : 9999;
     return { url, title: info.title || url, price, st, sqft, ppsf, specs: sp, ...calcMonthly(price, st) };
-  }).filter(x => x.price > 0);
+  }).filter(x => x.price > 0 && x.total <= 4035);
   sortRows();
   renderTable();
 }
@@ -199,5 +199,6 @@ function openFlightCheck(url){
   document.getElementById('flLinks').innerHTML = '<a href="' + gf1 + '" target="_blank" style="background:#1d4ed8;color:#fff;border-color:#2563eb;">Google Flights: MEM &rarr; ' + ap.p + '</a><a href="' + gf2 + '" target="_blank">Alternate: MEM &rarr; ' + ap.b + '</a><a href="https://kayak.com' + ap.p + '" target="_blank">Rental Cars at ' + ap.p + '</a>';
   document.getElementById('flightModal').style.display = 'flex';
 }
+
 
 
