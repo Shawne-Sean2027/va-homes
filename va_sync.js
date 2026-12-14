@@ -36,6 +36,13 @@ async function unhideAll(){
 
 function getWL(){ try { return JSON.parse(localStorage.getItem(WL_KEY) || '{}'); } catch(e){ return {}; } }
 function saveWL(wl){ localStorage.setItem(WL_KEY, JSON.stringify(wl)); refreshWLUI(); }
+function getTierTag(){
+  const p = window.location.pathname.toLowerCase();
+  if (p.includes('acreage')) return '1+ Acre';
+  if (p.includes('nocar')) return 'No-Car ($321k-$396k)';
+  if (p.includes('ssdi')) return 'No-Car + SSDI ($396k-$617k)';
+  return 'Base (Up to $321.5k)';
+}
 function toggleStar(btn){
   const c = btn.closest('.card');
   if (!c) return;
@@ -44,7 +51,14 @@ function toggleStar(btn){
   const price = c.dataset.price || (c.querySelector('strong') ? c.querySelector('strong').innerText : '');
   const wl = getWL();
   if (wl[url]) { delete wl[url]; lastAction = 'unstar:' + url; }
-  else { wl[url] = { title: title, price: price, saved: new Date().toLocaleDateString() }; }
+  else { wl[url] = { title: title, price: price, tier: getTierTag(), saved: new Date().toLocaleDateString() }; }
+  saveWL(wl);
+  pushCloudSync();
+}
+function unstarByUrl(url){
+  const wl = getWL();
+  delete wl[url];
+  lastAction = 'unstar:' + url;
   saveWL(wl);
   pushCloudSync();
 }
@@ -100,19 +114,21 @@ setInterval(pullCloudSync, 30000);
 function refreshWLUI(){
   const wl = getWL();
   const hid = getHidden();
-  let visibleSaved = 0;
+  document.querySelectorAll('.remote-wl-card').forEach(el => el.remove());
+
+  const pageUrls = new Set();
   document.querySelectorAll('.card').forEach(c => {
     const u = c.dataset.url;
+    pageUrls.add(u);
     const isSaved = !!wl[u];
     const isHid = !!hid[u];
-    if (isSaved && !isHid) visibleSaved++;
     const btn = c.querySelector('.btn-star');
     if (btn) {
       if (isSaved) { btn.classList.add('saved'); btn.innerHTML = '&#9733; Saved'; }
       else { btn.classList.remove('saved'); btn.innerHTML = '&#9734; Save'; }
     }
     if (currentFilter === 'WATCH') {
-      c.style.display = (isSaved && !isHid) ? 'flex' : 'none';
+      c.style.display = isSaved ? 'flex' : 'none';
       return;
     }
     if (isHid) { c.style.display = 'none'; return; }
@@ -120,8 +136,37 @@ function refreshWLUI(){
     else if (currentFilter === 'FENCE') c.style.display = c.dataset.fenced === '1' ? 'flex' : 'none';
     else c.style.display = (c.dataset.state === currentFilter) ? 'flex' : 'none';
   });
+
+  const allSavedUrls = Object.keys(wl);
   const tab = document.getElementById('wlTab');
-  if (tab) tab.innerHTML = '&#9733; Watchlist (' + visibleSaved + ')';
+  if (tab) tab.innerHTML = '&#9733; Watchlist (' + allSavedUrls.length + ')';
+
+  if (currentFilter === 'WATCH') {
+    const tabsDiv = document.querySelector('.tabs');
+    allSavedUrls.forEach(u => {
+      if (!pageUrls.has(u)) {
+        const item = wl[u];
+        const t = item.title || u;
+        const p = item.price || '';
+        const tier = item.tier || 'Other List';
+        const slug = t.replace(/[^a-zA-Z0-9]+/g, '-').replace(/^-|-$/g, '');
+        const zUrl = 'https://zillow.com' + slug + '_rb/';
+        const rUrl = 'https://realtor.com' + slug;
+        const card = document.createElement('div');
+        card.className = 'card remote-wl-card';
+        card.style.display = 'flex';
+        card.innerHTML =
+          '<div class="info"><a class="title" href="' + u + '" target="_blank">' + t + '</a>' +
+          '<div class="meta"><strong>' + p + '</strong> &bull; <span style="color:#fbbf24;font-weight:600;">From: ' + tier + '</span> &bull; Saved ' + (item.saved || '') + '</div></div>' +
+          '<div class="actions">' +
+          '<button type="button" class="btn-star saved" onclick="unstarByUrl(\'' + u.replace(/'/g, "\\'") + '\')">&#9733; Saved</button>' +
+          '<a class="btn-zillow" href="' + zUrl + '" target="_blank">Open on Zillow</a>' +
+          '<a class="btn-realtor" href="' + rUrl + '" target="_blank">Open on Realtor.com</a>' +
+          '</div>';
+        if (tabsDiv && tabsDiv.parentNode) tabsDiv.parentNode.insertBefore(card, tabsDiv.nextSibling);
+      }
+    });
+  }
 }
 
 function importWLFromUrl(){
@@ -206,5 +251,6 @@ function showVU(title, price, st){
 }
 
 window.addEventListener('DOMContentLoaded', () => { importWLFromUrl(); refreshWLUI(); pullCloudSync(); });
+
 
 
