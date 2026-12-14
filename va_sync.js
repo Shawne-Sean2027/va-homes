@@ -15,12 +15,23 @@ function hideCard(btn){
   saveHidden(h);
   pushCloudSync();
 }
-function unhideAll(){
-  if (!confirm('Restore all hidden homes on this device?')) return;
+async function unhideAll(){
+  if (!confirm('Restore all hidden homes across all devices?')) return;
   localStorage.removeItem('va_hidden_homes');
-  lastAction = 'unhideAll';
   refreshWLUI();
-  pushCloudSync();
+  if (SYNC_BIN) {
+    isSyncing = true;
+    try {
+      const res = await fetch(SYNC_API + SYNC_BIN + '/latest', { headers: { 'X-Master-Key': SYNC_KEY, 'X-Bin-Meta': 'false' } });
+      const cur = res.ok ? await res.json() : { wl: {} };
+      await fetch(SYNC_API + SYNC_BIN, {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json', 'X-Master-Key': SYNC_KEY },
+        body: JSON.stringify({ wl: cur.wl || {}, hid: {} })
+      });
+    } catch(e) {}
+    isSyncing = false;
+  }
 }
 
 function getWL(){ try { return JSON.parse(localStorage.getItem(WL_KEY) || '{}'); } catch(e){ return {}; } }
@@ -189,3 +200,4 @@ function showVU(title, price, st){
 }
 
 window.addEventListener('DOMContentLoaded', () => { importWLFromUrl(); refreshWLUI(); pullCloudSync(); });
+
