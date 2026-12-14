@@ -1,26 +1,27 @@
 <html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width, initial-scale=1'>
 <title>VA No-Car-Payment Monitor — AZ, TN, TX & MO</title>
-<style>body{font-family:'Segoe UI',sans-serif;max-width:1100px;margin:25px auto;padding:20px;background:#f4f6f9;color:#222;}
-h2{color:#1a365d;margin-bottom:5px;} .sub{color:#555;margin-bottom:15px;}
+<style>body{font-family:'Segoe UI',sans-serif;max-width:1100px;margin:25px auto;padding:20px;background:#0f172a;color:#e2e8f0;}
+h2,h3{color:#93c5fd;margin-bottom:5px;} .sub{color:#94a3b8;margin-bottom:15px;}
 .tabs{display:flex;gap:8px;margin-bottom:20px;flex-wrap:wrap;}
-.tab{padding:8px 14px;border-radius:6px;border:1px solid #cbd5e1;background:#fff;cursor:pointer;font-weight:600;color:#1e3a8a;font-size:13px;}
-.tab.active{background:#1e3a8a;color:#fff;border-color:#1e3a8a;}
-.card{background:#fff;padding:16px;margin:12px 0;border-radius:8px;box-shadow:0 2px 6px rgba(0,0,0,0.07);border-left:4px solid #0066cc;display:flex;justify-content:space-between;align-items:center;gap:15px;}
-.card.old{border-left-color:#888;} .info{flex:1;}
-a.title{text-decoration:none;color:#1a365d;font-weight:600;font-size:17px;} a.title:hover{text-decoration:underline;}
-.meta{color:#444;font-size:14px;margin-top:5px;} .actions{display:flex;gap:8px;flex-wrap:wrap;}
-.btn-star{background:#f59e0b;color:#fff;padding:8px 12px;border-radius:6px;border:none;cursor:pointer;font-size:13px;font-weight:700;}
-.btn-star.saved{background:#d97706;box-shadow:inset 0 0 0 2px #fff;} .btn-hide{background:#e2e8f0;color:#475569;padding:8px 10px;border-radius:6px;border:none;cursor:pointer;font-size:13px;font-weight:600;} .btn-hide:hover{background:#cbd5e1;color:#0f172a;}
-.btn-va{background:#1e3a8a;color:#fff;padding:8px 13px;border-radius:6px;border:none;cursor:pointer;font-size:13px;font-weight:600;}
-.btn-zillow{background:#006aff;color:#fff;padding:8px 13px;border-radius:6px;text-decoration:none;font-size:13px;font-weight:600;}
-.btn-fcc{background:#1b7f46;color:#fff;padding:8px 13px;border-radius:6px;border:none;cursor:pointer;font-size:13px;font-weight:600;}
-#vaModal{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.55);z-index:999;align-items:center;justify-content:center;}
-.modal-box{background:#fff;max-width:520px;width:92%;padding:24px;border-radius:12px;box-shadow:0 10px 25px rgba(0,0,0,0.25);}
-.modal-box h3{margin-top:0;color:#1e3a8a;font-size:18px;}
-.row{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #eee;font-size:14px;}
-.row.total{font-weight:700;font-size:16px;color:#1e3a8a;border-top:2px solid #1e3a8a;border-bottom:none;margin-top:6px;padding-top:10px;}
-.badge{background:#eff6ff;color:#1e3a8a;padding:10px;border-radius:6px;font-size:13px;margin-top:14px;line-height:1.45;}
-.close-btn{margin-top:16px;width:100%;padding:10px;background:#1e3a8a;color:#fff;border:none;border-radius:6px;font-weight:600;cursor:pointer;}</style></head><body>
+.tab{padding:8px 14px;border-radius:6px;border:1px solid #334155;background:#1e293b;cursor:pointer;font-weight:600;color:#93c5fd;font-size:13px;}
+.tab.active{background:#2563eb;color:#fff;border-color:#2563eb;}
+.card{background:#1e293b;padding:16px;margin:12px 0;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,0.35);border-left:4px solid #3b82f6;display:flex;justify-content:space-between;align-items:center;gap:15px;}
+.card.old{border-left-color:#475569;} .info{flex:1;}
+a.title{text-decoration:none;color:#93c5fd;font-weight:600;font-size:17px;} a.title:hover{text-decoration:underline;color:#bfdbfe;}
+.meta{color:#cbd5e1;font-size:14px;margin-top:5px;} .actions{display:flex;gap:8px;flex-wrap:wrap;}
+.btn-star{background:#d97706;color:#fff;padding:8px 12px;border-radius:6px;border:none;cursor:pointer;font-size:13px;font-weight:700;}
+.btn-star.saved{background:#b45309;box-shadow:inset 0 0 0 2px #fde68a;}
+.btn-hide{background:#334155;color:#cbd5e1;padding:8px 10px;border-radius:6px;border:none;cursor:pointer;font-size:13px;font-weight:600;} .btn-hide:hover{background:#475569;color:#fff;}
+.btn-va{background:#1d4ed8;color:#fff;padding:8px 13px;border-radius:6px;border:none;cursor:pointer;font-size:13px;font-weight:600;}
+.btn-zillow{background:#0284c7;color:#fff;padding:8px 13px;border-radius:6px;text-decoration:none;font-size:13px;font-weight:600;}
+.btn-fcc{background:#15803d;color:#fff;padding:8px 13px;border-radius:6px;border:none;cursor:pointer;font-size:13px;font-weight:600;}
+#vaModal{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.75);z-index:999;align-items:center;justify-content:center;}
+.modal-box{background:#1e293b;color:#e2e8f0;max-width:520px;width:92%;padding:24px;border-radius:12px;box-shadow:0 10px 25px rgba(0,0,0,0.5);border:1px solid #334155;}
+.modal-box h3{margin-top:0;color:#93c5fd;font-size:18px;}
+.row{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #334155;font-size:14px;}
+.row.total{font-weight:700;font-size:16px;color:#93c5fd;border-top:2px solid #3b82f6;border-bottom:none;margin-top:6px;padding-top:10px;}
+.badge{background:#0f172a;color:#bfdbfe;padding:10px;border-radius:6px;font-size:13px;margin-top:14px;line-height:1.45;border:1px solid #334155;}
+.close-btn{margin-top:16px;width:100%;padding:10px;background:#2563eb;color:#fff;border:none;border-radius:6px;font-weight:600;cursor:pointer;}</style></head><body>
 <h2>VA No-Car-Payment Monitor ($321.5k-$396.7k): AZ, TN, TX &amp; MO (Veterans United 620) — December 14, 2026</h2>
 <div class='sub'>Price Range: $321,551 - $396,700 ($0 Down / $0 100% Vet Tax / $0 HOA / 1990+) • 3+ Bed, 2+ Bath, 2+ Garage • 1G+ Markets</div>
 <div class='tabs'>
@@ -31,7 +32,7 @@ a.title{text-decoration:none;color:#1a365d;font-weight:600;font-size:17px;} a.ti
 <button class='tab' onclick="filterSt('MO', this)">Missouri (MO)</button>
 <button class='tab' onclick="filterSt('FENCE', this)">&#128021; Fenced Yard</button>
 <button class='tab' id='wlTab' onclick="filterSt('WATCH', this)">&#9733; Watchlist (0)</button>
-<button class='tab' style='background:#fef3c7;color:#92400e;border-color:#f59e0b;' onclick="shareWatchlist()">Share Watchlist Link</button><button class='tab' style='background:#f1f5f9;color:#475569;border-color:#cbd5e1;' onclick="unhideAll()">Unhide All</button>
+<button class='tab' style='background:#451a03;color:#fde68a;border-color:#d97706;' onclick="shareWatchlist()">Share Watchlist Link</button><button class='tab' style='background:#1e293b;color:#cbd5e1;border-color:#475569;' onclick="unhideAll()">Unhide All</button>
 </div>
 <h3>New Matches Today (0)</h3>
 <p>None in this section today.</p>
