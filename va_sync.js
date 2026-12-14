@@ -100,22 +100,28 @@ setInterval(pullCloudSync, 30000);
 function refreshWLUI(){
   const wl = getWL();
   const hid = getHidden();
-  const count = Object.keys(wl).length;
-  const tab = document.getElementById('wlTab');
-  if (tab) tab.innerHTML = '&#9733; Watchlist (' + count + ')';
+  let visibleSaved = 0;
   document.querySelectorAll('.card').forEach(c => {
     const u = c.dataset.url;
-    if (hid[u]) { c.style.display = 'none'; return; }
+    const isSaved = !!wl[u];
+    const isHid = !!hid[u];
+    if (isSaved && !isHid) visibleSaved++;
     const btn = c.querySelector('.btn-star');
     if (btn) {
-      if (wl[u]) { btn.classList.add('saved'); btn.innerHTML = '&#9733; Saved'; }
+      if (isSaved) { btn.classList.add('saved'); btn.innerHTML = '&#9733; Saved'; }
       else { btn.classList.remove('saved'); btn.innerHTML = '&#9734; Save'; }
     }
+    if (currentFilter === 'WATCH') {
+      c.style.display = (isSaved && !isHid) ? 'flex' : 'none';
+      return;
+    }
+    if (isHid) { c.style.display = 'none'; return; }
     if (currentFilter === 'ALL') c.style.display = 'flex';
-    else if (currentFilter === 'WATCH') c.style.display = wl[u] ? 'flex' : 'none';
     else if (currentFilter === 'FENCE') c.style.display = c.dataset.fenced === '1' ? 'flex' : 'none';
     else c.style.display = (c.dataset.state === currentFilter) ? 'flex' : 'none';
   });
+  const tab = document.getElementById('wlTab');
+  if (tab) tab.innerHTML = '&#9733; Watchlist (' + visibleSaved + ')';
 }
 
 function importWLFromUrl(){
@@ -200,4 +206,5 @@ function showVU(title, price, st){
 }
 
 window.addEventListener('DOMContentLoaded', () => { importWLFromUrl(); refreshWLUI(); pullCloudSync(); });
+
 
