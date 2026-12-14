@@ -44,6 +44,14 @@
   textarea.draft { width: 100%; height: 155px; background: #0f172a; color: #e2e8f0; border: 1px solid #334155; border-radius: 6px; padding: 10px; font-family: 'Segoe UI', sans-serif; font-size: 13px; line-height: 1.45; box-sizing: border-box; resize: vertical; }
   .copy-mini { background: #2563eb; color: #fff; border: none; padding: 5px 10px; border-radius: 5px; font-size: 12px; font-weight: 600; cursor: pointer; }
   .close-offer { margin-top: 16px; width: 100%; padding: 10px; background: #334155; color: #fff; border: none; border-radius: 6px; font-weight: 600; cursor: pointer; }
+.m-btn { padding: 5px 9px; border-radius: 5px; font-size: 12px; font-weight: 700; border: 1px solid #0284c7; background: #0c4a6e; color: #bae6fd; cursor: pointer; margin-right: 4px; }
+  .u-btn { padding: 5px 9px; border-radius: 5px; font-size: 12px; font-weight: 700; border: 1px solid #d97706; background: #451a03; color: #fde68a; cursor: pointer; margin-right: 4px; }
+  .f-btn { padding: 5px 9px; border-radius: 5px; font-size: 12px; font-weight: 700; border: 1px solid #4f46e5; background: #312e81; color: #c7d2fe; cursor: pointer; margin-right: 4px; }
+  .carrier-links { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+  .carrier-links a { background: #0f172a; color: #93c5fd; border: 1px solid #334155; padding: 6px 10px; border-radius: 6px; font-size: 12px; font-weight: 600; text-decoration: none; }
+  .util-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 10px; margin: 12px 0; }
+  .util-card { background: #0f172a; border: 1px solid #334155; border-radius: 8px; padding: 12px; font-size: 13px; line-height: 1.5; }
+  .util-card strong { color: #93c5fd; display: block; margin-bottom: 3px; font-size: 12px; text-transform: uppercase; }
 </style>
 </head>
 <body>
@@ -77,6 +85,45 @@
     </tbody>
   </table>
 
+<div id="moveModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.8);z-index:999;align-items:center;justify-content:center;padding:16px;">
+    <div class="offer-box">
+      <h3 id="mvTitle">Full-Service Moving Quote</h3>
+      <div style="font-size:13px;color:#94a3b8;" id="mvSub"></div>
+      <div class="offer-lbl"><span>Quote Request (Full Pack + Load + Move + Unload)</span><button type="button" class="copy-mini" onclick="copyBox('moveDraft', this)">Copy Quote</button></div>
+      <textarea id="moveDraft" class="draft" style="height:190px;"></textarea>
+      <div class="carrier-links">
+        <a href="https://www.unitedvanlines.com/moving-quotes" target="_blank">United Van Lines</a>
+        <a href="https://www.mayflower.com/moving-quotes" target="_blank">Mayflower</a>
+        <a href="https://www.allied.com/moving-quotes" target="_blank">Allied Van Lines</a>
+        <a href="https://www.twomenandatruck.com/moving-quote" target="_blank">Two Men &amp; a Truck</a>
+        <a href="https://www.pods.com/get-a-quote" target="_blank">PODS</a>
+      </div>
+      <button type="button" class="close-offer" onclick="document.getElementById('moveModal').style.display='none'">Close</button>
+    </div>
+  </div>
+
+  <div id="utilModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.8);z-index:999;align-items:center;justify-content:center;padding:16px;">
+    <div class="offer-box">
+      <h3 id="utTitle">Utilities &amp; 1G+ Internet</h3>
+      <div style="font-size:13px;color:#94a3b8;" id="utSub"></div>
+      <div class="util-grid" id="utGrid"></div>
+      <div class="offer-lbl"><span>Ask Seller for Exact Utility Sheet</span><button type="button" class="copy-mini" onclick="copyBox('utilDraft', this)">Copy Request</button></div>
+      <textarea id="utilDraft" class="draft" style="height:110px;"></textarea>
+      <div class="carrier-links" id="utLinks"></div>
+      <button type="button" class="close-offer" onclick="document.getElementById('utilModal').style.display='none'">Close</button>
+    </div>
+  </div>
+
+  <div id="flightModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.8);z-index:999;align-items:center;justify-content:center;padding:16px;">
+    <div class="offer-box">
+      <h3 id="flTitle">Flight Options from Memphis (MEM)</h3>
+      <div style="font-size:13px;color:#94a3b8;margin-bottom:10px;" id="flSub"></div>
+      <div id="flDetails" style="background:#0f172a;padding:14px;border-radius:8px;border:1px solid #334155;font-size:14px;line-height:1.55;margin-bottom:12px;"></div>
+      <div class="carrier-links" id="flLinks"></div>
+      <button type="button" class="close-offer" onclick="document.getElementById('flightModal').style.display='none'">Close</button>
+    </div>
+  </div>
+
 <div id="offerModal">
     <div class="offer-box">
       <h3 id="offTitle">VA Offer &amp; Veterans United Request</h3>
@@ -98,9 +145,10 @@
     </div>
   </div>
 
-<script src="compare_app.js?v=1"></script>
+<script src="compare_app.js?v=2"></script>
 </body>
 </html>
+
 
 
 

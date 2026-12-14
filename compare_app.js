@@ -117,3 +117,61 @@ function openOfferDraft(url){
   document.getElementById('offerModal').style.display = 'flex';
 }
 window.addEventListener('DOMContentLoaded', loadComparison);
+
+function openMoveQuote(url){
+  const r = cachedRows.find(x => x.url === url); if (!r) return;
+  const est = r.st === 'TN' ? ',500 - ,500' : (r.st === 'AZ' ? ',500 - ,500' : ',000 - ,800');
+  document.getElementById('mvTitle').innerText = 'Full-Service Moving Quote: ' + r.title;
+  document.getElementById('mvSub').innerText = 'From 212 Cherry St, Tiptonville, TN 38079 | Est. White-Glove Range: ' + est;
+  document.getElementById('moveDraft').value = 'Subject: Binding Not-to-Exceed Full-Service Moving Quote (38079 to ' + r.st + ')\n\nHello,\n\nWe are requesting a Binding Not-to-Exceed quote (with virtual video walkthrough) for a full-service white-glove move:\n\nOrigin: 212 Cherry St, Tiptonville, TN 38079\nDestination: ' + r.title + '\nHome Size: 1,800 - 2,400 sq ft (3+ Bed, 2+ Bath, 2-Car Garage)\n\nRequired Services:\n1. Full-home packing (all boxes, wrap, dish packs, mattress bags).\n2. Furniture disassembly & full loading at 212 Cherry St, Tiptonville, TN.\n3. Direct transport & room-by-room placement into marked rooms.\n4. Specialty Item: Vertical pellet BBQ smoker (cleaned/emptied).\n5. Medical Lifting Restriction: Strict 10-lb lifting limit — full white-glove pack, reassembly & room placement required.\n\nPlease include your USDOT/MC license number and virtual survey availability.\n\nThank you,\nSean';
+  document.getElementById('moveModal').style.display = 'flex';
+}
+
+function openUtilities(url){
+  const r = cachedRows.find(x => x.url === url); if (!r) return;
+  const t = r.title.toLowerCase();
+  let u = { elec: 'Local Electric Co-op / Utility', gas: 'Local Natural Gas / Propane', water: 'Municipal Water / Sewer / Trash', isp: 'Local 1G+ Fiber / Cable' };
+  if (r.st === 'AZ') {
+    if (t.includes('sierra vista') || t.includes('huachuca') || t.includes('benson')) u = { elec: 'SSVEC Electric Co-op (520-515-3462)', gas: 'Southwest Gas (877-860-6020)', water: 'City of Sierra Vista / Liberty Water (520-458-5775)', isp: 'Cox Gigablast (1G+) or T-Mobile 5G' };
+    else if (t.includes('tucson') || t.includes('vail') || t.includes('sahuarita') || t.includes('green valley') || t.includes('marana') || t.includes('oro valley')) u = { elec: 'Tucson Electric Power (520-623-7711)', gas: 'Southwest Gas (877-860-6020)', water: 'Tucson Water (520-791-3242) / Town Water', isp: 'Cox Gigablast (1G-2G), Quantum Fiber, or Xfinity' };
+    else if (t.includes('prescott') || t.includes('chino valley') || t.includes('flagstaff') || t.includes('sedona')) u = { elec: 'APS Electric (800-253-9405)', gas: 'UniSource Energy (877-837-4968)', water: 'City of Prescott (928-777-1291) / Flagstaff Water', isp: 'Sparklight (1G+), Optimum, or Quantum Fiber' };
+    else u = { elec: 'SRP (602-236-8888) or APS (800-253-9405)', gas: 'Southwest Gas (877-860-6020) or All-Electric', water: 'Municipal City Water/Sewer/Trash', isp: 'Cox Gigablast (1G-2G), Quantum Fiber, or Google Fiber' };
+  } else if (r.st === 'TN') {
+    if (t.includes('knoxville') || t.includes('maryville') || t.includes('oak ridge')) u = { elec: 'KUB Electric (865-524-2911) or LCUB', gas: 'KUB Natural Gas (865-524-2911)', water: 'KUB Water or West Knox Utility', isp: 'KUB Fiber (1G-10G), AT&T Fiber, or Xfinity' };
+    else if (t.includes('chattanooga') || t.includes('cleveland') || t.includes('hixson') || t.includes('ooltewah')) u = { elec: 'EPB Energy (423-648-1372) or Cleveland Utilities', gas: 'Chattanooga Gas (866-643-4168)', water: 'TN American Water (866-736-6420)', isp: 'EPB Fiber (1G-25G) or AT&T Fiber' };
+    else if (t.includes('clarksville')) u = { elec: 'CDE Lightband (931-648-8151) or CEMC', gas: 'Clarksville Gas & Water (931-645-7400)', water: 'Clarksville Gas & Water (931-645-7400)', isp: 'CDE Lightband Fiber (1G+) or AT&T Fiber' };
+    else u = { elec: 'Nashville Electric (615-736-6900) or MTEMC', gas: 'Piedmont Natural Gas (800-752-7504)', water: 'Metro Water (615-862-4600) or City Water', isp: 'AT&T Fiber (1G-5G), Google Fiber, or Xfinity' };
+  } else if (r.st === 'TX') {
+    u = { elec: 'Deregulated Electric — compare plans at PowerToChoose.org (or CPS/Austin Energy)', gas: 'Atmos Energy (888-286-6700) or CenterPoint', water: 'Municipal City Water/Sewer/Trash (or MUD)', isp: 'AT&T Fiber, Frontier Fiber, Google Fiber, or Spectrum' };
+  } else {
+    u = { elec: 'City Utilities of Springfield (417-863-9000), Liberty (800-206-2300), or Evergy', gas: 'Spire Missouri (800-582-1234)', water: 'Municipal City Water/Sewer/Trash', isp: 'Quantum/Brightspeed Fiber (1G+) or Mediacom Xtream' };
+  }
+  const qSearch = 'https://google.com' + encodeURIComponent(r.title + ' electric water utility providers');
+  document.getElementById('utTitle').innerText = 'Utilities & 1G+ Internet: ' + r.title;
+  document.getElementById('utSub').innerText = 'Schedule service start dates 5-7 business days before closing.';
+  document.getElementById('utGrid').innerHTML =
+    '<div class="util-card"><strong>&#9889; Electric</strong>' + u.elec + '</div>' +
+    '<div class="util-card"><strong>&#128293; Gas / Propane</strong>' + u.gas + '</div>' +
+    '<div class="util-card"><strong>&#128167; Water / Trash</strong>' + u.water + '</div>' +
+    '<div class="util-card"><strong>&#127760; 1G+ Internet</strong>' + u.isp + '</div>';
+  document.getElementById('utilDraft').value = 'Hi [Agent Name],\n\nCould you ask the listing agent for the seller\'s current utility provider names (Electric, Gas/Propane, Water/Sewer, Trash, and Fiber/Cable ISP) for ' + r.title + ' so we can schedule service transfers for closing day?\n\nThanks,\nSean';
+  document.getElementById('utLinks').innerHTML = '<a href="https://broadbandmap.fcc.gov/home" target="_blank" style="background:#15803d;color:#fff;border-color:#16a34a;">Verify Exact 1G+ Speed on FCC Map</a><a href="' + qSearch + '" target="_blank">Search Local City Utilities</a>' + (r.st === 'TX' ? '<a href="https://www.powertochoose.org" target="_blank">Compare TX Electric Rates</a>' : '');
+  document.getElementById('utilModal').style.display = 'flex';
+}
+
+function openFlightCheck(url){
+  const r = cachedRows.find(x => x.url === url); if (!r) return;
+  const t = r.title.toLowerCase();
+  let ap = { p: 'PHX', pN: 'Phoenix Sky Harbor (PHX)', d: '~25-55 min drive from PHX', b: 'TUS', bN: 'Tucson (TUS)' };
+  if (t.includes('sierra vista') || t.includes('huachuca') || t.includes('benson')) ap = { p: 'TUS', pN: 'Tucson International (TUS)', d: '~1 hr 15 min drive from TUS', b: 'PHX', bN: 'Phoenix (PHX)' };
+  else if (t.includes('tucson') || t.includes('vail') || t.includes('sahuarita') || t.includes('green valley') || t.includes('marana') || t.includes('oro valley')) ap = { p: 'TUS', pN: 'Tucson International (TUS)', d: '~15-40 min drive from TUS', b: 'PHX', bN: 'Phoenix (PHX)' };
+  else if (t.includes('flagstaff') || t.includes('sedona')) ap = { p: 'FLG', pN: 'Flagstaff Pulliam (FLG)', d: '~15-45 min drive from FLG', b: 'PHX', bN: 'Phoenix (PHX)' };
+  else if (t.includes('lake havasu') || t.includes('bullhead')) ap = { p: 'LAS', pN: 'Las Vegas Harry Reid (LAS)', d: '~2 hr drive from LAS', b: 'PHX', bN: 'Phoenix (PHX)' };
+  const gf1 = 'https://google.com' + encodeURIComponent('Flights from MEM to ' + ap.p + ' for 2 adults');
+  const gf2 = 'https://google.com' + encodeURIComponent('Flights from MEM to ' + ap.b + ' for 2 adults');
+  document.getElementById('flTitle').innerText = 'Fly MEM to ' + ap.p + ' — ' + r.title;
+  document.getElementById('flSub').innerText = 'Departure: Memphis International (MEM) (~2 hr drive from Tiptonville, TN)';
+  document.getElementById('flDetails').innerHTML = '<strong>Best Airport:</strong> ' + ap.pN + '<br><strong>Drive to Property:</strong> ' + ap.d + '<br><strong>Alternate Hub:</strong> ' + ap.bN;
+  document.getElementById('flLinks').innerHTML = '<a href="' + gf1 + '" target="_blank" style="background:#1d4ed8;color:#fff;border-color:#2563eb;">Google Flights: MEM &rarr; ' + ap.p + '</a><a href="' + gf2 + '" target="_blank">Alternate: MEM &rarr; ' + ap.b + '</a><a href="https://kayak.com' + ap.p + '" target="_blank">Rental Cars at ' + ap.p + '</a>';
+  document.getElementById('flightModal').style.display = 'flex';
+}
