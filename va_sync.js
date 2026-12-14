@@ -134,6 +134,7 @@ function refreshWLUI(){
     if (isHid) { c.style.display = 'none'; return; }
     if (currentFilter === 'ALL') c.style.display = 'flex';
     else if (currentFilter === 'FENCE') c.style.display = c.dataset.fenced === '1' ? 'flex' : 'none';
+    else if (currentFilter === 'GEN') c.style.display = c.dataset.gen === '1' ? 'flex' : 'none';
     else c.style.display = (c.dataset.state === currentFilter) ? 'flex' : 'none';
   });
 
@@ -251,6 +252,7 @@ function showVU(title, price, st){
 }
 
 window.addEventListener('DOMContentLoaded', () => { importWLFromUrl(); refreshWLUI(); pullCloudSync(); });
+
 
 
 
