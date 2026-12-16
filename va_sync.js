@@ -271,3 +271,14 @@ window.addEventListener('DOMContentLoaded', () => { importWLFromUrl(); refreshWL
 
 
 
+
+document.addEventListener('click', function(e){
+  const a = e.target.closest('a.btn-realtor, a.lr');
+  if (!a) return;
+  const row = a.closest('.card, tr');
+  const titleEl = row ? row.querySelector('a.title, a.addr') : null;
+  const addr = (row && row.dataset && row.dataset.title) ? row.dataset.title : (titleEl ? titleEl.innerText.trim() : '');
+  if (addr && navigator.clipboard) {
+    navigator.clipboard.writeText(addr).catch(()=>{});
+  }
+});
