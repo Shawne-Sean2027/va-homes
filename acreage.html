@@ -13,7 +13,7 @@ a.title{text-decoration:none;color:#93c5fd;font-weight:600;font-size:17px;} a.ti
 .btn-star.saved{background:#b45309;box-shadow:inset 0 0 0 2px #fde68a;}
 .btn-hide{background:#334155;color:#cbd5e1;padding:8px 10px;border-radius:6px;border:none;cursor:pointer;font-size:13px;font-weight:600;} .btn-hide:hover{background:#475569;color:#fff;}
 .btn-va{background:#1d4ed8;color:#fff;padding:8px 13px;border-radius:6px;border:none;cursor:pointer;font-size:13px;font-weight:600;}
-.btn-zillow{background:#0284c7;color:#fff;padding:8px 13px;border-radius:6px;text-decoration:none;font-size:13px;font-weight:600;} .btn-realtor{background:#b91c1c;color:#fff;padding:8px 13px;border-radius:6px;text-decoration:none;font-size:13px;font-weight:600;}
+.btn-zillow{background:#0284c7;color:#fff;padding:8px 13px;border-radius:6px;text-decoration:none;font-size:13px;font-weight:600;} .btn-realtor{background:#b91c1c;color:#fff;padding:8px 13px;border-radius:6px;border:none;cursor:pointer;font-size:13px;font-weight:600;}
 .btn-fcc{background:#15803d;color:#fff;padding:8px 13px;border-radius:6px;border:none;cursor:pointer;font-size:13px;font-weight:600;}
 #vaModal{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.75);z-index:999;align-items:center;justify-content:center;}
 .modal-box{background:#1e293b;color:#e2e8f0;max-width:520px;width:92%;padding:24px;border-radius:12px;box-shadow:0 10px 25px rgba(0,0,0,0.5);border:1px solid #334155;}
@@ -22,8 +22,8 @@ a.title{text-decoration:none;color:#93c5fd;font-weight:600;font-size:17px;} a.ti
 .row.total{font-weight:700;font-size:16px;color:#93c5fd;border-top:2px solid #3b82f6;border-bottom:none;margin-top:6px;padding-top:10px;}
 .badge{background:#0f172a;color:#bfdbfe;padding:10px;border-radius:6px;font-size:13px;margin-top:14px;line-height:1.45;border:1px solid #334155;}
 .close-btn{margin-top:16px;width:100%;padding:10px;background:#2563eb;color:#fff;border:none;border-radius:6px;font-weight:600;cursor:pointer;}</style></head><body>
-<h2>VA 1+ Acre Home Monitor: AZ, TN, TX &amp; MO (Veterans United 620) — December 14, 2026</h2>
-<div class='sub'>Max Price: $321,550 ($0 Down / $0 100% Vet Tax / $0 HOA / 1990+ / 1+ Acre) • 3+ Bed, 2+ Bath, 1,800+ SqFt, 2+ Garage • 1G+ Markets</div>
+<h2>VA 1+ Acre Home Monitor: AZ, TN, TX &amp; MO (Veterans United 620) — December 16, 2026</h2>
+<div class='sub'>Max Price: $321,550 ($0 Down / $0 100% Vet Tax / $0 HOA / 1990+ / 1+ Acre) • 3+ Bed, 2+ Bath, 1,650+ SqFt, 2+ Garage • 1G+ Markets</div>
 <div class='tabs'>
 <button class='tab active' onclick="filterSt('ALL', this)">All States</button>
 <button class='tab' onclick="filterSt('AZ', this)">Arizona (AZ)</button>
@@ -36,8 +36,8 @@ a.title{text-decoration:none;color:#93c5fd;font-weight:600;font-size:17px;} a.ti
 </div>
 <h3>New Matches Today (0)</h3>
 <p>None in this section today.</p>
-<h3>Previously Shown &amp; Still Active (0)</h3>
-<p>None in this section today.</p>
+<h3>Previously Shown &amp; Still Active (1)</h3>
+<div class='card old' data-state='TN' data-fenced='0' data-url='https://www.redfin.com/TN/Knoxville/2524-Presnell-Ln-37924/home/87463497' data-title='2524 Presnell Ln, Knoxville, TN 37924' data-price='$309,900'><div class='info'><a class='title' href='https://www.redfin.com/TN/Knoxville/2524-Presnell-Ln-37924/home/87463497' target='_blank'>2524 Presnell Ln, Knoxville, TN 37924</a><div class='meta'><strong>$309,900</strong> • 4 bd | 2.0 ba | 2464 sqft | 2.50 Acres (108,900 sqft) | Built 1992 | 2+ Garage • First found: 2026-12-15</div></div><div class='actions'><button type='button' class='btn-star' onclick='toggleStar(this)'>&#9734; Save</button><button type='button' class='btn-hide' onclick='hideCard(this)'>&#10005; Hide</button><button type='button' class='btn-va' onclick="showVU('2524 Presnell Ln, Knoxville, TN 37924', 309900, 'TN')">VU Payment (620)</button><a class='btn-zillow' href='https://www.zillow.com/homes/2524-Presnell-Ln-Knoxville-TN-37924_rb/' target='_blank'>Open on Zillow</a><button type='button' class='btn-realtor' onclick='copyAndOpenRealtor(this)'>Open on Realtor.com</button><button type='button' class='btn-fcc' onclick="checkSpeed('2524 Presnell Ln, Knoxville, TN 37924', 'https://broadbandmap.fcc.gov/home')">Verify 1G+ Speed</button></div></div>
 
     <div id='copyToast' style='display:none;position:fixed;bottom:20px;right:20px;background:#1b7f46;color:#fff;padding:12px 18px;border-radius:8px;font-weight:600;box-shadow:0 4px 12px rgba(0,0,0,0.25);z-index:1000;'></div>
     <div id='vaModal' onclick="if(event.target===this)this.style.display='none'">
@@ -65,5 +65,5 @@ const DTI_CAP = 2217;
 const DTI_OK = 'under your $2,217/mo (50% stretch) cap with your $475 car payment.';
 const DTI_TIP = '(or pay down your car loan at closing)';
 </script>
-<script src="va_sync.js?v=6"></script></body></html>
+<script src="va_sync.js?v=19"></script></body></html>
     
