@@ -194,6 +194,8 @@ function calcVU(btn){
   const total = pi + ins;
   const closeCost = price * 0.0325;
   const maxConc = price * 0.04;
+  const escrowStart = price * 0.01;
+  const cushion = maxConc - closeCost;
   const fmt = n => '$' + Math.round(n).toLocaleString();
 
   let statusTxt = '⚠️ OVER MAX CAP ($4,035/mo) — Needs Seller Rate Buydown';
@@ -213,33 +215,36 @@ function calcVU(btn){
   if (m) {
     const setTxt = (id, v) => { const el = document.getElementById(id); if (el) el.innerText = v; };
     setTxt('mPrice', fmt(price));
-    setTxt('mClose', fmt(closeCost));
-    setTxt('mConc', fmt(maxConc));
+    setTxt('mClose', fmt(closeCost) + ' (Covered by Seller)');
+    setTxt('mConc', fmt(maxConc) + ' (+' + fmt(cushion) + ' Prepaid/Buydown Cushion)');
     setTxt('mPI', fmt(pi) + ' / mo');
     setTxt('mIns', fmt(ins) + ' / mo');
     setTxt('mTotal', fmt(total) + ' / mo');
+
+    let escrowBox = document.getElementById('vuEscrowBreakdown');
+    if (!escrowBox) {
+      escrowBox = document.createElement('div');
+      escrowBox.id = 'vuEscrowBreakdown';
+      escrowBox.style.cssText = 'margin:10px 0;padding:10px 12px;border-radius:8px;background:#0f172a;border:1px solid #334155;font-size:13px;line-height:1.5;color:#e2e8f0;';
+      const box = m.querySelector('.modal-box') || m.firstElementChild;
+      if (box) box.insertBefore(escrowBox, box.lastElementChild);
+    }
+    escrowBox.innerHTML =
+      '<div><strong>Upfront Escrow to Open Contract (1% Earnest):</strong> <span style="color:#fbbf24;font-weight:700;">' + fmt(escrowStart) + '</span></div>' +
+      '<div><strong>At Closing Table (w/ Seller Concessions):</strong> <span style="color:#4ade80;font-weight:700;">$0 Due (+' + fmt(escrowStart) + ' Escrow Refund to You)</span></div>' +
+      '<div style="font-size:11.5px;color:#94a3b8;margin-top:3px;">Seller-paid closing (' + fmt(closeCost) + ') + up to 4% concessions (' + fmt(maxConc) + ') leaves a ' + fmt(cushion) + ' buffer for prepaids/rate buydown so you owe $0 at closing.</div>';
+
     let banner = document.getElementById('vuClearanceBanner');
     if (!banner) {
       banner = document.createElement('div');
       banner.id = 'vuClearanceBanner';
-      banner.style.cssText = 'margin:12px 0;padding:10px 12px;border-radius:8px;font-weight:700;font-size:13px;color:#fff;text-align:center;';
+      banner.style.cssText = 'margin:10px 0;padding:10px 12px;border-radius:8px;font-weight:700;font-size:13px;color:#fff;text-align:center;';
       const box = m.querySelector('.modal-box') || m.firstElementChild;
       if (box) box.insertBefore(banner, box.lastElementChild);
     }
     banner.style.background = statusBg;
     banner.innerText = statusTxt;
     m.style.display = 'flex';
-  } else {
-    alert(
-      statusTxt + '\n\n' +
-      'Purchase Price ($0 Down): ' + fmt(price) + '\n' +
-      'VA Funding Fee (100% P&T Exempt): $0\n' +
-      'Est. Closing (~3.25%): ' + fmt(closeCost) + ' (4% Seller Conc: ' + fmt(maxConc) + ')\n' +
-      'Principal & Interest (6.875%): ' + fmt(pi) + '/mo\n' +
-      '100% Disabled Vet Tax / HOA: $0/mo\n' +
-      'Est. ' + st + ' Insurance: ' + fmt(ins) + '/mo\n' +
-      'Est. Total Monthly Payment: ' + fmt(total) + '/mo'
-    );
   }
 }
 
@@ -284,4 +289,5 @@ document.addEventListener('click', function(e){
   else if ((txt.includes('Hide') && !txt.includes('Unhide')) && c) { e.preventDefault(); hideHome(el); }
   else if (txt.includes('Unhide All')) { e.preventDefault(); unhideAll(); }
 });
+
 
