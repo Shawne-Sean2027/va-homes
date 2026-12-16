@@ -182,7 +182,6 @@ async function pushCloudSync(){
 }
 
 window.addEventListener('DOMContentLoaded', () => { refreshWLUI(); pullCloudSync(); setInterval(pullCloudSync, 30000); });
-
 function calcVU(btn){
   const c = btn ? btn.closest('.card') : null;
   if (!c) return;
@@ -196,27 +195,27 @@ function calcVU(btn){
   const maxConc = price * 0.04;
   const fmt = n => '$' + Math.round(n).toLocaleString();
   const m = document.getElementById('vuModal');
-  if (!m) {
+  if (m) {
+    const setTxt = (id, v) => { const el = document.getElementById(id); if (el) el.innerText = v; };
+    setTxt('mPrice', fmt(price));
+    setTxt('mClose', fmt(closeCost));
+    setTxt('mConc', fmt(maxConc));
+    setTxt('mPI', fmt(pi) + ' / mo');
+    setTxt('mIns', fmt(ins) + ' / mo');
+    setTxt('mTotal', fmt(total) + ' / mo');
+    m.style.display = 'flex';
+  } else {
     alert(
       'Veterans United Zero-Down Estimate:\n' +
       'Purchase Price ($0 Down): ' + fmt(price) + '\n' +
-      'VA Funding Fee (100% P&T Exempt): \n' +
+      'VA Funding Fee (100% P&T Exempt): $0\n' +
       'Est. Closing (~3.25%): ' + fmt(closeCost) + ' (4% Seller Conc: ' + fmt(maxConc) + ')\n' +
       'Principal & Interest (6.875%): ' + fmt(pi) + '/mo\n' +
       '100% Disabled Vet Tax / HOA: $0/mo\n' +
       'Est. ' + st + ' Insurance: ' + fmt(ins) + '/mo\n' +
       'Est. Total Monthly Payment: ' + fmt(total) + '/mo'
     );
-    return;
   }
-  const setTxt = (id, v) => { const el = document.getElementById(id); if (el) el.innerText = v; };
-  setTxt('mPrice', fmt(price));
-  setTxt('mClose', fmt(closeCost));
-  setTxt('mConc', fmt(maxConc));
-  setTxt('mPI', fmt(pi) + ' / mo');
-  setTxt('mIns', fmt(ins) + ' / mo');
-  setTxt('mTotal', fmt(total) + ' / mo');
-  m.style.display = 'flex';
 }
 
 function verifyISP(btn){
@@ -232,7 +231,7 @@ function verifyISP(btn){
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(addr).catch(() => {});
   }
   if (btn) { const orig = btn.innerText; btn.innerText = 'Copied! Opening FCC...'; setTimeout(() => { btn.innerText = orig; }, 2200); }
-  window.open('https://broadbandmap.fcc.gov/home', '_blank');
+  window.open('https://fcc.gov', '_blank');
 }
 
 async function unhideAll(){
@@ -250,38 +249,11 @@ async function unhideAll(){
   } catch(e) {}
 }
 
-function shareWatchlist(){
-  const url = window.location.origin + window.location.pathname;
-  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).catch(() => {});
-  alert('Watchlist sync link copied to clipboard:\n' + url);
-}
-
-// Auto-aliases for HTML button onclick names
-window.unhideAll = hideHome;
-window.showVU = calcVU;
-window.checkSpeed = verifyISP;
-
-// Auto-aliases for single & double quoted onclick names
-window.toggleStar = calcVU;
-window.hideCard = hideHome;
-window.showVU = calcVU;
-window.checkSpeed = verifyISP;
-
-// Explicit VU Payment & Verify 1G+ Speed aliases
-window.toggleStar = calcVU;
-window.toggleStar = verifyISP;
-
-// Universal click handler for VU Payment & Verify 1G+ Speed buttons
 document.addEventListener('click', function(e){
   const el = e.target.closest('button, a');
   if (!el) return;
   const txt = (el.innerText || '').trim();
   const c = el.closest('.card');
-  if (txt.includes('VU Payment') && c) {
-    e.preventDefault();
-    calcVU(el);
-  } else if (txt.includes('Verify 1G') && c) {
-    e.preventDefault();
-    verifyISP(el);
-  }
+  if (txt.includes('VU Payment') && c) { e.preventDefault(); calcVU(el); }
+  else if (txt.includes('Verify 1G') && c) { e.preventDefault(); verifyISP(el); }
 });
