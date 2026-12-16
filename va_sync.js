@@ -266,3 +266,7 @@ window.toggleStar = calcVU;
 window.hideCard = hideHome;
 window.showVU = calcVU;
 window.checkSpeed = verifyISP;
+
+// Explicit VU Payment & Verify 1G+ Speed aliases
+window.toggleStar = calcVU;
+window.toggleStar = verifyISP;
