@@ -1,14 +1,21 @@
 ﻿function buildRealtorDetail(title){
-  const m = String(title || '').match(/\b(\d{5})\b/);
-  if (m) return 'https://www.realtor.com/realestateandhomes-search/' + m[1];
-  const parts = String(title || '').split(',').map(p => p.trim());
-  if (parts.length >= 2) {
-    const city = parts[1].replace(/[^a-zA-Z0-9]+/g, '-').replace(/^-|-$/g, '');
-    const st = parts[parts.length - 1].replace(/[^A-Z]+/g, '').slice(0, 2);
-    return 'https://www.realtor.com/realestateandhomes-search/' + city + '_' + st;
-  }
-  return 'https://www.realtor.com/realestateandhomes-search/';
+  return 'https://www.realtor.com/realestateandhomes-search?q=' + encodeURIComponent(String(title || ''));
 }
+function syncCopyText(txt){
+  if (!txt) return;
+  try {
+    const ta = document.createElement('textarea');
+    ta.value = txt;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.focus();
+    ta.select();
+    document.execCommand('copy');
+    document.body.removeChild(ta);
+  } catch(e) {}
+}
+
 let currentFilter = 'ALL';
 const SYNC_BIN = '6b1e2c8d9ae09061bbaaee85';
 const SYNC_KEY = '$2a$10$1PGjX5QqpkGaoenRtcW5huzMz8ovFXSJuGbn60NNlK4FV52BzhL/e';
@@ -272,13 +279,15 @@ window.addEventListener('DOMContentLoaded', () => { importWLFromUrl(); refreshWL
 
 
 
+
+  }
+});
+
 document.addEventListener('click', function(e){
   const a = e.target.closest('a.btn-realtor, a.lr');
   if (!a) return;
   const row = a.closest('.card, tr');
   const titleEl = row ? row.querySelector('a.title, a.addr') : null;
   const addr = (row && row.dataset && row.dataset.title) ? row.dataset.title : (titleEl ? titleEl.innerText.trim() : '');
-  if (addr && navigator.clipboard) {
-    navigator.clipboard.writeText(addr).catch(()=>{});
-  }
+  syncCopyText(addr);
 });
