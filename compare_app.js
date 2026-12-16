@@ -1,12 +1,13 @@
 ﻿function buildRealtorDetail(title){
+  const m = String(title || '').match(/\b(\d{5})\b/);
+  if (m) return 'https://www.realtor.com/realestateandhomes-search/' + m[1];
   const parts = String(title || '').split(',').map(p => p.trim());
-  if (parts.length >= 3) {
-    const street = parts[0].replace(/[^a-zA-Z0-9]+/g, '-').replace(/^-|-$/g, '');
+  if (parts.length >= 2) {
     const city = parts[1].replace(/[^a-zA-Z0-9]+/g, '-').replace(/^-|-$/g, '');
-    const stZip = parts[2].replace(/[^a-zA-Z0-9]+/g, '_').replace(/^_|_$/g, '');
-    return 'https://www.realtor.com/realestateandhomes-detail/' + street + '_' + city + '_' + stZip;
+    const st = parts[parts.length - 1].replace(/[^A-Z]+/g, '').slice(0, 2);
+    return 'https://www.realtor.com/realestateandhomes-search/' + city + '_' + st;
   }
-  return 'https://www.realtor.com/realestateandhomes-detail/' + String(title || '').replace(/[^a-zA-Z0-9]+/g, '-').replace(/^-|-$/g, '');
+  return 'https://www.realtor.com/realestateandhomes-search/';
 }
 const SYNC_BIN = '6b1e2c8d9ae09061bbaaee85';
 const SYNC_KEY = '$2a$10$1PGjX5QqpkGaoenRtcW5huzMz8ovFXSJuGbn60NNlK4FV52BzhL/e';
@@ -227,6 +228,7 @@ function openFlightCheck(url){
   document.getElementById('flLinks').innerHTML = '<a href="' + gf1 + '" target="_blank" style="background:#1d4ed8;color:#fff;border-color:#2563eb;">Google Flights: MEM &rarr; ' + ap.p + '</a><a href="' + gf2 + '" target="_blank">Alternate: MEM &rarr; ' + ap.b + '</a><a href="https://kayak.com' + ap.p + '" target="_blank">Rental Cars at ' + ap.p + '</a>';
   document.getElementById('flightModal').style.display = 'flex';
 }
+
 
 
 
