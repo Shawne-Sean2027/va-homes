@@ -270,3 +270,18 @@ window.checkSpeed = verifyISP;
 // Explicit VU Payment & Verify 1G+ Speed aliases
 window.toggleStar = calcVU;
 window.toggleStar = verifyISP;
+
+// Universal click handler for VU Payment & Verify 1G+ Speed buttons
+document.addEventListener('click', function(e){
+  const el = e.target.closest('button, a');
+  if (!el) return;
+  const txt = (el.innerText || '').trim();
+  const c = el.closest('.card');
+  if (txt.includes('VU Payment') && c) {
+    e.preventDefault();
+    calcVU(el);
+  } else if (txt.includes('Verify 1G') && c) {
+    e.preventDefault();
+    verifyISP(el);
+  }
+});
