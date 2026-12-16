@@ -184,8 +184,9 @@ async function pushCloudSync(){
 
 window.addEventListener('DOMContentLoaded', () => { refreshWLUI(); pullCloudSync(); setInterval(pullCloudSync, 30000); });
 function calcVU(btn){
-  const c = btn ? btn.closest('.card') : null;
+  const c = btn ? btn.closest('.card') : document.querySelector('.card');
   if (!c) return;
+  const addr = c.dataset.title || 'Selected Property';
   const price = parseInt(String(c.dataset.price || '0').replace(/[^0-9]/g, ''), 10) || 0;
   const st = c.dataset.state || 'AZ';
   const r = 6.875 / 100 / 12;
@@ -200,52 +201,38 @@ function calcVU(btn){
 
   let statusTxt = '⚠️ OVER MAX CAP ($4,035/mo) — Needs Seller Rate Buydown';
   let statusBg = '#7f1d1d';
-  if (total <= 2217) {
-    statusTxt = '✅ CLEARS VU 620 LOAN NOW (Fits $2,217/mo Cap WITH $475 Car Loan)';
-    statusBg = '#065f46';
-  } else if (total <= 2692) {
-    statusTxt = '🟡 CLEARS VU 620 LOAN ONCE CAR PAID OFF (Fits $2,692/mo Cap)';
-    statusBg = '#78350f';
-  } else if (total <= 4035) {
-    statusTxt = '🔵 CLEARS VU 620 LOAN W/ NO CAR + SSDI (Fits $4,035/mo Cap)';
-    statusBg = '#1e3a8a';
+  if (total <= 2217) { statusTxt = '✅ CLEARS VU 620 LOAN NOW (Fits $2,217/mo Cap WITH $475 Car Loan)'; statusBg = '#065f46'; }
+  else if (total <= 2692) { statusTxt = '🟡 CLEARS VU 620 LOAN ONCE CAR PAID OFF (Fits $2,692/mo Cap)'; statusBg = '#78350f'; }
+  else if (total <= 4035) { statusTxt = '🔵 CLEARS VU 620 LOAN W/ NO CAR + SSDI (Fits $4,035/mo Cap)'; statusBg = '#1e3a8a'; }
+
+  let box = document.getElementById('vaCleanVuModal');
+  if (!box) {
+    box = document.createElement('div');
+    box.id = 'vaCleanVuModal';
+    box.style.cssText = 'position:fixed;inset:0;background:rgba(0,0,0,0.82);z-index:99999;display:flex;align-items:center;justify-content:center;padding:16px;';
+    document.body.appendChild(box);
   }
-
-  const m = document.getElementById('vuModal');
-  if (m) {
-    const setTxt = (id, v) => { const el = document.getElementById(id); if (el) el.innerText = v; };
-    setTxt('mPrice', fmt(price));
-    setTxt('mClose', fmt(closeCost) + ' (Covered by Seller)');
-    setTxt('mConc', fmt(maxConc) + ' (+' + fmt(cushion) + ' Prepaid/Buydown Cushion)');
-    setTxt('mPI', fmt(pi) + ' / mo');
-    setTxt('mIns', fmt(ins) + ' / mo');
-    setTxt('mTotal', fmt(total) + ' / mo');
-
-    let escrowBox = document.getElementById('vuEscrowBreakdown');
-    if (!escrowBox) {
-      escrowBox = document.createElement('div');
-      escrowBox.id = 'vuEscrowBreakdown';
-      escrowBox.style.cssText = 'margin:10px 0;padding:10px 12px;border-radius:8px;background:#0f172a;border:1px solid #334155;font-size:13px;line-height:1.5;color:#e2e8f0;';
-      const box = m.querySelector('.modal-box') || m.firstElementChild;
-      if (box) box.insertBefore(escrowBox, box.lastElementChild);
-    }
-    escrowBox.innerHTML =
-      '<div><strong>Upfront Escrow to Open Contract (1% Earnest):</strong> <span style="color:#fbbf24;font-weight:700;">' + fmt(escrowStart) + '</span></div>' +
-      '<div><strong>At Closing Table (w/ Seller Concessions):</strong> <span style="color:#4ade80;font-weight:700;">$0 Due (+' + fmt(escrowStart) + ' Escrow Refund to You)</span></div>' +
-      '<div style="font-size:11.5px;color:#94a3b8;margin-top:3px;">Seller-paid closing (' + fmt(closeCost) + ') + up to 4% concessions (' + fmt(maxConc) + ') leaves a ' + fmt(cushion) + ' buffer for prepaids/rate buydown so you owe $0 at closing.</div>';
-
-    let banner = document.getElementById('vuClearanceBanner');
-    if (!banner) {
-      banner = document.createElement('div');
-      banner.id = 'vuClearanceBanner';
-      banner.style.cssText = 'margin:10px 0;padding:10px 12px;border-radius:8px;font-weight:700;font-size:13px;color:#fff;text-align:center;';
-      const box = m.querySelector('.modal-box') || m.firstElementChild;
-      if (box) box.insertBefore(banner, box.lastElementChild);
-    }
-    banner.style.background = statusBg;
-    banner.innerText = statusTxt;
-    m.style.display = 'flex';
-  }
+  box.style.display = 'flex';
+  box.innerHTML =
+    '<div style="background:#1e293b;border:1px solid #475569;border-radius:12px;max-width:480px;width:100%;padding:20px;color:#f8fafc;font-family:system-ui,sans-serif;box-shadow:0 20px 40px rgba(0,0,0,0.6);">' +
+    '<h3 style="margin:0 0 4px 0;font-size:18px;color:#fff;">Veterans United Zero-Down Estimate</h3>' +
+    '<div style="font-size:13px;color:#93c5fd;margin-bottom:12px;">' + addr + '</div>' +
+    '<div style="background:' + statusBg + ';padding:10px;border-radius:8px;font-weight:700;font-size:13px;text-align:center;margin-bottom:12px;">' + statusTxt + '</div>' +
+    '<div style="font-size:14px;line-height:1.7;border-top:1px solid #334155;padding-top:10px;">' +
+    '<div>Purchase Price ($0 Down): <strong style="float:right;">' + fmt(price) + '</strong></div>' +
+    '<div>VA Funding Fee (100% P&T Exempt): <strong style="float:right;color:#4ade80;">$0</strong></div>' +
+    '<div>100% Disabled Vet Tax / HOA: <strong style="float:right;color:#4ade80;">$0 / mo</strong></div>' +
+    '<div>Principal & Interest (6.875%): <strong style="float:right;">' + fmt(pi) + ' / mo</strong></div>' +
+    '<div>Est. ' + st + ' Homeowners Insurance: <strong style="float:right;">' + fmt(ins) + ' / mo</strong></div>' +
+    '<div style="font-size:16px;border-top:1px solid #334155;margin-top:6px;padding-top:6px;">Est. Total Monthly Payment: <strong style="float:right;color:#38bdf8;">' + fmt(total) + ' / mo</strong></div>' +
+    '</div>' +
+    '<div style="background:#0f172a;border:1px solid #334155;border-radius:8px;padding:12px;margin-top:12px;font-size:13px;line-height:1.55;">' +
+    '<div><strong>Upfront Escrow to Open Contract (1% Earnest):</strong> <span style="color:#fbbf24;font-weight:700;float:right;">' + fmt(escrowStart) + '</span></div>' +
+    '<div><strong>At Closing Table (w/ Seller Concessions):</strong> <span style="color:#4ade80;font-weight:700;float:right;">$0 Due (+' + fmt(escrowStart) + ' Refund)</span></div>' +
+    '<div style="font-size:11.5px;color:#94a3b8;margin-top:6px;">Est. Closing (' + fmt(closeCost) + ') + up to 4% Seller Concessions (' + fmt(maxConc) + ') gives a <strong>' + fmt(cushion) + '</strong> cushion for prepaids/buydown so you bring $0 to closing and get your ' + fmt(escrowStart) + ' escrow refunded.</div>' +
+    '</div>' +
+    '<button type="button" onclick="document.getElementById(\'vaCleanVuModal\').style.display=\'none\'" style="margin-top:14px;width:100%;padding:10px;border-radius:8px;border:none;background:#2563eb;color:#fff;font-weight:700;font-size:14px;cursor:pointer;">Close</button>' +
+    '</div>';
 }
 
 function verifyISP(btn){
@@ -261,7 +248,7 @@ function verifyISP(btn){
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(addr).catch(() => {});
   }
   if (btn) { const orig = btn.innerText; btn.innerText = 'Checking FCC...'; setTimeout(() => { btn.innerText = orig; }, 2200); }
-  window.open('https://broadbandmap.fcc.gov/location-summary/fixed?address=' + encodeURIComponent(addr), '_blank');
+  window.open('https://fcc.gov' + encodeURIComponent(addr), '_blank');
 }
 
 async function unhideAll(){
@@ -284,8 +271,8 @@ document.addEventListener('click', function(e){
   if (!el) return;
   const txt = (el.innerText || '').trim();
   const c = el.closest('.card');
-  if (txt.includes('VU Payment') && c) { e.preventDefault(); calcVU(el); }
+  if (txt.includes('VU Payment')) { e.preventDefault(); calcVU(el); }
   else if (txt.includes('Verify 1G') && c) { e.preventDefault(); verifyISP(el); }
   else if ((txt.includes('Hide') && !txt.includes('Unhide')) && c) { e.preventDefault(); hideHome(el); }
   else if (txt.includes('Unhide All')) { e.preventDefault(); unhideAll(); }
-});
+}, true);
