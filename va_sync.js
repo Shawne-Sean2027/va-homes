@@ -194,6 +194,20 @@ function calcVU(btn){
   const closeCost = price * 0.0325;
   const maxConc = price * 0.04;
   const fmt = n => '$' + Math.round(n).toLocaleString();
+
+  let statusTxt = '⚠️ OVER MAX CAP ($4,035/mo) — Needs Seller Rate Buydown';
+  let statusBg = '#7f1d1d';
+  if (total <= 2217) {
+    statusTxt = '✅ CLEARS VU 620 LOAN NOW (Fits $2,217/mo Cap WITH $475 Car Loan)';
+    statusBg = '#065f46';
+  } else if (total <= 2692) {
+    statusTxt = '🟡 CLEARS VU 620 LOAN ONCE CAR PAID OFF (Fits $2,692/mo Cap)';
+    statusBg = '#78350f';
+  } else if (total <= 4035) {
+    statusTxt = '🔵 CLEARS VU 620 LOAN W/ NO CAR + SSDI (Fits $4,035/mo Cap)';
+    statusBg = '#1e3a8a';
+  }
+
   const m = document.getElementById('vuModal');
   if (m) {
     const setTxt = (id, v) => { const el = document.getElementById(id); if (el) el.innerText = v; };
@@ -203,10 +217,20 @@ function calcVU(btn){
     setTxt('mPI', fmt(pi) + ' / mo');
     setTxt('mIns', fmt(ins) + ' / mo');
     setTxt('mTotal', fmt(total) + ' / mo');
+    let banner = document.getElementById('vuClearanceBanner');
+    if (!banner) {
+      banner = document.createElement('div');
+      banner.id = 'vuClearanceBanner';
+      banner.style.cssText = 'margin:12px 0;padding:10px 12px;border-radius:8px;font-weight:700;font-size:13px;color:#fff;text-align:center;';
+      const box = m.querySelector('.modal-box') || m.firstElementChild;
+      if (box) box.insertBefore(banner, box.lastElementChild);
+    }
+    banner.style.background = statusBg;
+    banner.innerText = statusTxt;
     m.style.display = 'flex';
   } else {
     alert(
-      'Veterans United Zero-Down Estimate:\n' +
+      statusTxt + '\n\n' +
       'Purchase Price ($0 Down): ' + fmt(price) + '\n' +
       'VA Funding Fee (100% P&T Exempt): $0\n' +
       'Est. Closing (~3.25%): ' + fmt(closeCost) + ' (4% Seller Conc: ' + fmt(maxConc) + ')\n' +
@@ -231,7 +255,7 @@ function verifyISP(btn){
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(addr).catch(() => {});
   }
   if (btn) { const orig = btn.innerText; btn.innerText = 'Copied! Opening FCC...'; setTimeout(() => { btn.innerText = orig; }, 2200); }
-  window.open('https://fcc.gov', '_blank');
+  window.open('https://broadbandmap.fcc.gov/home', '_blank');
 }
 
 async function unhideAll(){
@@ -256,4 +280,6 @@ document.addEventListener('click', function(e){
   const c = el.closest('.card');
   if (txt.includes('VU Payment') && c) { e.preventDefault(); calcVU(el); }
   else if (txt.includes('Verify 1G') && c) { e.preventDefault(); verifyISP(el); }
+  else if ((txt.includes('Hide') && !txt.includes('Unhide')) && c) { e.preventDefault(); hideHome(el); }
+  else if (txt.includes('Unhide All')) { e.preventDefault(); unhideAll(); }
 });
