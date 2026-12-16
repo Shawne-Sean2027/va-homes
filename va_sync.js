@@ -68,11 +68,12 @@ function unstarByUrl(url){
 }
 
 function hideHome(btn){
-  const c = btn.closest('.card');
+  const c = btn ? btn.closest('.card') : null;
   if (!c) return;
   const url = c.dataset.url;
   const hid = getHidden();
   hid[url] = 1;
+  c.style.display = 'none';
   saveHidden(hid);
   pushCloudSync();
 }
@@ -254,8 +255,8 @@ function verifyISP(btn){
     } catch(e) {}
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(addr).catch(() => {});
   }
-  if (btn) { const orig = btn.innerText; btn.innerText = 'Copied! Opening FCC...'; setTimeout(() => { btn.innerText = orig; }, 2200); }
-  window.open('https://broadbandmap.fcc.gov/home', '_blank');
+  if (btn) { const orig = btn.innerText; btn.innerText = 'Checking FCC...'; setTimeout(() => { btn.innerText = orig; }, 2200); }
+  window.open('https://broadbandmap.fcc.gov/location-summary/fixed?address=' + encodeURIComponent(addr), '_blank');
 }
 
 async function unhideAll(){
@@ -283,3 +284,4 @@ document.addEventListener('click', function(e){
   else if ((txt.includes('Hide') && !txt.includes('Unhide')) && c) { e.preventDefault(); hideHome(el); }
   else if (txt.includes('Unhide All')) { e.preventDefault(); unhideAll(); }
 });
+

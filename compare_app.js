@@ -182,7 +182,7 @@ function openUtilities(url){
   document.getElementById('utSub').innerText = 'Schedule service start dates 5-7 business days before closing.';
   document.getElementById('utGrid').innerHTML = '<div class="util-card"><strong>&#9889; Electric</strong>' + u.elec + '</div><div class="util-card"><strong>&#128293; Gas / Propane</strong>' + u.gas + '</div><div class="util-card"><strong>&#128167; Water / Trash</strong>' + u.water + '</div><div class="util-card"><strong>&#127760; 1G+ Internet</strong>' + u.isp + '</div>';
   document.getElementById('utilDraft').value = 'Hi [Agent Name],\n\nCould you ask the listing agent for the seller\'s current utility provider names (Electric, Gas/Propane, Water/Sewer, Trash, and Fiber/Cable ISP) for ' + r.title + ' so we can schedule service transfers for closing day?\n\nThanks,\nSean';
-  document.getElementById('utLinks').innerHTML = '<a href="https://broadbandmap.fcc.gov/home" target="_blank" style="background:#15803d;color:#fff;border-color:#16a34a;">Verify Exact 1G+ Speed on FCC Map</a><a href="' + qSearch + '" target="_blank">Search Local City Utilities</a>' + (r.st === 'TX' ? '<a href="https://www.powertochoose.org" target="_blank">Compare TX Electric Rates</a>' : '');
+  document.getElementById('utLinks').innerHTML = '<a href="https://broadbandmap.fcc.gov/location-summary/fixed?address=' + encodeURIComponent(r.title) + '" target="_blank" style="background:#15803d;color:#fff;border-color:#16a34a;">Verify Exact 1G+ Speed on FCC Map</a><a href="' + qSearch + '" target="_blank">Search Local City Utilities</a>' + (r.st === 'TX' ? '<a href="https://www.powertochoose.org" target="_blank">Compare TX Electric Rates</a>' : '');
   document.getElementById('utilModal').style.display = 'flex';
 }
 function openFlightCheck(url){
@@ -220,4 +220,5 @@ function openOfferDraft(url){
   document.getElementById('offerModal').style.display = 'flex';
 }
 window.addEventListener('DOMContentLoaded', loadComparison);
+
 
