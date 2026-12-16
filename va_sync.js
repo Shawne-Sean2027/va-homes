@@ -1,4 +1,14 @@
-﻿let currentFilter = 'ALL';
+﻿function buildRealtorDetail(title){
+  const parts = String(title || '').split(',').map(p => p.trim());
+  if (parts.length >= 3) {
+    const street = parts[0].replace(/[^a-zA-Z0-9]+/g, '-').replace(/^-|-$/g, '');
+    const city = parts[1].replace(/[^a-zA-Z0-9]+/g, '-').replace(/^-|-$/g, '');
+    const stZip = parts[2].replace(/[^a-zA-Z0-9]+/g, '_').replace(/^_|_$/g, '');
+    return 'https://www.realtor.com/realestateandhomes-detail/' + street + '_' + city + '_' + stZip;
+  }
+  return 'https://www.realtor.com/realestateandhomes-detail/' + String(title || '').replace(/[^a-zA-Z0-9]+/g, '-').replace(/^-|-$/g, '');
+}
+let currentFilter = 'ALL';
 const SYNC_BIN = '6b1e2c8d9ae09061bbaaee85';
 const SYNC_KEY = '$2a$10$1PGjX5QqpkGaoenRtcW5huzMz8ovFXSJuGbn60NNlK4FV52BzhL/e';
 const SYNC_API = 'https://api.jsonbin.io/v3/b/';
@@ -252,6 +262,7 @@ function showVU(title, price, st){
 }
 
 window.addEventListener('DOMContentLoaded', () => { importWLFromUrl(); refreshWLUI(); pullCloudSync(); });
+
 
 
 
