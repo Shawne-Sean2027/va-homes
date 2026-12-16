@@ -289,5 +289,3 @@ document.addEventListener('click', function(e){
   else if ((txt.includes('Hide') && !txt.includes('Unhide')) && c) { e.preventDefault(); hideHome(el); }
   else if (txt.includes('Unhide All')) { e.preventDefault(); unhideAll(); }
 });
-
-
