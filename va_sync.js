@@ -260,3 +260,9 @@ function shareWatchlist(){
 window.unhideAll = hideHome;
 window.showVU = calcVU;
 window.checkSpeed = verifyISP;
+
+// Auto-aliases for single & double quoted onclick names
+window.toggleStar = calcVU;
+window.hideCard = hideHome;
+window.showVU = calcVU;
+window.checkSpeed = verifyISP;
