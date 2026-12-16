@@ -1,4 +1,29 @@
-﻿function buildRealtorDetail(title){ return 'https://www.realtor.com/'; }
+﻿function copyAndOpenRealtor(btn, addr){
+  if (addr) {
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = addr;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      ta.setSelectionRange(0, 99999);
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+    } catch(e) {}
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(addr).catch(()=>{});
+    }
+  }
+  if (btn) {
+    const orig = btn.innerText;
+    btn.innerText = 'Copied! Opening...';
+    setTimeout(() => { btn.innerText = orig; }, 2200);
+  }
+  window.open('https://www.realtor.com/', '_blank');
+}
+function buildRealtorDetail(title){ return 'https://www.realtor.com/'; }
 function syncCopyText(txt){
   if (!txt) return;
   try {
@@ -289,4 +314,5 @@ document.addEventListener('click', function(e){
   const addr = (row && row.dataset && row.dataset.title) ? row.dataset.title : (titleEl ? titleEl.innerText.trim() : '');
   syncCopyText(addr);
 });
+
 

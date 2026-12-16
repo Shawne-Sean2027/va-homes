@@ -1,4 +1,29 @@
-﻿function buildRealtorDetail(title){ return 'https://www.realtor.com/'; }
+﻿function copyAndOpenRealtor(btn, addr){
+  if (addr) {
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = addr;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      ta.setSelectionRange(0, 99999);
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+    } catch(e) {}
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(addr).catch(()=>{});
+    }
+  }
+  if (btn) {
+    const orig = btn.innerText;
+    btn.innerText = 'Copied! Opening...';
+    setTimeout(() => { btn.innerText = orig; }, 2200);
+  }
+  window.open('https://www.realtor.com/', '_blank');
+}
+function buildRealtorDetail(title){ return 'https://www.realtor.com/'; }
 function syncCopyText(txt){
   if (!txt) return;
   try {
@@ -160,7 +185,7 @@ function renderTable(){
       '<button type="button" class="m-btn" onclick="openMoveQuote(\'' + safeUrl + '\')">&#128666; Moving Quote</button>' +
       '<button type="button" class="u-btn" onclick="openUtilities(\'' + safeUrl + '\')">&#9889; Utilities</button>' +
       (r.st === 'AZ' ? '<button type="button" class="f-btn" onclick="openFlightCheck(\'' + safeUrl + '\')">&#9992;&#65039; Flights (MEM)</button>' : '') +
-      '<a class="lz" href="' + zUrl + '" target="_blank">Zillow</a><a class="lr" href="' + rUrl + '" target="_blank">Realtor</a>';
+      '<a class="lz" href="' + zUrl + '" target="_blank">Zillow</a><button type="button" class="lr" style="border:none;cursor:pointer;padding:5px 9px;border-radius:5px;font-size:12px;font-weight:600;color:#fff;" onclick="copyAndOpenRealtor(this, \'' + r.title.replace(/'/g, "\\'") + '\')">Realtor</button>';
     return '<tr><td><strong>#' + (idx + 1) + '</strong></td><td><a class="addr" href="' + r.url + '" target="_blank">' + r.title + '</a>' + (r.hasGen ? '<br><span style="display:inline-block;margin-top:4px;padding:2px 8px;border-radius:999px;font-size:11px;font-weight:700;background:#064e3b;color:#6ee7b7;border:1px solid #10b981;">&#9889; Whole-Home Generator (+15% Value Boost)</span>' : '') + '</td><td><strong>' + fmt(r.price) + '</strong><br><span style="font-size:12px;color:#4ade80;font-weight:600;">' + (r.sqft > 0 ? '$' + Math.round(r.ppsf) + '/sqft (' + r.sqft.toLocaleString() + ' sqft)' : 'SqFt n/a') + '</span></td><td><strong>' + fmt(r.total) + '/mo</strong><br><span style="font-size:12px;color:#94a3b8;">P&amp;I ' + fmt(r.pi) + ' + Ins ' + fmt(r.ins) + ' (' + r.st + ')</span></td><td><strong>Start Escrow (1%): ' + fmt(r.price * 0.01) + '</strong><br><span style="font-size:12px;color:#4ade80;font-weight:600;">At Closing: $0 Due (+' + fmt(r.price * 0.01) + ' Refund)</span><br><span style="font-size:11px;color:#94a3b8;">Seller Credit: ' + fmt(r.price * 0.0325) + ' (4% max: ' + fmt(r.price * 0.04) + ')</span></td><td>' + badge + '</td><td class="links">' + btns + '</td></tr>';
   }).join('');
 }
@@ -254,4 +279,6 @@ document.addEventListener('click', function(e){
   const addr = (row && row.dataset && row.dataset.title) ? row.dataset.title : (titleEl ? titleEl.innerText.trim() : '');
   syncCopyText(addr);
 });
+
+
 
