@@ -182,3 +182,76 @@ async function pushCloudSync(){
 }
 
 window.addEventListener('DOMContentLoaded', () => { refreshWLUI(); pullCloudSync(); setInterval(pullCloudSync, 30000); });
+
+function calcVU(btn){
+  const c = btn ? btn.closest('.card') : null;
+  if (!c) return;
+  const price = parseInt(String(c.dataset.price || '0').replace(/[^0-9]/g, ''), 10) || 0;
+  const st = c.dataset.state || 'AZ';
+  const r = 6.875 / 100 / 12;
+  const pi = price * (r * Math.pow(1 + r, 360)) / (Math.pow(1 + r, 360) - 1);
+  const ins = st === 'TX' ? 285 : (st === 'MO' ? 235 : (st === 'TN' ? 210 : 185));
+  const total = pi + ins;
+  const closeCost = price * 0.0325;
+  const maxConc = price * 0.04;
+  const fmt = n => '$' + Math.round(n).toLocaleString();
+  const m = document.getElementById('vuModal');
+  if (!m) {
+    alert(
+      'Veterans United Zero-Down Estimate:\n' +
+      'Purchase Price ( Down): ' + fmt(price) + '\n' +
+      'VA Funding Fee (100% P&T Exempt): \n' +
+      'Est. Closing (~3.25%): ' + fmt(closeCost) + ' (4% Seller Conc: ' + fmt(maxConc) + ')\n' +
+      'Principal & Interest (6.875%): ' + fmt(pi) + '/mo\n' +
+      '100% Disabled Vet Tax / HOA: /mo\n' +
+      'Est. ' + st + ' Insurance: ' + fmt(ins) + '/mo\n' +
+      'Est. Total Monthly Payment: ' + fmt(total) + '/mo'
+    );
+    return;
+  }
+  const setTxt = (id, v) => { const el = document.getElementById(id); if (el) el.innerText = v; };
+  setTxt('mPrice', fmt(price));
+  setTxt('mClose', fmt(closeCost));
+  setTxt('mConc', fmt(maxConc));
+  setTxt('mPI', fmt(pi) + ' / mo');
+  setTxt('mIns', fmt(ins) + ' / mo');
+  setTxt('mTotal', fmt(total) + ' / mo');
+  m.style.display = 'flex';
+}
+
+function verifyISP(btn){
+  const c = btn ? btn.closest('.card') : null;
+  const addr = c ? (c.dataset.title || '') : '';
+  if (addr) {
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = addr; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.left = '-9999px';
+      document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0, 99999);
+      document.execCommand('copy'); document.body.removeChild(ta);
+    } catch(e) {}
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(addr).catch(() => {});
+  }
+  if (btn) { const orig = btn.innerText; btn.innerText = 'Copied! Opening FCC...'; setTimeout(() => { btn.innerText = orig; }, 2200); }
+  window.open('https://broadbandmap.fcc.gov/home', '_blank');
+}
+
+async function unhideAll(){
+  if (!confirm('Restore all hidden homes across all devices?')) return;
+  localStorage.removeItem('va_hidden');
+  refreshWLUI();
+  try {
+    const res = await fetch(SYNC_API + SYNC_BIN + '/latest', { headers: { 'X-Master-Key': SYNC_KEY, 'X-Bin-Meta': 'false' } });
+    const cur = res.ok ? await res.json() : { wl: {}, wait: {} };
+    await fetch(SYNC_API + SYNC_BIN, {
+      method: 'PUT',
+      headers: { 'Content-Type': 'application/json', 'X-Master-Key': SYNC_KEY },
+      body: JSON.stringify({ wl: cur.wl || {}, hid: {}, wait: cur.wait || {} })
+    });
+  } catch(e) {}
+}
+
+function shareWatchlist(){
+  const url = window.location.origin + window.location.pathname;
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).catch(() => {});
+  alert('Watchlist sync link copied to clipboard:\n' + url);
+}
