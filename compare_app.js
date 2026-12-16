@@ -1,6 +1,4 @@
-﻿function buildRealtorDetail(title){
-  return 'https://www.realtor.com/realestateandhomes-search?q=' + encodeURIComponent(String(title || ''));
-}
+﻿function buildRealtorDetail(title){ return 'https://www.realtor.com/'; }
 function syncCopyText(txt){
   if (!txt) return;
   try {
@@ -256,3 +254,4 @@ document.addEventListener('click', function(e){
   const addr = (row && row.dataset && row.dataset.title) ? row.dataset.title : (titleEl ? titleEl.innerText.trim() : '');
   syncCopyText(addr);
 });
+
