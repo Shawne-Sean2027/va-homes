@@ -1,4 +1,7 @@
-﻿function copyAndOpenRealtor(btn, addr){
+﻿function copyAndOpenRealtor(btn){
+  const row = btn ? btn.closest('.card, tr') : null;
+  const titleEl = row ? row.querySelector('a.title, a.addr') : null;
+  const addr = (row && row.dataset && row.dataset.title) ? row.dataset.title : (titleEl ? titleEl.innerText.trim() : '');
   if (addr) {
     try {
       const ta = document.createElement('textarea');
@@ -279,6 +282,8 @@ document.addEventListener('click', function(e){
   const addr = (row && row.dataset && row.dataset.title) ? row.dataset.title : (titleEl ? titleEl.innerText.trim() : '');
   syncCopyText(addr);
 });
+
+
 
 
 
