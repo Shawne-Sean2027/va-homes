@@ -199,11 +199,11 @@ function calcVU(btn){
   if (!m) {
     alert(
       'Veterans United Zero-Down Estimate:\n' +
-      'Purchase Price ( Down): ' + fmt(price) + '\n' +
+      'Purchase Price ($0 Down): ' + fmt(price) + '\n' +
       'VA Funding Fee (100% P&T Exempt): \n' +
       'Est. Closing (~3.25%): ' + fmt(closeCost) + ' (4% Seller Conc: ' + fmt(maxConc) + ')\n' +
       'Principal & Interest (6.875%): ' + fmt(pi) + '/mo\n' +
-      '100% Disabled Vet Tax / HOA: /mo\n' +
+      '100% Disabled Vet Tax / HOA: $0/mo\n' +
       'Est. ' + st + ' Insurance: ' + fmt(ins) + '/mo\n' +
       'Est. Total Monthly Payment: ' + fmt(total) + '/mo'
     );
@@ -255,3 +255,8 @@ function shareWatchlist(){
   if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).catch(() => {});
   alert('Watchlist sync link copied to clipboard:\n' + url);
 }
+
+// Auto-aliases for HTML button onclick names
+window.unhideAll = hideHome;
+window.showVU = calcVU;
+window.checkSpeed = verifyISP;
