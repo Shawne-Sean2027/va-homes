@@ -101,3 +101,29 @@ def get_va_info(title, st=""):
     if any(x in t for x in ["branson","springfield","ozark","nixa","republic"]): return ("Springfield / Branson VA Clinic", "~10-30 min")
     if any(x in t for x in ["warrensburg","sedalia","lee"]): return ("Warrensburg / Kansas City VAMC", "~10-45 min")
     return ("Nearest VA Medical Center", "~15-40 min")
+
+def get_base_info(title, st=""):
+    t = (title or "").lower()
+    st = (st or "").upper()
+    if st == "AZ":
+        if any(x in t for x in ["sierra vista","huachuca","benson","bisbee"]): return ("Fort Huachuca", "~5-15 min")
+        if any(x in t for x in ["tucson","vail","sahuarita","green valley","marana","oro valley"]): return ("Davis-Monthan AFB", "~15-30 min")
+        if any(x in t for x in ["glendale","peoria","surprise","goodyear","avondale","buckeye","phoenix"]): return ("Luke AFB", "~15-35 min")
+        if "yuma" in t: return ("MCAS Yuma", "~10-20 min")
+        return ("Nearest AZ Military Base", "~25-55 min")
+    if st == "TN":
+        if any(x in t for x in ["clarksville","springfield","ashland city"]): return ("Fort Campbell", "~10-25 min")
+        if any(x in t for x in ["tullahoma","manchester","murfreesboro","shelbyville"]): return ("Arnold AFB", "~15-35 min")
+        if any(x in t for x in ["millington","dyersburg","tiptonville","union city"]): return ("NSA Mid-South", "~20-55 min")
+        return ("Nearest TN Guard / Reserve Hub", "~20-40 min")
+    if st == "TX":
+        if any(x in t for x in ["san antonio","new braunfels","schertz","cibolo","seguin","boerne"]): return ("JBSA Randolph / Fort Sam", "~15-30 min")
+        if any(x in t for x in ["killeen","temple","belton","waco"]): return ("Fort Cavazos", "~10-35 min")
+        if any(x in t for x in ["fort worth","arlington","weatherford","burleson","dallas"]): return ("NAS JRB Fort Worth", "~15-35 min")
+        if "el paso" in t: return ("Fort Bliss", "~10-25 min")
+        if "corpus christi" in t: return ("NAS Corpus Christi", "~15-25 min")
+        if "abilene" in t: return ("Dyess AFB", "~10-20 min")
+        return ("Nearest TX Military Installation", "~20-45 min")
+    if any(x in t for x in ["warrensburg","sedalia","lee","blue springs","independence"]): return ("Whiteman AFB", "~15-40 min")
+    if any(x in t for x in ["rolla","waynesville","st robert","lebanon"]): return ("Fort Leonard Wood", "~10-30 min")
+    return ("Nearest MO Military Base", "~25-50 min")
