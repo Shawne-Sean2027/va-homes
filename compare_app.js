@@ -178,11 +178,11 @@ function openUtilities(url){
   } else if (r.st === 'TX') { u = { elec: 'Deregulated Electric — compare plans at PowerToChoose.org (or CPS/Austin Energy)', gas: 'Atmos Energy (888-286-6700) or CenterPoint', water: 'Municipal City Water/Sewer/Trash (or MUD)', isp: 'AT&T Fiber, Frontier Fiber, Google Fiber, or Spectrum' }; }
   else { u = { elec: 'City Utilities of Springfield (417-863-9000), Liberty (800-206-2300), or Evergy', gas: 'Spire Missouri (800-582-1234)', water: 'Municipal City Water/Sewer/Trash', isp: 'Quantum/Brightspeed Fiber (1G+) or Mediacom Xtream' }; }
   const qSearch = 'https://google.com' + encodeURIComponent(r.title + ' electric water utility providers');
-  const fccUrl = 'https://fcc.gov' + encodeURIComponent(r.title);
+  const fccUrl = 'https://broadbandmap.fcc.gov/location-summary/fixed?address=' + encodeURIComponent(r.title);
   document.getElementById('utTitle').innerText = 'Utilities & 1G+ Internet: ' + r.title;
   document.getElementById('utSub').innerText = 'Schedule service start dates 5-7 business days before closing.';
   document.getElementById('utGrid').innerHTML = '<div class="util-card"><strong>&#9889; Electric</strong>' + u.elec + '</div><div class="util-card"><strong>&#128293; Gas / Propane</strong>' + u.gas + '</div><div class="util-card"><strong>&#128167; Water / Trash</strong>' + u.water + '</div><div class="util-card"><strong>&#127760; 1G+ Internet</strong>' + u.isp + '</div>';
-  document.getElementById('utilDraft').value = 'Hi [Agent Name],\n\nCould you ask the listing agent for the seller\'s current utility provider names (Electric, Gas/Propane, Water/Sewer, Trash, and Fiber/Cable ISP) for ' + r.title + ' so we can schedule service transfers for closing day?\n\nThanks,\nSean';
+  document.getElementById('utilDraft').value = ['Hi [Agent Name],', '', 'Could you ask the listing agent for the seller\'s current utility provider names (Electric, Gas/Propane, Water/Sewer, Trash, and Fiber/Cable ISP) for ' + r.title + ' so we can schedule service transfers for closing day?', '', 'Thanks,', 'Sean'].join('\n');
   document.getElementById('utLinks').innerHTML = '<a href="' + fccUrl + '" target="_blank" style="background:#15803d;color:#fff;border-color:#16a34a;">Verify Exact 1G+ Speed on FCC Map</a><a href="' + qSearch + '" target="_blank">Search Local City Utilities</a>' + (r.st === 'TX' ? '<a href="https://powertochoose.org" target="_blank">Compare TX Electric Rates</a>' : '');
   document.getElementById('utilModal').style.display = 'flex';
 }
@@ -209,7 +209,7 @@ function openMoveQuote(url){
   const est = r.st === 'TN' ? '$4,500 - $7,500' : (r.st === 'AZ' ? '$8,500 - $13,500' : '$6,000 - $9,800');
   document.getElementById('mvTitle').innerText = 'Full-Service Moving Quote: ' + r.title;
   document.getElementById('mvSub').innerText = 'From 212 Cherry St, Tiptonville, TN 38079 | Est. White-Glove Range: ' + est;
-  document.getElementById('moveDraft').value = 'Subject: Binding Not-to-Exceed Full-Service Moving Quote (38079 to ' + r.st + ')\n\nHello,\n\nWe are requesting a Binding Not-to-Exceed quote (with virtual video walkthrough) for a full-service white-glove move:\n\nOrigin: 212 Cherry St, Tiptonville, TN 38079\nDestination: ' + r.title + '\nHome Size: 1,650 - 2,400 sq ft (3+ Bed, 2+ Bath, 2-Car Garage)\n\nRequired Services:\n1. Full-home packing (all boxes, wrap, dish packs, mattress bags).\n2. Furniture disassembly & full loading at 212 Cherry St, Tiptonville, TN.\n3. Direct transport & room-by-room placement into marked rooms.\n4. Specialty Item: Vertical pellet BBQ smoker (cleaned/emptied).\n5. Medical Lifting Restriction: Strict 10-lb lifting limit — full white-glove pack, reassembly & room placement required.\n\nPlease include your USDOT/MC license number and virtual survey availability.\n\nThank you,\nSean';
+  document.getElementById('moveDraft').value = ['Subject: Binding Not-to-Exceed Full-Service Moving Quote (38079 to ' + r.st + ')', '', 'Hello,', '', 'We are requesting a Binding Not-to-Exceed quote (with virtual video walkthrough) for a full-service white-glove move:', '', 'Origin: 212 Cherry St, Tiptonville, TN 38079', 'Destination: ' + r.title, 'Home Size: 1,650 - 2,400 sq ft (3+ Bed, 2+ Bath, 2-Car Garage)', '', 'Required Services:', '1. Full-home packing (all boxes, wrap, dish packs, mattress bags).', '2. Furniture disassembly & full loading at 212 Cherry St, Tiptonville, TN.', '3. Direct transport & room-by-room placement into marked rooms.', '4. Specialty Item: Vertical pellet BBQ smoker (cleaned/emptied).', '5. Medical Lifting Restriction: Strict 10-lb lifting limit - full white-glove pack, reassembly & room placement required.', '', 'Please include your USDOT/MC license number and virtual survey availability.', '', 'Thank you,', 'Sean'].join('\n');
   document.getElementById('moveModal').style.display = 'flex';
 }
 function openOfferDraft(url){
@@ -217,11 +217,12 @@ function openOfferDraft(url){
   const closeEst = fmt(r.price * 0.0325), concMax = fmt(r.price * 0.04);
   document.getElementById('offTitle').innerText = 'Draft Offer: ' + r.title;
   document.getElementById('offSub').innerText = 'List Price: ' + fmt(r.price) + ' | Est. Payment: ' + fmt(r.total) + '/mo';
-  document.getElementById('agentDraft').value = 'Hi [Agent Name],\n\nWe are ready to submit a VA Zero-Down offer on:\nProperty: ' + r.title + '\nOffer Price: ' + fmt(r.price) + ' (100% VA Financing, $0 Down)\nListing: ' + r.url + '\n\nPlease include:\n1. VA Amendatory / Escape Clause & VA Financing Contingency.\n2. Seller-paid closing costs (est. ' + closeEst + ') + up to ' + concMax + ' (4% VA max) in seller concessions.\n3. Seller-paid Termite (WDI) inspection & repairs.\n4. Confirmation of county road maintenance, water/sewer, and MLS floor plan.\n\nThanks,\nSean';
-  document.getElementById('vuDraft').value = 'Hi [Veterans United Loan Officer],\n\nPlease issue an updated Pre-Approval Letter and Loan Estimate for:\nProperty: ' + r.title + '\nPrice: ' + fmt(r.price) + ' | VA 30-Yr Fixed ($0 Down)\nStatus: 100% P&T Disabled Veteran ($0 VA Funding Fee & $0 ' + r.st + ' Property Tax)\nConcessions: Seller-paid closing costs (est. ' + closeEst + ') + up to ' + concMax + ' (4% VA max).\n\nThank you,\nSean';
+  document.getElementById('agentDraft').value = ['Hi [Agent Name],', '', 'We are ready to submit a VA Zero-Down offer on:', 'Property: ' + r.title, 'Offer Price: ' + fmt(r.price) + ' (100% VA Financing,  Down)', 'Listing: ' + r.url, '', 'Please include:', '1. VA Amendatory / Escape Clause & VA Financing Contingency.', '2. Seller-paid closing costs (est. ' + closeEst + ') + up to ' + concMax + ' (4% VA max) in seller concessions.', '3. Seller-paid Termite (WDI) inspection & repairs.', '4. Confirmation of county road maintenance, water/sewer, and MLS floor plan.', '', 'Thanks,', 'Sean'].join('\n');
+  document.getElementById('vuDraft').value = ['Hi [Veterans United Loan Officer],', '', 'Please issue an updated Pre-Approval Letter and Loan Estimate for:', 'Property: ' + r.title, 'Price: ' + fmt(r.price) + ' | VA 30-Yr Fixed ( Down)', 'Status: 100% P&T Disabled Veteran ( VA Funding Fee &  ' + r.st + ' Property Tax)', 'Concessions: Seller-paid closing costs (est. ' + closeEst + ') + up to ' + concMax + ' (4% VA max).', '', 'Thank you,', 'Sean'].join('\n');
   document.getElementById('offerModal').style.display = 'flex';
 }
 window.addEventListener('DOMContentLoaded', loadComparison);
+
 
 
 
