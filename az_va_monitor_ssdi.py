@@ -1,4 +1,4 @@
-from slpa_jobs import get_slpa_info
+from slpa_jobs import get_slpa_info, get_parents_drive
 import urllib.parse
 import csv, io, json, os, re, sys, time, urllib.parse, urllib.request, webbrowser
 
@@ -165,6 +165,9 @@ def build_html(new_homes, still_active):
             r_link = make_realtor_url(info['title'])
             f_flag = "1" if info.get("fenced") else "0"
             slpa_lvl, slpa_lbl = get_slpa_info(info['title'], st)
+            p_mins, p_str, p_url = get_parents_drive(info['title'], st)
+            p_color = '#4ade80' if p_mins <= 90 else ('#fbbf24' if p_mins <= 270 else '#cbd5e1')
+            p_badge = f" ? <a href='{p_url}' target='_blank' style='color:{p_color};text-decoration:none;font-weight:600;' title='Open route to 19118 Midland Dr, Shawnee KS'>?? {p_str} to Parents</a>"
             slpa_flag = '1' if slpa_lvl == 'strong' else '0'
             slpa_badge = f" ? <strong style='color:#93c5fd;background:#1e3a8a;padding:2px 7px;border-radius:4px;border:1px solid #3b82f6;'>?? {slpa_lbl}</strong>" if slpa_lvl == 'strong' else (f" ? <strong style='color:#fcd34d;background:#451a03;padding:2px 7px;border-radius:4px;border:1px solid #d97706;'>?? {slpa_lbl}</strong>" if slpa_lvl == 'mod' else f" ? <span style='color:#94a3b8;'>?? {slpa_lbl}</span>")
             a_flag = '1' if info.get('lot_sqft', 0) >= 43560 or '1acre' in STATE_FILE else '0'
@@ -175,7 +178,7 @@ def build_html(new_homes, still_active):
             html.append(
                 f"<div class='{card_cls}' data-state='{st}' data-fenced='{f_flag}' data-acre='{a_flag}' data-gen='{g_flag}' data-slpa='{slpa_flag}' data-url='{url}' data-title='{safe_t}' data-price='{info['price']}'>"
                 f"<div class='info'><a class='title' href='{url}' target='_blank'>{info['title']}</a>"
-                f"<div class='meta'><strong>{info['price']}</strong> • {info['specs']} • {sub_txt}{f_badge}{g_badge}{a_badge}{slpa_badge}</div></div>"
+                f"<div class='meta'><strong>{info['price']}</strong> • {info['specs']} • {sub_txt}{f_badge}{g_badge}{a_badge}{slpa_badge}{p_badge}</div></div>"
                 f"<div class='actions'><button type='button' class='btn-star' onclick='toggleStar(this)'>&#9734; Save</button><button type='button' class='btn-hide' onclick='hideCard(this)'>&#10005; Hide</button>"
                 f"<button type='button' class='btn-va' onclick=\"showVU('{safe_t}', {p_num}, '{st}')\">VU Payment (620)</button>"
                 f"<a class='btn-zillow' href='{z_link}' target='_blank'>Open on Zillow</a>"

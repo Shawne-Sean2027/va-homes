@@ -1,4 +1,7 @@
-import re
+﻿import re, math, urllib.parse
+
+PARENTS_ADDR = "19118 Midland Dr, Shawnee, KS 66218"
+PARENTS_LAT, PARENTS_LON = 39.0136, -94.8080
 
 STRONG_HUBS = {
     "AZ": ["tucson","marana","oro valley","vail","sahuarita","green valley","phoenix","mesa","chandler","gilbert","glendale","peoria","scottsdale","tempe","surprise","goodyear","avondale","queen creek","san tan valley","maricopa","casa grande","apache junction","buckeye"],
@@ -14,6 +17,27 @@ MOD_HUBS = {
     "MO": ["columbia","jefferson city","joplin","st joseph","saint joseph","cape girardeau","sedalia","rolla","warrensburg","branson","poplar bluff"]
 }
 
+CITY_COORDS = {
+    "kansas city":(39.0997,-94.5786),"independence":(39.0911,-94.4155),"lee's summit":(38.9108,-94.3822),"lees summit":(38.9108,-94.3822),
+    "blue springs":(39.0169,-94.2816),"liberty":(39.2461,-94.4191),"belton":(38.8120,-94.5319),"warrensburg":(38.7628,-93.7360),
+    "sedalia":(38.7045,-93.2283),"st joseph":(39.7675,-94.8467),"saint joseph":(39.7675,-94.8467),"columbia":(38.9517,-92.3341),
+    "jefferson city":(38.5767,-92.1735),"springfield":(37.2090,-93.2923),"nixa":(37.0434,-93.2944),"ozark":(37.0209,-93.2060),
+    "republic":(37.1201,-93.4802),"branson":(36.6437,-93.2185),"joplin":(37.0842,-94.5133),"rolla":(37.9514,-91.7713),
+    "st louis":(38.6270,-90.1994),"saint louis":(38.6270,-90.1994),"st charles":(38.7881,-90.4974),"o'fallon":(38.8106,-90.6998),
+    "wentzville":(38.8114,-90.8529),"cape girardeau":(37.3059,-89.5181),"poplar bluff":(36.7570,-90.3929),
+    "tiptonville":(36.3784,-89.4717),"union city":(36.4242,-89.0570),"martin":(36.3434,-88.8503),"dyersburg":(36.0345,-89.3856),
+    "jackson":(35.6145,-88.8139),"clarksville":(36.5298,-87.3595),"nashville":(36.1627,-86.7816),"murfreesboro":(35.8456,-86.3903),
+    "cookeville":(36.1628,-85.5016),"chattanooga":(35.0456,-85.3097),"knoxville":(35.9606,-83.9207),"johnson city":(36.3134,-82.3535),
+    "dallas":(32.7767,-96.7970),"fort worth":(32.7555,-97.3308),"waco":(31.5493,-97.1467),"austin":(30.2672,-97.7431),
+    "san antonio":(29.4241,-98.4936),"houston":(29.7604,-95.3698),"lubbock":(33.5779,-101.8552),"wolfforth":(33.5065,-102.0110),
+    "amarillo":(35.2220,-101.8313),"el paso":(31.7619,-106.4850),"corpus christi":(27.8006,-97.3964),"tyler":(32.3513,-95.3011),
+    "phoenix":(33.4484,-112.0740),"tucson":(32.2226,-110.9747),"marana":(32.4367,-111.2254),"vail":(32.0479,-110.7120),
+    "sahuarita":(31.9576,-110.9557),"casa grande":(32.8795,-111.7574),"sierra vista":(31.5455,-110.2773),
+    "prescott":(34.5400,-112.4685),"flagstaff":(35.1983,-111.6513),"yuma":(32.6927,-114.6277),"lake havasu city":(34.4839,-114.3225)
+}
+
+STATE_CENTER = {"MO": (38.3, -92.5), "TN": (35.8, -86.4), "TX": (31.5, -98.5), "AZ": (33.2, -111.5)}
+
 def get_slpa_info(title, state=""):
     t = (title or "").lower()
     st = (state or "").upper()
@@ -27,3 +51,25 @@ def get_slpa_info(title, state=""):
         if city in t:
             return ("mod", "Moderate SLPA (≤30m)")
     return ("low", "SLPA: Rural (>30m)")
+
+def get_parents_drive(title, state=""):
+    t = (title or "").lower()
+    st = (state or "").upper()
+    lat, lon = STATE_CENTER.get(st, (33.2, -111.5))
+    for city, coords in CITY_COORDS.items():
+        if city in t:
+            lat, lon = coords
+            break
+    r = 3958.8
+    p1, p2 = math.radians(PARENTS_LAT), math.radians(lat)
+    dp, dl = math.radians(lat - PARENTS_LAT), math.radians(lon - PARENTS_LON)
+    a = math.sin(dp/2)**2 + math.cos(p1)*math.cos(p2)*math.sin(dl/2)**2
+    road_mi = 2 * r * math.asin(math.sqrt(a)) * 1.18
+    mins = int(round((road_mi / 62.0) * 60))
+    if mins < 60:
+        d_str = f"{mins} min"
+    else:
+        hrs, rem = divmod(mins, 60)
+        d_str = f"{hrs} hr {rem} min" if rem >= 5 else f"{hrs} hr"
+    maps_url = "https://google.com" + urllib.parse.quote(title or "") + "&destination=" + urllib.parse.quote(PARENTS_ADDR)
+    return (mins, d_str, maps_url)
