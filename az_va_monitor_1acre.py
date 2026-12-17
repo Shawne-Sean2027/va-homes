@@ -134,7 +134,7 @@ def build_html(new_homes, still_active):
         ".row.total{font-weight:700;font-size:16px;color:#93c5fd;border-top:2px solid #3b82f6;border-bottom:none;margin-top:6px;padding-top:10px;}",
         ".badge{background:#0f172a;color:#bfdbfe;padding:10px;border-radius:6px;font-size:13px;margin-top:14px;line-height:1.45;border:1px solid #334155;}",
         ".close-btn{margin-top:16px;width:100%;padding:10px;background:#2563eb;color:#fff;border:none;border-radius:6px;font-weight:600;cursor:pointer;}</style></head><body>",
-        f"<h2>VA 1+ Acre Home Monitor: AZ, TN, TX &amp; MO (Veterans United 620) — {time.strftime('%B %d, %Y')}</h2>",
+        f"<div style='display:flex;align-items:center;gap:14px;margin-bottom:8px;'><img src='base_to_home_va_logo.png' alt='Base to Home VA' style='height:62px;width:auto;background:#ffffff;padding:4px 8px;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,0.4);'><h2>VA 1+ Acre Home Monitor: AZ, TN, TX &amp; MO (Veterans United 620) — {time.strftime('%B %d, %Y')}</h2></div>",
         f"<div class='sub'>Max Price: ${MAX_PRICE:,} ($0 Down / $0 100% Vet Tax / $0 HOA / 1990+ / 1+ Acre) • 3+ Bed, 2+ Bath, 1,650+ SqFt, 2+ Garage • 1G+ Markets</div>",
         "<div class='tabs'>",
         "<button class='tab active' onclick=\"filterSt('ALL', this)\">All States</button>",
