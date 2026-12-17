@@ -102,6 +102,12 @@ def run_hh_scan(min_price, max_price, min_lot_sqft=0):
             desc = _s(row.get("text")).lower()
             has_gen = bool(re.search(r"generac|whole[- ]home generator|standby generator|backup generator", desc))
             has_fence = bool(re.search(r"fenced|privacy fence|block wall|chain link|enclosed yard", desc))
+            has_1story = bool(re.search(r"single[- ]?story|single[- ]?level|one[- ]?story|ranch style|no stairs|zero[- ]?step", desc))
+            has_ada = bool(re.search(r"handicap|wheelchair|ada accessible|roll[- ]?in shower|wide doorways|grab bars|ramp|accessible", desc))
+            has_rv = bool(re.search(r"rv parking|rv gate|rv pad|boat parking|camper parking|30[- ]?amp|50[- ]?amp", desc))
+            has_solar = bool(re.search(r"owned solar|solar owned|paid[- ]?off solar|solar paid", desc))
+            has_pool = bool(re.search(r"private pool|in[- ]?ground pool|inground pool|heated pool|saltwater pool|swimming pool", desc))
+            has_credit = bool(re.search(r"seller credit|closing cost|rate buydown|buy[- ]?down|concessions|motivated seller", desc))
             has_casita = bool(re.search(r"next[- ]?gen|casita|in[- ]?law|mother[- ]?in[- ]?law|guest house|guest quarters|guest suite|separate living quarters|\badu\b", desc))
             has_shop = bool(re.search(r"detached garage|detached shop|workshop|pole barn|outbuilding|metal building|rv garage|boat storage|\bbarn\b", desc))
             has_bsmt = bool(re.search(r"basement|walk[- ]?out|lower level|storm shelter", desc))
@@ -109,7 +115,7 @@ def run_hh_scan(min_price, max_price, min_lot_sqft=0):
             title = f"{addr}, {city}, {actual_st} {zip_c}".strip()
             lot_str = f" | {lot_sqft:,} sqft lot" if lot_sqft > 0 else ""
             specs = f"{beds} bd | {baths:.1f} ba | {sqft:,} sqft{lot_str} | Built {yr} | {int(g_num if g_num >= 2 else 2)} Garage"
-            results[url] = {"title": title, "price": f"${price:,}", "state": actual_st, "status": "Active", "specs": specs, "url": url, "fenced": has_fence, "casita": has_casita, "shop": has_shop, "bsmt": has_bsmt, "casita": has_casita, "gen": has_gen, "lot_sqft": lot_sqft}
+            results[url] = {"title": title, "price": f"${price:,}", "state": actual_st, "status": "Active", "specs": specs, "url": url, "fenced": has_fence, "story1": has_1story, "ada": has_ada, "rv": has_rv, "solar": has_solar, "pool": has_pool, "credit": has_credit, "casita": has_casita, "shop": has_shop, "bsmt": has_bsmt, "casita": has_casita, "gen": has_gen, "lot_sqft": lot_sqft}
     return results
 
 

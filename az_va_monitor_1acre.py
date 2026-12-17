@@ -163,6 +163,20 @@ def build_html(new_homes, still_active):
             z_link = make_zillow_url(info['title'])
             r_link = make_realtor_url(info['title'])
             f_flag = "1" if info.get("fenced") else "0"
+            s1_flag = "1" if info.get("story1") else "0"
+            ada_flag = "1" if info.get("ada") else "0"
+            rv_flag = "1" if info.get("rv") else "0"
+            sol_flag = "1" if info.get("solar") else "0"
+            pol_flag = "1" if info.get("pool") else "0"
+            crd_flag = "1" if info.get("credit") else "0"
+            ext_badges = ("".join([
+                " &bull; <strong style='color:#bae6fd;background:#0c4a6e;padding:3px 9px;border-radius:5px;border:1px solid #0284c7;font-size:13px;'>&#127969; Single-Story</strong>" if s1_flag=="1" else "",
+                " &bull; <strong style='color:#ddd6fe;background:#4c1d95;padding:3px 9px;border-radius:5px;border:1px solid #8b5cf6;font-size:13px;'>&#9855; Handicap / ADA</strong>" if ada_flag=="1" else "",
+                " &bull; <strong style='color:#fef08a;background:#713f12;padding:3px 9px;border-radius:5px;border:1px solid #ca8a04;font-size:13px;'>&#128656; RV / Boat Parking</strong>" if rv_flag=="1" else "",
+                " &bull; <strong style='color:#bbf7d0;background:#14532d;padding:3px 9px;border-radius:5px;border:1px solid #16a34a;font-size:13px;'>&#9728; Paid-Off Solar</strong>" if sol_flag=="1" else "",
+                " &bull; <strong style='color:#a5f3fc;background:#155e75;padding:3px 9px;border-radius:5px;border:1px solid #0891b2;font-size:13px;'>&#127946; Private Pool</strong>" if pol_flag=="1" else "",
+                " &bull; <strong style='color:#fecdd3;background:#881337;padding:3px 9px;border-radius:5px;border:1px solid #e11d48;font-size:13px;'>&#128176; Seller Credits</strong>" if crd_flag=="1" else ""
+            ]))
             txt_all = (info.get("title","")+" "+info.get("specs","")).lower()
             c_flag = "1" if (info.get("casita") or any(k in txt_all for k in ["nextgen","next gen","casita","in-law","guest house","guest suite"])) else "0"
             sh_flag = "1" if (info.get("shop") or any(k in txt_all for k in ["workshop","detached","pole barn","outbuilding","rv garage","barn"])) else "0"
@@ -194,7 +208,7 @@ def build_html(new_homes, still_active):
             html.append(
                 f"<div class='{card_cls}' data-state='{st}' data-fenced='{f_flag}' data-acre='{a_flag}' data-url='{url}' data-title='{safe_t}' data-price='{info['price']}'>"
                 f"<div class='info'><a class='title' href='{url}' target='_blank'>{info['title']}</a>"
-                f"<div class='meta'><strong>{info['price']}</strong> • {info['specs']} • {sub_txt}{f_badge}{g_badge}{a_badge}{c_badge}{sh_badge}{bm_badge}{c_badge}</div></div>"
+                f"<div class='meta'><strong>{info['price']}</strong> • {info['specs']} • {sub_txt}{f_badge}{g_badge}{a_badge}{ext_badges}{c_badge}{sh_badge}{bm_badge}{c_badge}</div></div>"
                 f"<div class='actions'><button type='button' class='btn-star' onclick='toggleStar(this)'>&#9734; Save</button><button type='button' class='btn-hide' onclick='hideCard(this)'>&#10005; Hide</button>"
                 f"<button type='button' class='btn-va' onclick=\"showVU('{safe_t}', {p_num}, '{st}')\">VU Payment (620)</button>"
                 f"<a class='btn-zillow' href='{z_link}' target='_blank'>Open on Zillow</a>"
@@ -227,7 +241,7 @@ const DTI_CAP = 2217;
 const DTI_OK = 'under your $2,217/mo (50% stretch) cap with your $475 car payment.';
 const DTI_TIP = '(or pay down your car loan at closing)';
 </script>
-<script src="va_sync.js?v=29"></script></body></html>
+<script src="va_sync.js?v=30"></script></body></html>
     """
     html.append(js_block)
     open(REPORT_FILE, "w", encoding="utf-8").write("\n".join(html))

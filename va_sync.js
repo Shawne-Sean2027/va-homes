@@ -116,6 +116,12 @@ function refreshWLUI(){
     else if (currentFilter === 'GEN') c.style.display = c.dataset.gen === '1' ? 'flex' : 'none';
     else if (currentFilter === 'ACRE') c.style.display = c.dataset.acre === '1' ? 'flex' : 'none';
     else if (currentFilter === 'SLPA') c.style.display = c.dataset.slpa === '1' ? 'flex' : 'none';
+    else if (currentFilter === 'STORY1') c.style.display = c.dataset.story1 === '1' ? 'flex' : 'none';
+    else if (currentFilter === 'ADA') c.style.display = c.dataset.ada === '1' ? 'flex' : 'none';
+    else if (currentFilter === 'RV') c.style.display = c.dataset.rv === '1' ? 'flex' : 'none';
+    else if (currentFilter === 'SOLAR') c.style.display = c.dataset.solar === '1' ? 'flex' : 'none';
+    else if (currentFilter === 'POOL') c.style.display = c.dataset.pool === '1' ? 'flex' : 'none';
+    else if (currentFilter === 'CREDIT') c.style.display = c.dataset.credit === '1' ? 'flex' : 'none';
     else if (currentFilter === 'CASITA') c.style.display = c.dataset.casita === '1' ? 'flex' : 'none';
     else if (currentFilter === 'SHOP') c.style.display = c.dataset.shop === '1' ? 'flex' : 'none';
     else if (currentFilter === 'BSMT') c.style.display = c.dataset.bsmt === '1' ? 'flex' : 'none';
