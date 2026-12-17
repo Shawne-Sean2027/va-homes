@@ -151,7 +151,7 @@ async function loadComparison(){
     const ppsf = sqft > 0 ? (price / sqft) : 9999;
     const effPpsf = hasGen ? (ppsf * 0.85) : ppsf;
     return { url, title: info.title || url, price, st, sqft, ppsf, effPpsf, autoGen, hasGen, specs: sp, ...calcMonthly(price, st) };
-  }).filter(x => x.price > 0 && x.total <= 4035);
+  }).filter(x => x.price > 0);
   sortRows();
   renderTable();
 }
@@ -269,4 +269,5 @@ function openOfferDraft(url){
   document.getElementById('offerModal').style.display = 'flex';
 }
 window.addEventListener('DOMContentLoaded', loadComparison);
+
 
