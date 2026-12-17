@@ -18,54 +18,58 @@ TARGETS = [
     ("Lubbock, TX", "TX"), ("Wolfforth, TX", "TX"), ("Amarillo, TX", "TX"),
     ("Abilene, TX", "TX"), ("Midland, TX", "TX"), ("Odessa, TX", "TX"), ("Wichita Falls, TX", "TX"),
     ("El Paso, TX", "TX"), ("Tyler, TX", "TX"), ("Corpus Christi, TX", "TX"),
-    # MISSOURI (MO)
-    ("Springfield, MO", "MO"), ("Branson, MO", "MO"), ("Nixa, MO", "MO"), ("Ozark, MO", "MO"),
-    ("Republic, MO", "MO"), ("Lee's Summit, MO", "MO"), ("Warrensburg, MO", "MO"), ("Joplin, MO", "MO"),
-    ("Cape Girardeau, MO", "MO"), ("Jackson, MO", "MO"), ("Columbia, MO", "MO"), ("Jefferson City, MO", "MO"),
+    # MISSOURI (MO) - Statewide + All Regional Cities
+    ("Missouri", "MO"), ("Springfield, MO", "MO"), ("Branson, MO", "MO"), ("Nixa, MO", "MO"),
+    ("Ozark, MO", "MO"), ("Republic, MO", "MO"), ("Kansas City, MO", "MO"), ("Independence, MO", "MO"),
+    ("Lee's Summit, MO", "MO"), ("Blue Springs, MO", "MO"), ("Warrensburg, MO", "MO"), ("Sedalia, MO", "MO"),
+    ("Joplin, MO", "MO"), ("Cape Girardeau, MO", "MO"), ("Jackson, MO", "MO"), ("Poplar Bluff, MO", "MO"),
+    ("Sikeston, MO", "MO"), ("Columbia, MO", "MO"), ("Jefferson City, MO", "MO"), ("Rolla, MO", "MO"),
+    ("St. Louis, MO", "MO"), ("St. Charles, MO", "MO"), ("O'Fallon, MO", "MO"), ("St. Joseph, MO", "MO"),
     # TENNESSEE (TN) - Statewide Target Hubs Excluding Memphis & Cordova
     ("Nashville, TN", "TN"), ("Murfreesboro, TN", "TN"), ("Clarksville, TN", "TN"), ("Gallatin, TN", "TN"),
     ("Knoxville, TN", "TN"), ("Maryville, TN", "TN"), ("Madisonville, TN", "TN"), ("Oak Ridge, TN", "TN"),
     ("Chattanooga, TN", "TN"), ("Cleveland, TN", "TN"), ("Ooltewah, TN", "TN"), ("Jackson, TN", "TN"),
 ]
 
+import pandas as pd
+
+def _s(v, d=""):
+    return d if v is None or pd.isna(v) else str(v).strip()
+
+def _f(v, d=0.0):
+    try:
+        return d if v is None or pd.isna(v) else float(v)
+    except Exception:
+        return d
+
 def run_hh_scan(min_price, max_price, min_lot_sqft=0):
     results = {}
-    for loc, st_code in TARGETS:
+    for idx, (loc, st_code) in enumerate(TARGETS, 1):
+        print(f"  [{idx}/{len(TARGETS)}] {loc}...", flush=True)
         try:
             df = scrape_property(
-                location=loc,
-                listing_type="for_sale",
-                price_min=max(100000, min_price),
-                price_max=max_price,
-                beds_min=3,
-                baths_min=2,
-                sqft_min=1650,
-                year_built_min=1990,
+                location=loc, listing_type="for_sale",
+                price_min=max(100000, min_price), price_max=max_price,
+                beds_min=3, baths_min=2, sqft_min=1650, year_built_min=1990,
                 lot_sqft_min=min_lot_sqft if min_lot_sqft > 0 else None,
-                past_days=90,
-                limit=500
+                past_days=90, limit=500
             )
-        except Exception as e:
-            print(f"Skipping {loc}: {e}")
+        except Exception:
             continue
         if df is None or df.empty:
             continue
         for _, row in df.iterrows():
-            style = str(row.get("style") or "").upper()
+            style = _s(row.get("style")).upper()
             if style and "SINGLE" not in style and "HOUSE" not in style:
                 continue
-            hoa = float(row.get("hoa_fee") or 0)
-            if hoa > 0:
+            if _f(row.get("hoa_fee")) > 0 or _f(row.get("parking_garage")) < 2:
                 continue
-            garage = float(row.get("parking_garage") or 0)
-            if garage < 2:
-                continue
-            price = int(float(row.get("list_price") or 0))
+            price = int(_f(row.get("list_price")))
             if price < min_price or price > max_price:
                 continue
-            city = str(row.get("city") or "").strip()
-            actual_st = str(row.get("state") or st_code).strip().upper()
-            zip_c = str(row.get("zip_code") or "").strip()[:5]
+            city = _s(row.get("city"))
+            actual_st = _s(row.get("state"), st_code).upper()
+            zip_c = _s(row.get("zip_code"))[:5]
             if actual_st != st_code:
                 continue
             if actual_st == "TN":
@@ -77,27 +81,25 @@ def run_hh_scan(min_price, max_price, min_lot_sqft=0):
             est_pi = price * (r_mo * ((1 + r_mo) ** 360)) / (((1 + r_mo) ** 360) - 1)
             if (est_pi + est_ins) > 4035:
                 continue
-            street = str(row.get("street") or "").strip()
-            unit = str(row.get("unit") or "").strip()
+            street = _s(row.get("street"))
+            unit = _s(row.get("unit"))
             addr = f"{street} {unit}".strip() if unit and unit.lower() != "nan" else street
-            if not addr or not city:
+            url = _s(row.get("property_url"))
+            if not addr or not city or not url:
                 continue
-            url = str(row.get("property_url") or "").strip()
-            if not url:
-                continue
-            beds = int(float(row.get("beds") or 3))
-            baths = float(row.get("full_baths") or 2) + (0.5 * float(row.get("half_baths") or 0))
-            sqft = int(float(row.get("sqft") or 1650))
-            lot_sqft = int(float(row.get("lot_sqft") or 0))
-            yr = int(float(row.get("year_built") or 1990))
-            desc = str(row.get("text") or "").lower()
+            beds = int(_f(row.get("beds"), 3))
+            baths = _f(row.get("full_baths"), 2) + (0.5 * _f(row.get("half_baths"), 0))
+            sqft = int(_f(row.get("sqft"), 1650))
+            lot_sqft = int(_f(row.get("lot_sqft"), 0))
+            yr = int(_f(row.get("year_built"), 1990))
+            desc = _s(row.get("text")).lower()
             has_gen = bool(re.search(r"generac|whole[- ]home generator|standby generator|backup generator", desc))
             has_fence = bool(re.search(r"fenced|privacy fence|block wall|chain link|enclosed yard", desc))
             title = f"{addr}, {city}, {actual_st} {zip_c}".strip()
             lot_str = f" | {lot_sqft:,} sqft lot" if lot_sqft > 0 else ""
-            specs = f"{beds} bd | {baths:.1f} ba | {sqft:,} sqft{lot_str} | Built {yr} | {int(garage)} Garage"
-            results[url] = {
-                "title": title, "price": f"${price:,}", "state": actual_st,
-                "specs": specs, "url": url, "fenced": has_fence, "gen": has_gen, "lot_sqft": lot_sqft
-            }
+            specs = f"{beds} bd | {baths:.1f} ba | {sqft:,} sqft{lot_str} | Built {yr} | {int(_f(row.get('parking_garage'), 2))} Garage"
+            results[url] = {"title": title, "price": f"${price:,}", "state": actual_st, "status": "Active", "specs": specs, "url": url, "fenced": has_fence, "gen": has_gen, "lot_sqft": lot_sqft}
     return results
+
+
+
