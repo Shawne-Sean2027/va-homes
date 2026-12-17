@@ -1,4 +1,4 @@
-from slpa_jobs import get_slpa_info, get_parents_drive, get_va_info, get_base_info
+﻿from slpa_jobs import get_slpa_info, get_parents_drive, get_va_info, get_base_info
 import urllib.parse
 import csv, io, json, os, re, sys, time, urllib.parse, urllib.request, webbrowser
 
@@ -215,7 +215,7 @@ const DTI_CAP = 4035;
 const DTI_OK = 'under your $4,035/mo (50% stretch) cap with $0 car payment + $2,148 SSDI.';
 const DTI_TIP = '(since car loan is already paid off)';
 </script>
-<script src="va_sync.js?v=25"></script></body></html>
+<script src="va_sync.js?v=26"></script></body></html>
     """
     html.append(js_block)
     open(REPORT_FILE, "w", encoding="utf-8").write("\n".join(html))
