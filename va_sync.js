@@ -289,3 +289,48 @@ document.addEventListener('click', function(e){
 }, true);
 
 
+
+function getNearestVA(title, st){
+  const t = String(title || '').toLowerCase();
+  if (st === 'AZ') {
+    if (t.includes('sierra vista') || t.includes('huachuca') || t.includes('benson') || t.includes('bisbee')) return { name: 'Sierra Vista VA Clinic (SAVAHCS)', dist: '~5-15 min drive (~1 hr 15 min to Tucson VAMC)' };
+    if (t.includes('tucson') || t.includes('vail') || t.includes('sahuarita') || t.includes('green valley') || t.includes('marana') || t.includes('oro valley')) return { name: 'Tucson VA Medical Center (SAVAHCS) / Green Valley VA Clinic', dist: '~15-35 min drive' };
+    if (t.includes('prescott') || t.includes('chino valley') || t.includes('cottonwood')) return { name: 'Bob Stump VA Medical Center (Prescott)', dist: '~10-30 min drive' };
+    if (t.includes('flagstaff') || t.includes('sedona')) return { name: 'Flagstaff VA Clinic (Northern AZ VAHCS)', dist: '~10-40 min drive' };
+    if (t.includes('lake havasu') || t.includes('bullhead')) return { name: 'Lake Havasu City / Kingman VA Clinic', dist: '~10-35 min drive' };
+    if (t.includes('casa grande') || t.includes('maricopa')) return { name: 'Casa Grande VA Clinic / Gilbert VA Clinic', dist: '~15-35 min drive' };
+    if (t.includes('mesa') || t.includes('gilbert') || t.includes('chandler') || t.includes('queen creek') || t.includes('apache junction')) return { name: 'Southeast (Gilbert) VA Clinic / Phoenix VAMC', dist: '~15-35 min drive' };
+    return { name: 'Carl T. Hayden VA Medical Center (Phoenix)', dist: '~20-45 min drive' };
+  }
+  if (st === 'TN') {
+    if (t.includes('knoxville') || t.includes('maryville') || t.includes('oak ridge')) return { name: 'Knoxville VA Outpatient Clinic (Mountain Home VAHCS)', dist: '~15-30 min drive' };
+    if (t.includes('chattanooga') || t.includes('cleveland') || t.includes('hixson') || t.includes('ooltewah')) return { name: 'Chattanooga VA Clinic (TVHS)', dist: '~15-30 min drive' };
+    if (t.includes('clarksville')) return { name: 'Clarksville VA Outpatient Clinic (TVHS)', dist: '~10-20 min drive' };
+    if (t.includes('murfreesboro') || t.includes('smyrna') || t.includes('lavergne')) return { name: 'Alvin C. York VA Medical Center (Murfreesboro)', dist: '~10-25 min drive' };
+    return { name: 'Nashville VA Medical Center (TVHS)', dist: '~20-40 min drive' };
+  }
+  if (st === 'TX') {
+    if (t.includes('san antonio') || t.includes('new braunfels') || t.includes('seguin') || t.includes('boerne')) return { name: 'Audie L. Murphy VA Medical Center (San Antonio)', dist: '~20-40 min drive' };
+    if (t.includes('austin') || t.includes('round rock') || t.includes('georgetown') || t.includes('kyle') || t.includes('buda')) return { name: 'Austin VA Outpatient Clinic (Central TX VAHCS)', dist: '~15-35 min drive' };
+    if (t.includes('killeen') || t.includes('temple') || t.includes('waco')) return { name: 'Olin E. Teague VA Medical Center (Temple)', dist: '~15-35 min drive' };
+    if (t.includes('fort worth') || t.includes('dallas') || t.includes('denton') || t.includes('mckinney') || t.includes('arlington')) return { name: 'Dallas VA Medical Center / Fort Worth VA Clinic', dist: '~20-45 min drive' };
+    return { name: 'Nearest VA Medical Center / Outpatient Clinic (TX)', dist: '~20-45 min drive' };
+  }
+  if (t.includes('branson') || t.includes('springfield') || t.includes('ozark') || t.includes('nixa') || t.includes('republic')) return { name: 'Gene Taylor VA Outpatient Clinic (Springfield) / Branson VA Clinic', dist: '~10-30 min drive' };
+  if (t.includes('warrensburg') || t.includes('sedalia') || t.includes('lee')) return { name: 'Warrensburg VA Clinic / Kansas City VA Medical Center', dist: '~10-45 min drive' };
+  return { name: 'Nearest VA Medical Center / Outpatient Clinic', dist: '~15-40 min drive' };
+}
+
+function injectVABadges(){
+  document.querySelectorAll('.card').forEach(c => {
+    if (c.querySelector('.va-dist-badge')) return;
+    const meta = c.querySelector('.meta');
+    if (!meta) return;
+    const va = getNearestVA(c.dataset.title || '', c.dataset.state || '');
+    const sp = document.createElement('span');
+    sp.className = 'va-dist-badge';
+    sp.innerHTML = ' &bull; <strong style="color:#67e8f9;">🏥 ' + va.name + ' (' + va.dist + ')</strong>';
+    meta.appendChild(sp);
+  });
+}
+window.addEventListener('DOMContentLoaded', injectVABadges);
