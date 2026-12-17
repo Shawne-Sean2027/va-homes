@@ -213,7 +213,7 @@ const DTI_CAP = 2692;
 const DTI_OK = 'under your $2,692/mo (50% stretch) cap with $0 car payment.';
 const DTI_TIP = '(since car loan is already paid off)';
 </script>
-<script src="va_sync.js?v=24"></script></body></html>
+<script src="va_sync.js?v=25"></script></body></html>
     """
     html.append(js_block)
     open(REPORT_FILE, "w", encoding="utf-8").write("\n".join(html))
