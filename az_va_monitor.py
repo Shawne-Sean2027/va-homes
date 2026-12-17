@@ -1,4 +1,4 @@
-﻿from slpa_jobs import get_slpa_info, get_parents_drive, get_va_info, get_base_info, get_school_info
+from slpa_jobs import get_slpa_info, get_parents_drive, get_va_info, get_base_info, get_school_info
 import urllib.parse
 import csv, io, json, os, re, sys, time, urllib.parse, urllib.request, webbrowser
 
@@ -117,10 +117,10 @@ def build_html(new_homes, still_active):
         ".tabs{display:flex;gap:8px;margin-bottom:20px;flex-wrap:wrap;}",
         ".tab{padding:8px 14px;border-radius:6px;border:1px solid #334155;background:#1e293b;cursor:pointer;font-weight:600;color:#93c5fd;font-size:13px;}",
         ".tab.active{background:#2563eb;color:#fff;border-color:#2563eb;}",
-        ".card{background:#1e293b;padding:14px 16px;margin:10px 0;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,0.35);border-left:4px solid #3b82f6;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;} .badge-row{width:100%;display:flex;flex-wrap:wrap;gap:6px;padding-top:8px;border-top:1px solid #334155;}",
+        ".card{background:#1e293b;padding:14px 16px;margin:10px 0;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,0.35);border-left:4px solid #3b82f6;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;} .badge-row{width:100%;display:flex;flex-wrap:wrap;gap:7px;padding-top:9px;border-top:1px solid #334155;font-size:13px;align-items:center;} .badge-row strong, .badge-row span, .badge-row a{font-size:13px !important;line-height:1.35;padding:3px 9px !important;}",
         ".card.old{border-left-color:#475569;} .card.gen{border-left:5px solid #10b981;background:#132a24;box-shadow:0 0 12px rgba(16,185,129,0.22);} .info{flex:1;}",
         "a.title{text-decoration:none;color:#93c5fd;font-weight:600;font-size:17px;} a.title:hover{text-decoration:underline;color:#bfdbfe;}",
-        ".meta{color:#cbd5e1;font-size:14px;margin-top:5px;} .actions{display:flex;gap:8px;flex-wrap:wrap;}",
+        ".meta{color:#cbd5e1;font-size:13px;line-height:1.5;margin-top:4px;} .actions{display:flex;gap:8px;flex-wrap:wrap;}",
         ".btn-star{background:#d97706;color:#fff;padding:8px 12px;border-radius:6px;border:none;cursor:pointer;font-size:13px;font-weight:700;}",
         ".btn-star.saved{background:#b45309;box-shadow:inset 0 0 0 2px #fde68a;}",
         ".btn-hide{background:#334155;color:#cbd5e1;padding:8px 10px;border-radius:6px;border:none;cursor:pointer;font-size:13px;font-weight:600;} .btn-hide:hover{background:#475569;color:#fff;}",
@@ -167,18 +167,18 @@ def build_html(new_homes, still_active):
             p_mins, p_str, p_url = get_parents_drive(info['title'], st)
             va_name, va_dist = get_va_info(info['title'], st)
             base_name, base_dist = get_base_info(info['title'], st)
-            base_badge = f"<strong style='color:#fde047;background:#422006;padding:2px 8px;border-radius:5px;border:1px solid #eab308;display:inline-block;margin-top:0;'>&#127894; {base_name} ({base_dist})</strong>"
-            va_badge = f"<strong style='color:#67e8f9;background:#164e63;padding:2px 8px;border-radius:5px;border:1px solid #06b6d4;display:inline-block;margin-top:0;'>&#127973; {va_name} ({va_dist})</strong>"
+            base_badge = f"<strong style='color:#fde047;background:#422006;padding:3px 9px;border-radius:5px;border:1px solid #eab308;display:inline-block;margin-top:0;'>&#127894; {base_name} ({base_dist})</strong>"
+            va_badge = f"<strong style='color:#67e8f9;background:#164e63;padding:3px 9px;border-radius:5px;border:1px solid #06b6d4;display:inline-block;margin-top:0;'>&#127973; {va_name} ({va_dist})</strong>"
             sch_lbl, sch_lvl = get_school_info(info['title'], st)
-            sch_badge = f"<strong style='color:#e9d5ff;background:#3b0764;padding:2px 8px;border-radius:5px;border:1px solid #a855f7;display:inline-block;margin-top:0;'>&#127979; Schools: {sch_lbl}</strong>"
+            sch_badge = f"<strong style='color:#e9d5ff;background:#3b0764;padding:3px 9px;border-radius:5px;border:1px solid #a855f7;display:inline-block;margin-top:0;'>&#127979; Schools: {sch_lbl}</strong>"
             p_color = '#4ade80' if p_mins <= 90 else ('#fbbf24' if p_mins <= 270 else '#cbd5e1')
-            p_badge = f"<a class='hb-trip-badge' data-basetime='{p_str}' href='{p_url}' target='_blank' style='color:#86efac;background:#14532d;padding:2px 8px;border-radius:5px;border:1px solid #22c55e;text-decoration:none;font-weight:700;display:inline-block;margin-top:0;' title='Open HomeBase Trip route'>&#128663; HomeBase Trip: {p_str}</a>"
+            p_badge = f"<a class='hb-trip-badge' data-basetime='{p_str}' href='{p_url}' target='_blank' style='color:#86efac;background:#14532d;padding:3px 9px;border-radius:5px;border:1px solid #22c55e;text-decoration:none;font-weight:700;display:inline-block;margin-top:0;' title='Open HomeBase Trip route'>&#128663; HomeBase Trip: {p_str}</a>"
             slpa_flag = '1' if slpa_lvl == 'strong' else '0'
-            slpa_badge = f"<strong style='color:#93c5fd;background:#1e3a8a;padding:2px 8px;border-radius:5px;border:1px solid #3b82f6;display:inline-block;margin-top:0;'>&#127891; {slpa_lbl}</strong>" if slpa_lvl == 'strong' else (f" &bull; <strong style='color:#fcd34d;background:#451a03;padding:2px 8px;border-radius:5px;border:1px solid #d97706;display:inline-block;margin-top:0;'>&#127891; {slpa_lbl}</strong>" if slpa_lvl == 'mod' else f" &bull; <span style='color:#cbd5e1;background:#334155;padding:2px 8px;border-radius:5px;display:inline-block;margin-top:0;'>&#127891; {slpa_lbl}</span>")
+            slpa_badge = f"<strong style='color:#93c5fd;background:#1e3a8a;padding:3px 9px;border-radius:5px;border:1px solid #3b82f6;display:inline-block;margin-top:0;'>&#127891; {slpa_lbl}</strong>" if slpa_lvl == 'strong' else (f" &bull; <strong style='color:#fcd34d;background:#451a03;padding:3px 9px;border-radius:5px;border:1px solid #d97706;display:inline-block;margin-top:0;'>&#127891; {slpa_lbl}</strong>" if slpa_lvl == 'mod' else f" &bull; <span style='color:#cbd5e1;background:#334155;padding:3px 9px;border-radius:5px;display:inline-block;margin-top:0;'>&#127891; {slpa_lbl}</span>")
             a_flag = '1' if info.get('lot_sqft', 0) >= 43560 or '1acre' in STATE_FILE else '0'
-            a_badge = " &bull; <strong style='color:#86efac;background:#14532d;padding:2px 7px;border-radius:4px;border:1px solid #22c55e;'>&#127794; 1+ Acre</strong>" if a_flag == '1' else ''
+            a_badge = " &bull; <strong style='color:#86efac;background:#14532d;padding:3px 9px;border-radius:4px;border:1px solid #22c55e;'>&#127794; 1+ Acre</strong>" if a_flag == '1' else ''
             g_flag = '1' if info.get('gen') else '0'
-            g_badge = " &bull; <strong style='color:#34d399;background:#064e3b;padding:2px 7px;border-radius:4px;border:1px solid #10b981;'>&#9889; Whole-Home Generator</strong>" if info.get('gen') else ''
+            g_badge = " &bull; <strong style='color:#34d399;background:#064e3b;padding:3px 9px;border-radius:4px;border:1px solid #10b981;'>&#9889; Whole-Home Generator</strong>" if info.get('gen') else ''
             f_badge = " • <strong style='color:#4ade80'>&#128021; Fenced Yard</strong>" if info.get("fenced") else ""
             html.append(
                 f"<div class='{card_cls}' data-state='{st}' data-fenced='{f_flag}' data-acre='{a_flag}' data-gen='{g_flag}' data-slpa='{slpa_flag}' data-url='{url}' data-title='{safe_t}' data-price='{info['price']}'>"
