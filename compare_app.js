@@ -196,6 +196,7 @@ function renderTable(){
       '<button type="button" class="o-btn" onclick="openOfferDraft(\'' + safeUrl + '\')">&#128221; Draft Offer</button>' +
       '<button type="button" class="m-btn" onclick="openMoveQuote(\'' + safeUrl + '\')">&#128666; Moving Quote</button>' +
       '<button type="button" class="u-btn" onclick="openUtilities(\'' + safeUrl + '\')">&#9889; Utilities</button>' +
+      '<button type="button" class="u-btn" style="background:#0f766e;border-color:#14b8a6;" onclick="openRoadTrip(\'' + safeUrl + '\')">&#128663; Road Trip &amp; Pet Hotels</button>' +
       (r.st === 'AZ' ? '<button type="button" class="f-btn" onclick="openFlightCheck(\'' + safeUrl + '\')">&#9992;&#65039; Flights (MEM)</button>' : '') +
       '<a style="background:#1d4ed8;" href="' + vaMapUrl + '" target="_blank">&#127973; VA Route</a>' +
       '<a class="lz" href="' + zUrl + '" target="_blank">Zillow</a>';
