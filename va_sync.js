@@ -287,3 +287,40 @@ document.addEventListener('click', function(e){
   else if ((txt.includes('Hide') && !txt.includes('Unhide')) && c) { e.preventDefault(); hideHome(el); }
   else if (txt.includes('Unhide All')) { e.preventDefault(); unhideAll(); }
 }, true);
+
+const HB_KEY = 'bth_homebase_dest';
+const HB_DEFAULT = '19118 Midland Dr, Shawnee, KS 66218';
+function getHomeBaseDest(){ return localStorage.getItem(HB_KEY) || HB_DEFAULT; }
+function setHomeBaseDest(val){
+  const v = (val || '').trim() || HB_DEFAULT;
+  localStorage.setItem(HB_KEY, v);
+  updateHomeBaseLinks();
+}
+function updateHomeBaseLinks(){
+  const dest = getHomeBaseDest();
+  const inp = document.getElementById('hbDestInput');
+  if (inp && inp.value !== dest) inp.value = dest;
+  const isDefault = dest.toLowerCase().includes('19118 midland');
+  document.querySelectorAll('.hb-trip-badge').forEach(a => {
+    const c = a.closest('.card');
+    const orig = c ? (c.dataset.title || '') : '';
+    const baseTime = a.dataset.basetime || '';
+    a.href = 'https://google.com' + encodeURIComponent(orig) + '&destination=' + encodeURIComponent(dest);
+    a.title = 'Open HomeBase Trip route to ' + dest;
+    a.innerHTML = isDefault ? ('&#128663; HomeBase Trip: ' + baseTime) : ('&#128663; HomeBase Trip &rarr; ' + dest.split(',')[0]);
+  });
+}
+function initHomeBaseBar(){
+  const tabs = document.querySelector('.tabs');
+  if (!tabs || document.getElementById('hbTripBar')) return;
+  const bar = document.createElement('div');
+  bar.id = 'hbTripBar';
+  bar.style.cssText = 'display:flex;gap:8px;align-items:center;flex-wrap:wrap;background:#1e293b;border:1px solid #22c55e;border-radius:8px;padding:8px 12px;margin-bottom:12px;';
+  bar.innerHTML = '<strong style="color:#86efac;font-size:13px;">&#128663; HomeBase Trip Destination:</strong>' +
+    '<input id="hbDestInput" type="text" style="flex:1;min-width:230px;padding:6px 10px;border-radius:6px;border:1px solid #475569;background:#0f172a;color:#f8fafc;font-size:13px;" value="' + getHomeBaseDest().replace(/"/g,'&quot;') + '">' +
+    '<button type="button" onclick="setHomeBaseDest(document.getElementById(\'hbDestInput\').value)" style="background:#15803d;color:#fff;border:none;padding:6px 12px;border-radius:6px;font-weight:700;font-size:12.5px;cursor:pointer;">Update Trip</button>' +
+    '<button type="button" onclick="setHomeBaseDest(HB_DEFAULT)" style="background:#334155;color:#cbd5e1;border:none;padding:6px 10px;border-radius:6px;font-weight:600;font-size:12.5px;cursor:pointer;">Reset (Shawnee, KS)</button>';
+  tabs.parentNode.insertBefore(bar, tabs);
+  updateHomeBaseLinks();
+}
+window.addEventListener('DOMContentLoaded', initHomeBaseBar);

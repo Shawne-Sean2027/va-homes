@@ -1,4 +1,4 @@
-from slpa_jobs import get_slpa_info, get_parents_drive, get_va_info, get_base_info, get_school_info
+﻿from slpa_jobs import get_slpa_info, get_parents_drive, get_va_info, get_base_info, get_school_info
 import urllib.parse
 import csv, io, json, os, re, sys, time, urllib.parse, urllib.request, webbrowser
 
@@ -173,7 +173,7 @@ def build_html(new_homes, still_active):
             sch_lbl, sch_lvl = get_school_info(info['title'], st)
             sch_badge = f"<strong style='color:#e9d5ff;background:#3b0764;padding:2px 8px;border-radius:5px;border:1px solid #a855f7;display:inline-block;margin-top:0;'>&#127979; Schools: {sch_lbl}</strong>"
             p_color = '#4ade80' if p_mins <= 90 else ('#fbbf24' if p_mins <= 270 else '#cbd5e1')
-            p_badge = f"<a href='{p_url}' target='_blank' style='color:#86efac;background:#14532d;padding:2px 8px;border-radius:5px;border:1px solid #22c55e;text-decoration:none;font-weight:700;display:inline-block;margin-top:0;' title='Open route to 19118 Midland Dr, Shawnee KS'>&#128663; {p_str} to Parents</a>"
+            p_badge = f"<a class='hb-trip-badge' data-basetime='{p_str}' href='{p_url}' target='_blank' style='color:#86efac;background:#14532d;padding:2px 8px;border-radius:5px;border:1px solid #22c55e;text-decoration:none;font-weight:700;display:inline-block;margin-top:0;' title='Open HomeBase Trip route'>&#128663; HomeBase Trip: {p_str}</a>"
             slpa_flag = '1' if slpa_lvl == 'strong' else '0'
             slpa_badge = f"<strong style='color:#93c5fd;background:#1e3a8a;padding:2px 8px;border-radius:5px;border:1px solid #3b82f6;display:inline-block;margin-top:0;'>&#127891; {slpa_lbl}</strong>" if slpa_lvl == 'strong' else (f" &bull; <strong style='color:#fcd34d;background:#451a03;padding:2px 8px;border-radius:5px;border:1px solid #d97706;display:inline-block;margin-top:0;'>&#127891; {slpa_lbl}</strong>" if slpa_lvl == 'mod' else f" &bull; <span style='color:#cbd5e1;background:#334155;padding:2px 8px;border-radius:5px;display:inline-block;margin-top:0;'>&#127891; {slpa_lbl}</span>")
             a_flag = '1' if info.get('lot_sqft', 0) >= 43560 or '1acre' in STATE_FILE else '0'
@@ -217,7 +217,7 @@ const DTI_CAP = 4035;
 const DTI_OK = 'under your $4,035/mo (50% stretch) cap with $0 car payment + $2,148 SSDI.';
 const DTI_TIP = '(since car loan is already paid off)';
 </script>
-<script src="va_sync.js?v=26"></script></body></html>
+<script src="va_sync.js?v=27"></script></body></html>
     """
     html.append(js_block)
     open(REPORT_FILE, "w", encoding="utf-8").write("\n".join(html))
