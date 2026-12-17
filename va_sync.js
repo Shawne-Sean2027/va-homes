@@ -334,3 +334,20 @@ function injectVABadges(){
   });
 }
 window.addEventListener('DOMContentLoaded', injectVABadges);
+
+function injectBrandLogo(){
+  if (document.getElementById('bthVaBrand')) return;
+  const target = document.querySelector('h2, h1, .header');
+  if (!target) return;
+  const wrap = document.createElement('div');
+  wrap.id = 'bthVaBrand';
+  wrap.style.cssText = 'display:flex;align-items:center;gap:14px;margin-bottom:8px;';
+  const img = document.createElement('img');
+  img.src = 'base_to_home_va_logo.png';
+  img.alt = 'Base to Home VA';
+  img.style.cssText = 'height:58px;width:auto;background:#ffffff;padding:4px 8px;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,0.35);';
+  target.parentNode.insertBefore(wrap, target);
+  wrap.appendChild(img);
+  wrap.appendChild(target);
+}
+window.addEventListener('DOMContentLoaded', injectBrandLogo);
