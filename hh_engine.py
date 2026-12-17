@@ -52,7 +52,7 @@ def run_hh_scan(min_price, max_price, min_lot_sqft=0):
                 price_min=max(100000, min_price), price_max=max_price,
                 beds_min=3, baths_min=2, sqft_min=1650, year_built_min=1990,
                 lot_sqft_min=min_lot_sqft if min_lot_sqft > 0 else None,
-                past_days=90, limit=500
+                limit=500
             )
         except Exception:
             continue
@@ -62,7 +62,14 @@ def run_hh_scan(min_price, max_price, min_lot_sqft=0):
             style = _s(row.get("style")).upper()
             if style and "SINGLE" not in style and "HOUSE" not in style:
                 continue
-            if _f(row.get("hoa_fee")) > 0 or _f(row.get("parking_garage")) < 2:
+            if _f(row.get("hoa_fee")) > 0:
+                continue
+            g_num = _f(row.get("parking_garage"), -1)
+            desc_chk = _s(row.get("text")).lower()
+            if g_num >= 0 and g_num < 2:
+                continue
+            if g_num < 0 and not re.search(r"2[- ]car|two[- ]car|3[- ]car|three[- ]car|attached garage|garage", desc_chk):
+                continue
                 continue
             price = int(_f(row.get("list_price")))
             if price < min_price or price > max_price:
@@ -97,9 +104,10 @@ def run_hh_scan(min_price, max_price, min_lot_sqft=0):
             has_fence = bool(re.search(r"fenced|privacy fence|block wall|chain link|enclosed yard", desc))
             title = f"{addr}, {city}, {actual_st} {zip_c}".strip()
             lot_str = f" | {lot_sqft:,} sqft lot" if lot_sqft > 0 else ""
-            specs = f"{beds} bd | {baths:.1f} ba | {sqft:,} sqft{lot_str} | Built {yr} | {int(_f(row.get('parking_garage'), 2))} Garage"
+            specs = f"{beds} bd | {baths:.1f} ba | {sqft:,} sqft{lot_str} | Built {yr} | {int(g_num if g_num >= 2 else 2)} Garage"
             results[url] = {"title": title, "price": f"${price:,}", "state": actual_st, "status": "Active", "specs": specs, "url": url, "fenced": has_fence, "gen": has_gen, "lot_sqft": lot_sqft}
     return results
+
 
 
 
