@@ -73,3 +73,31 @@ def get_parents_drive(title, state=""):
         d_str = f"{hrs} hr {rem} min" if rem >= 5 else f"{hrs} hr"
     maps_url = "https://google.com" + urllib.parse.quote(title or "") + "&destination=" + urllib.parse.quote(PARENTS_ADDR)
     return (mins, d_str, maps_url)
+
+def get_va_info(title, st=""):
+    t = (title or "").lower()
+    st = (st or "").upper()
+    if st == "AZ":
+        if any(x in t for x in ["sierra vista","huachuca","benson","bisbee"]): return ("Sierra Vista VA Clinic", "~5-15 min")
+        if any(x in t for x in ["tucson","vail","sahuarita","green valley","marana","oro valley"]): return ("Tucson VAMC / Green Valley VA", "~15-35 min")
+        if any(x in t for x in ["prescott","chino valley","cottonwood"]): return ("Bob Stump VAMC (Prescott)", "~10-30 min")
+        if any(x in t for x in ["flagstaff","sedona"]): return ("Flagstaff VA Clinic", "~10-40 min")
+        if any(x in t for x in ["lake havasu","bullhead"]): return ("Lake Havasu / Kingman VA", "~10-35 min")
+        if any(x in t for x in ["casa grande","maricopa"]): return ("Casa Grande / Gilbert VA", "~15-35 min")
+        if any(x in t for x in ["mesa","gilbert","chandler","queen creek","apache junction"]): return ("Gilbert VA / Phoenix VAMC", "~15-35 min")
+        return ("Carl T. Hayden VAMC (Phoenix)", "~20-45 min")
+    if st == "TN":
+        if any(x in t for x in ["knoxville","maryville","oak ridge"]): return ("Knoxville VA Clinic", "~15-30 min")
+        if any(x in t for x in ["chattanooga","cleveland","hixson","ooltewah"]): return ("Chattanooga VA Clinic", "~15-30 min")
+        if "clarksville" in t: return ("Clarksville VA Clinic", "~10-20 min")
+        if any(x in t for x in ["murfreesboro","smyrna","lavergne"]): return ("Alvin C. York VAMC (Murfreesboro)", "~10-25 min")
+        return ("Nashville VAMC (TVHS)", "~20-40 min")
+    if st == "TX":
+        if any(x in t for x in ["san antonio","new braunfels","seguin","boerne"]): return ("Audie L. Murphy VAMC (San Antonio)", "~20-40 min")
+        if any(x in t for x in ["austin","round rock","georgetown","kyle","buda"]): return ("Austin VA Clinic", "~15-35 min")
+        if any(x in t for x in ["killeen","temple","waco"]): return ("Olin E. Teague VAMC (Temple)", "~15-35 min")
+        if any(x in t for x in ["fort worth","dallas","denton","mckinney","arlington"]): return ("Dallas VAMC / Fort Worth VA", "~20-45 min")
+        return ("Nearest TX VA Medical Center", "~20-45 min")
+    if any(x in t for x in ["branson","springfield","ozark","nixa","republic"]): return ("Springfield / Branson VA Clinic", "~10-30 min")
+    if any(x in t for x in ["warrensburg","sedalia","lee"]): return ("Warrensburg / Kansas City VAMC", "~10-45 min")
+    return ("Nearest VA Medical Center", "~15-40 min")
