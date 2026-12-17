@@ -166,10 +166,10 @@ def build_html(new_homes, still_active):
             f_flag = "1" if info.get("fenced") else "0"
             slpa_lvl, slpa_lbl = get_slpa_info(info['title'], st)
             p_mins, p_str, p_url = get_parents_drive(info['title'], st)
-            va_name, va_dist = get_va_info, get_base_info(info['title'], st)
+            va_name, va_dist = get_va_info(info['title'], st)
             base_name, base_dist = get_base_info(info['title'], st)
-            base_badge = f" &bull; <strong style='color:#fde047;'>🎖️ {base_name} ({base_dist})</strong>"
-            va_badge = f" &bull; <strong style='color:#67e8f9;'>🏥 {va_name} ({va_dist})</strong>"
+            base_badge = f" &bull; <strong style='color:#fde047;background:#422006;padding:2px 8px;border-radius:5px;border:1px solid #eab308;display:inline-block;margin-top:4px;'>??? {base_name} ({base_dist})</strong>"
+            va_badge = f" &bull; <strong style='color:#67e8f9;background:#164e63;padding:2px 8px;border-radius:5px;border:1px solid #06b6d4;display:inline-block;margin-top:4px;'>?? {va_name} ({va_dist})</strong>"
             p_color = '#4ade80' if p_mins <= 90 else ('#fbbf24' if p_mins <= 270 else '#cbd5e1')
             p_badge = f" ? <a href='{p_url}' target='_blank' style='color:#86efac;background:#14532d;padding:2px 8px;border-radius:5px;border:1px solid #22c55e;text-decoration:none;font-weight:700;display:inline-block;margin-top:4px;' title='Open route to 19118 Midland Dr, Shawnee KS'>?? {p_str} to Parents</a>"
             slpa_flag = '1' if slpa_lvl == 'strong' else '0'
