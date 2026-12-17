@@ -116,6 +116,7 @@ function refreshWLUI(){
     else if (currentFilter === 'GEN') c.style.display = c.dataset.gen === '1' ? 'flex' : 'none';
     else if (currentFilter === 'ACRE') c.style.display = c.dataset.acre === '1' ? 'flex' : 'none';
     else if (currentFilter === 'SLPA') c.style.display = c.dataset.slpa === '1' ? 'flex' : 'none';
+    else if (currentFilter === 'CASITA') c.style.display = c.dataset.casita === '1' ? 'flex' : 'none';
     else c.style.display = (c.dataset.state === currentFilter) ? 'flex' : 'none';
   });
 
