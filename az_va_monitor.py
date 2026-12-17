@@ -163,6 +163,9 @@ def build_html(new_homes, still_active):
             z_link = make_zillow_url(info['title'])
             r_link = make_realtor_url(info['title'])
             f_flag = "1" if info.get("fenced") else "0"
+            slpa_lvl, slpa_lbl = get_slpa_info(info['title'], st)
+            slpa_flag = '1' if slpa_lvl == 'strong' else '0'
+            slpa_badge = f" ? <strong style='color:#93c5fd;background:#1e3a8a;padding:2px 7px;border-radius:4px;border:1px solid #3b82f6;'>?? {slpa_lbl}</strong>" if slpa_lvl == 'strong' else (f" ? <strong style='color:#fcd34d;background:#451a03;padding:2px 7px;border-radius:4px;border:1px solid #d97706;'>?? {slpa_lbl}</strong>" if slpa_lvl == 'mod' else f" ? <span style='color:#94a3b8;'>?? {slpa_lbl}</span>")
             a_flag = '1' if info.get('lot_sqft', 0) >= 43560 or '1acre' in STATE_FILE else '0'
             a_badge = " &bull; <strong style='color:#86efac;background:#14532d;padding:2px 7px;border-radius:4px;border:1px solid #22c55e;'>&#127794; 1+ Acre</strong>" if a_flag == '1' else ''
             g_flag = '1' if info.get('gen') else '0'
