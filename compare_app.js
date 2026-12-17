@@ -255,10 +255,33 @@ function openMoveQuote(url){
   const r = cachedRows.find(x => x.url === url); if (!r) return;
   const est = r.st === 'TN' ? '$4,500 - $7,500' : (r.st === 'AZ' ? '$8,500 - $13,500' : '$6,000 - $9,800');
   document.getElementById('mvTitle').innerText = 'Full-Service Moving Quote: ' + r.title;
-  document.getElementById('mvSub').innerText = 'From 212 Cherry St, Tiptonville, TN 38079 | Est. White-Glove Range: ' + est;
-  document.getElementById('moveDraft').value = ['Subject: Binding Not-to-Exceed Full-Service Moving Quote (38079 to ' + r.st + ')', '', 'Origin: 212 Cherry St, Tiptonville, TN 38079', 'Destination: ' + r.title, 'Home Size: 1,650 - 2,400 sq ft (3+ Bed, 2+ Bath, 2-Car Garage)', 'Requirements: Full-home white-glove packing, disassembly/reassembly, room placement, vertical pellet smoker (cleaned/emptied), strict 10-lb medical lifting restriction.', '', 'Thank you,', 'Sean'].join('\n');
+  document.getElementById('mvSub').innerText = 'From 212 Cherry St, Tiptonville, TN 38079 | Dedicated Truck | Est. Range: ' + est;
+  document.getElementById('moveDraft').value = [
+    'Subject: Binding Not-to-Exceed Dedicated Truck Moving Quote (38079 to ' + r.st + ')',
+    '',
+    'Hello,',
+    '',
+    'We are requesting a Binding Not-to-Exceed quote (with virtual video walkthrough) for a full-service white-glove move on a dedicated truck:',
+    '',
+    'Origin: 212 Cherry St, Tiptonville, TN 38079',
+    'Destination: ' + r.title,
+    'Home Size: 1,650 - 2,400 sq ft (3+ Bed, 2+ Bath, 2-Car Garage)',
+    'Target Schedule: Pack/Load Fri-Sat in Tiptonville -> Guaranteed Afternoon Delivery the Day After Early-Week Closing (No Consolidated Warehouse Storage).',
+    '',
+    'Required Services:',
+    '1. Full-home white-glove packing (all boxes, wrap, dish packs, mattress bags).',
+    '2. Furniture disassembly & full loading at 212 Cherry St, Tiptonville, TN.',
+    '3. Dedicated straight-through transport & room-by-room placement/reassembly into labeled rooms.',
+    '4. Medical Lifting Restriction: Strict 10-lb lifting limit — full white-glove pack, reassembly & room placement required.',
+    '',
+    'Please include your USDOT/MC license number, dedicated delivery guarantee, and virtual survey availability.',
+    '',
+    'Thank you,',
+    'Sean'
+  ].join('\\n');
   document.getElementById('moveModal').style.display = 'flex';
 }
+
 function openOfferDraft(url){
   const r = cachedRows.find(x => x.url === url); if (!r) return;
   const closeEst = fmt(r.price * 0.0325), concMax = fmt(r.price * 0.04);
@@ -269,6 +292,7 @@ function openOfferDraft(url){
   document.getElementById('offerModal').style.display = 'flex';
 }
 window.addEventListener('DOMContentLoaded', loadComparison);
+
 
 
 
