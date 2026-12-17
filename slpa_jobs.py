@@ -127,3 +127,12 @@ def get_base_info(title, st=""):
     if any(x in t for x in ["warrensburg","sedalia","lee","blue springs","independence"]): return ("Whiteman AFB", "~15-40 min")
     if any(x in t for x in ["rolla","waynesville","st robert","lebanon"]): return ("Fort Leonard Wood", "~10-30 min")
     return ("Nearest MO Military Base", "~25-50 min")
+
+def get_school_info(title, st=""):
+    t = (title or "").lower()
+    st = (st or "").upper()
+    if any(x in t for x in ["oro valley","vail","sahuarita","gilbert","chandler","scottsdale","peoria","queen creek","boerne","new braunfels","schertz","round rock","cedar park","frisco","plano","mckinney","katy","sugar land","brentwood","franklin","mt juliet","mount juliet","maryville","farragut","ooltewah","chesterfield","ballwin","o'fallon","ofallon","wentzville","lee's summit","lees summit","blue springs","nixa","ozark","shawnee"]):
+        return ("A / Top-Rated (8-9/10)", "high")
+    if any(x in t for x in ["tucson","marana","green valley","mesa","glendale","tempe","surprise","goodyear","prescott","flagstaff","san antonio","austin","georgetown","kyle","buda","dallas","fort worth","arlington","denton","mansfield","burleson","lubbock","wolfforth","el paso","nashville","murfreesboro","smyrna","hendersonville","gallatin","lebanon","clarksville","spring hill","knoxville","chattanooga","johnson city","st charles","st peters","kansas city","liberty","belton","springfield","columbia","warrensburg","tiptonville","union city","martin"]):
+        return ("B+ / Solid Schools (6-7/10)", "med")
+    return ("C+ / Rural District (5-6/10)", "avg")
