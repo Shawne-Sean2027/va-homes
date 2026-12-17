@@ -103,10 +103,13 @@ def run_hh_scan(min_price, max_price, min_lot_sqft=0):
             has_gen = bool(re.search(r"generac|whole[- ]home generator|standby generator|backup generator", desc))
             has_fence = bool(re.search(r"fenced|privacy fence|block wall|chain link|enclosed yard", desc))
             has_casita = bool(re.search(r"next[- ]?gen|casita|in[- ]?law|mother[- ]?in[- ]?law|guest house|guest quarters|guest suite|separate living quarters|\badu\b", desc))
+            has_shop = bool(re.search(r"detached garage|detached shop|workshop|pole barn|outbuilding|metal building|rv garage|boat storage|\bbarn\b", desc))
+            has_bsmt = bool(re.search(r"basement|walk[- ]?out|lower level|storm shelter", desc))
+            has_casita = bool(re.search(r"next[- ]?gen|casita|in[- ]?law|mother[- ]?in[- ]?law|guest house|guest quarters|guest suite|separate living quarters|\badu\b", desc))
             title = f"{addr}, {city}, {actual_st} {zip_c}".strip()
             lot_str = f" | {lot_sqft:,} sqft lot" if lot_sqft > 0 else ""
             specs = f"{beds} bd | {baths:.1f} ba | {sqft:,} sqft{lot_str} | Built {yr} | {int(g_num if g_num >= 2 else 2)} Garage"
-            results[url] = {"title": title, "price": f"${price:,}", "state": actual_st, "status": "Active", "specs": specs, "url": url, "fenced": has_fence, "casita": has_casita, "gen": has_gen, "lot_sqft": lot_sqft}
+            results[url] = {"title": title, "price": f"${price:,}", "state": actual_st, "status": "Active", "specs": specs, "url": url, "fenced": has_fence, "casita": has_casita, "shop": has_shop, "bsmt": has_bsmt, "casita": has_casita, "gen": has_gen, "lot_sqft": lot_sqft}
     return results
 
 

@@ -163,6 +163,13 @@ def build_html(new_homes, still_active):
             z_link = make_zillow_url(info['title'])
             r_link = make_realtor_url(info['title'])
             f_flag = "1" if info.get("fenced") else "0"
+            txt_all = (info.get("title","")+" "+info.get("specs","")).lower()
+            c_flag = "1" if (info.get("casita") or any(k in txt_all for k in ["nextgen","next gen","casita","in-law","guest house","guest suite"])) else "0"
+            sh_flag = "1" if (info.get("shop") or any(k in txt_all for k in ["workshop","detached","pole barn","outbuilding","rv garage","barn"])) else "0"
+            bm_flag = "1" if (info.get("bsmt") or any(k in txt_all for k in ["basement","walkout","walk-out"])) else "0"
+            c_badge = " &bull; <strong style='color:#fed7aa;background:#7c2d12;padding:3px 9px;border-radius:5px;border:1px solid #f97316;font-size:13px;'>&#127968; Battle Buddy / Guest Suite</strong>" if c_flag == "1" else ""
+            sh_badge = " &bull; <strong style='color:#e2e8f0;background:#334155;padding:3px 9px;border-radius:5px;border:1px solid #94a3b8;font-size:13px;'>&#128296; Separate Shop</strong>" if sh_flag == "1" else ""
+            bm_badge = " &bull; <strong style='color:#c7d2fe;background:#312e81;padding:3px 9px;border-radius:5px;border:1px solid #818cf8;font-size:13px;'>&#129692; Basement</strong>" if bm_flag == "1" else ""
             c_flag = "1" if (info.get("casita") or any(k in (info.get("title","")+" "+info.get("specs","")).lower() for k in ["nextgen","next gen","casita","in-law","guest house","guest suite"])) else "0"
             c_badge = " &bull; <strong style='color:#fed7aa;background:#7c2d12;padding:3px 9px;border-radius:5px;border:1px solid #f97316;font-size:13px;'>&#127968; Battle Buddy / Guest Suite</strong>" if c_flag == "1" else ""
             slpa_lvl, slpa_lbl = get_slpa_info(info['title'], st)
@@ -185,9 +192,9 @@ def build_html(new_homes, still_active):
             g_badge = " &bull; <strong style='color:#34d399;background:#064e3b;padding:3px 9px;border-radius:4px;border:1px solid #10b981;'>&#9889; Whole-Home Generator</strong>" if info.get('gen') else ''
             f_badge = " • <strong style='color:#4ade80'>&#128021; Fenced Yard</strong>" if info.get("fenced") else ""
             html.append(
-                f"<div class='{card_cls}' data-state='{st}' data-fenced='{f_flag}' data-acre='{a_flag}' data-gen='{g_flag}' data-casita='{c_flag}' data-slpa='{slpa_flag}' data-url='{url}' data-title='{safe_t}' data-price='{info['price']}'>"
+                f"<div class='{card_cls}' data-state='{st}' data-fenced='{f_flag}' data-acre='{a_flag}' data-gen='{g_flag}' data-casita='{c_flag}' data-shop='{sh_flag}' data-bsmt='{bm_flag}' data-casita='{c_flag}' data-slpa='{slpa_flag}' data-url='{url}' data-title='{safe_t}' data-price='{info['price']}'>"
                 f"<div class='info'><a class='title' href='{url}' target='_blank'>{info['title']}</a>"
-                f"<div class='meta'><strong>{info['price']}</strong> • {info['specs']} • {sub_txt}{f_badge}{g_badge}{a_badge}{c_badge}</div></div>"
+                f"<div class='meta'><strong>{info['price']}</strong> • {info['specs']} • {sub_txt}{f_badge}{g_badge}{a_badge}{c_badge}{sh_badge}{bm_badge}{c_badge}</div></div>"
                 f"<div class='actions'><button type='button' class='btn-star' onclick='toggleStar(this)'>&#9734; Save</button><button type='button' class='btn-hide' onclick='hideCard(this)'>&#10005; Hide</button>"
                 f"<button type='button' class='btn-va' onclick=\"showVU('{safe_t}', {p_num}, '{st}')\">VU Payment (620)</button>"
                 f"<a class='btn-zillow' href='{z_link}' target='_blank'>Open on Zillow</a>"
@@ -220,7 +227,7 @@ const DTI_CAP = 2217;
 const DTI_OK = 'under your $2,217/mo (50% stretch) cap with your $475 car payment.';
 const DTI_TIP = '(or pay down your car loan at closing)';
 </script>
-<script src="va_sync.js?v=28"></script></body></html>
+<script src="va_sync.js?v=29"></script></body></html>
     """
     html.append(js_block)
     open(REPORT_FILE, "w", encoding="utf-8").write("\n".join(html))

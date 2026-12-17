@@ -117,6 +117,9 @@ function refreshWLUI(){
     else if (currentFilter === 'ACRE') c.style.display = c.dataset.acre === '1' ? 'flex' : 'none';
     else if (currentFilter === 'SLPA') c.style.display = c.dataset.slpa === '1' ? 'flex' : 'none';
     else if (currentFilter === 'CASITA') c.style.display = c.dataset.casita === '1' ? 'flex' : 'none';
+    else if (currentFilter === 'SHOP') c.style.display = c.dataset.shop === '1' ? 'flex' : 'none';
+    else if (currentFilter === 'BSMT') c.style.display = c.dataset.bsmt === '1' ? 'flex' : 'none';
+    else if (currentFilter === 'CASITA') c.style.display = c.dataset.casita === '1' ? 'flex' : 'none';
     else c.style.display = (c.dataset.state === currentFilter) ? 'flex' : 'none';
   });
 
