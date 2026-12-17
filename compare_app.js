@@ -198,8 +198,7 @@ function renderTable(){
       '<button type="button" class="u-btn" onclick="openUtilities(\'' + safeUrl + '\')">&#9889; Utilities</button>' +
       (r.st === 'AZ' ? '<button type="button" class="f-btn" onclick="openFlightCheck(\'' + safeUrl + '\')">&#9992;&#65039; Flights (MEM)</button>' : '') +
       '<a style="background:#1d4ed8;" href="' + vaMapUrl + '" target="_blank">&#127973; VA Route</a>' +
-      '<a class="lz" href="' + zUrl + '" target="_blank">Zillow</a>' +
-      '<button type="button" class="lr" style="border:none;cursor:pointer;padding:5px 9px;border-radius:5px;font-size:12px;font-weight:600;color:#fff;" onclick="copyAndOpenRealtor(this)">Realtor</button>';
+      '<a class="lz" href="' + zUrl + '" target="_blank">Zillow</a>';
     return '<tr><td><strong>#' + (idx + 1) + '</strong></td><td><a class="addr" href="' + r.url + '" target="_blank">' + r.title + '</a>' + genBadge + vaLine + '</td><td><strong>' + fmt(r.price) + '</strong><br><span style="font-size:12px;color:#4ade80;font-weight:600;">' + sqftLine + '</span></td><td><strong>' + fmt(r.total) + '/mo</strong><br><span style="font-size:12px;color:#94a3b8;">P&amp;I ' + fmt(r.pi) + ' + Ins ' + fmt(r.ins) + ' (' + r.st + ')</span></td><td><strong>Start Escrow (1%): ' + fmt(r.price * 0.01) + '</strong><br><span style="font-size:12px;color:#4ade80;font-weight:600;">At Closing: $0 Due (+' + fmt(r.price * 0.01) + ' Refund)</span><br><span style="font-size:11px;color:#94a3b8;">Seller Credit: ' + fmt(r.price * 0.0325) + ' (4% max: ' + fmt(r.price * 0.04) + ')</span></td><td>' + badge + '</td><td class="links">' + btns + '</td></tr>';
   }).join('');
 }
@@ -326,6 +325,7 @@ function openRoadTrip(url){
   document.getElementById('tripModal').style.display = 'flex';
 }
 window.addEventListener('DOMContentLoaded', loadComparison);
+
 
 
 
