@@ -294,41 +294,39 @@ function openOfferDraft(url){
 function openRoadTrip(url){
   const r = cachedRows.find(x => x.url === url); if (!r) return;
   const t = r.title.toLowerCase();
-  let plan = { dist: '~250-450 mi', days: '1-2 Short Driving Days (~3.5-4.5 hrs/day)', stops: ['Jackson, TN or Nashville, TN'] };
-  if (r.st === 'MO') {
-    plan = { dist: '~150-420 mi', days: '1-2 Short Driving Days (~3-4 hrs/day)', stops: ['Sikeston / Cape Girardeau, MO', 'Springfield / Branson, MO'] };
-  } else if (r.st === 'TX') {
-    if (t.includes('lubbock') || t.includes('wolfforth') || t.includes('amarillo') || t.includes('midland') || t.includes('odessa')) {
-      plan = { dist: '~820-950 mi', days: '3 Short Driving Days (~4-4.5 hrs/day max)', stops: ['Little Rock, AR (Night 1)', 'Oklahoma City / Lawton, OK (Night 2)'] };
+  let plan = { dist: '~150-420 mi', days: '1 Easy Driving Day (~2.5-6 hrs total — No Hotel Needed)', stops: [] };
+  if (r.st === 'TX') {
+    if (t.includes('lubbock') || t.includes('wolfforth') || t.includes('amarillo')) {
+      plan = { dist: '~780-850 mi', days: '2 Driving Days (~5.5-6 hrs/day)', stops: ['Oklahoma City, OK (Night 1 — ~6 hrs from Tiptonville)'] };
     } else if (t.includes('el paso')) {
-      plan = { dist: '~1,280 mi', days: '4 Short Driving Days (~4.5 hrs/day max)', stops: ['Little Rock, AR (Night 1)', 'Abilene, TX (Night 2)', 'Fort Stockton, TX (Night 3)'] };
-    } else if (t.includes('san antonio') || t.includes('austin') || t.includes('new braunfels') || t.includes('boerne') || t.includes('corpus')) {
-      plan = { dist: '~740-880 mi', days: '3 Short Driving Days (~4-4.5 hrs/day max)', stops: ['Little Rock, AR (Night 1)', 'Tyler or Waco/Temple, TX (Night 2)'] };
+      plan = { dist: '~1,280 mi', days: '3 Driving Days (~6 hrs/day)', stops: ['Dallas / Fort Worth, TX (Night 1)', 'Midland / Odessa, TX (Night 2)'] };
+    } else if (t.includes('san antonio') || t.includes('austin') || t.includes('new braunfels') || t.includes('boerne') || t.includes('corpus') || t.includes('midland') || t.includes('odessa')) {
+      plan = { dist: '~740-880 mi', days: '2 Driving Days (~5.5-6 hrs/day)', stops: ['Texarkana, AR/TX or Dallas, TX (Night 1 — ~5.5-6 hrs from Tiptonville)'] };
     } else {
-      plan = { dist: '~530-620 mi', days: '2 Short Driving Days (~4-4.5 hrs/day max)', stops: ['Little Rock, AR (Night 1 — ~4 hrs from Tiptonville)'] };
+      plan = { dist: '~530-620 mi', days: '1-2 Driving Days (~5.5-6 hrs/day)', stops: ['Texarkana, AR/TX (Optional Night 1 — ~5.5 hrs from Tiptonville)'] };
     }
   } else if (r.st === 'AZ') {
     if (t.includes('tucson') || t.includes('sierra vista') || t.includes('vail') || t.includes('sahuarita') || t.includes('green valley') || t.includes('benson')) {
-      plan = { dist: '~1,580-1,640 mi', days: '5 Short Driving Days (~4.5 hrs/day max)', stops: ['Little Rock, AR (Night 1)', 'Abilene, TX (Night 2)', 'Fort Stockton, TX (Night 3)', 'Las Cruces, NM (Night 4)'] };
+      plan = { dist: '~1,580-1,640 mi', days: '4 Driving Days (~5.5-6 hrs/day)', stops: ['Dallas / Fort Worth, TX (Night 1)', 'Midland / Odessa, TX (Night 2)', 'Las Cruces, NM (Night 3)'] };
     } else {
-      plan = { dist: '~1,520-1,680 mi', days: '5 Short Driving Days (~4.5 hrs/day max)', stops: ['Little Rock, AR (Night 1)', 'Oklahoma City, OK (Night 2)', 'Amarillo, TX (Night 3)', 'Gallup or Holbrook, AZ (Night 4)'] };
+      plan = { dist: '~1,520-1,680 mi', days: '4 Driving Days (~5.5-6 hrs/day)', stops: ['Oklahoma City, OK (Night 1)', 'Amarillo, TX (Night 2)', 'Gallup, NM (Night 3)'] };
     }
   }
-  const mapUrl = 'https://google.com' + encodeURIComponent('212 Cherry St, Tiptonville, TN 38079') + '&destination=' + encodeURIComponent(r.title);
-  const stopLinks = plan.stops.map(s => {
+  const mapUrl = 'https://www.google.com/maps/dir/?api=1&origin=' + encodeURIComponent('212 Cherry St, Tiptonville, TN 38079') + '&destination=' + encodeURIComponent(r.title);
+  const stopLinks = plan.stops.length ? plan.stops.map(s => {
     const cityOnly = s.split('(')[0].trim();
-    const bf = 'https://bringfido.com' + cityOnly.toLowerCase().replace(/[^a-z0-9]+/g, '-') + '/';
-    const gh = 'https://google.com' + encodeURIComponent('Pet friendly ground floor hotels in ' + cityOnly);
+    const bf = 'https://www.bringfido.com/lodging/city/' + cityOnly.toLowerCase().replace(/[^a-z0-9]+/g, '-') + '/';
+    const gh = 'https://www.google.com/search?q=' + encodeURIComponent('Pet friendly ground floor hotels in ' + cityOnly);
     return '<div style="margin-bottom:8px;padding-bottom:6px;border-bottom:1px solid #1e293b;"><strong>' + s + '</strong><br><a href="' + bf + '" target="_blank" style="color:#38bdf8;font-size:12px;margin-right:10px;">&#128021; BringFido Pet Hotels</a><a href="' + gh + '" target="_blank" style="color:#4ade80;font-size:12px;">&#127976; Ground-Floor Pet Hotels</a></div>';
-  }).join('');
-  document.getElementById('trTitle').innerText = 'Veteran & Service-Animal Road Trip: ' + r.title;
+  }).join('') : '<div style="margin-bottom:8px;padding-bottom:6px;border-bottom:1px solid #1e293b;color:#4ade80;"><strong>Direct 1-Day Drive:</strong> Reachable within a single ~6-hour driving day from Tiptonville, TN!</div>';
+  document.getElementById('trTitle').innerText = 'Veteran & Service-Animal Road Trip (6-Hr/Day Pace): ' + r.title;
   document.getElementById('trSub').innerText = 'From 212 Cherry St, Tiptonville, TN | ' + plan.dist + ' | ' + plan.days;
-  document.getElementById('trLegs').innerHTML = stopLinks + '<div style="font-size:11.5px;color:#94a3b8;"><strong>ADA &amp; Comfort Tip:</strong> Service animals stay with $0 pet fees nationwide; request a 1st-floor room near an exterior pet-relief exit (La Quinta, Home2 Suites &amp; Drury Inn are top-rated for ground-floor pet access).</div>';
+  document.getElementById('trLegs').innerHTML = stopLinks + '<div style="font-size:11.5px;color:#94a3b8;"><strong>ADA &amp; Comfort Tip:</strong> Service animals stay with  pet fees nationwide; request a 1st-floor room near an exterior pet-relief exit (La Quinta, Home2 Suites &amp; Drury Inn are top-rated for ground-floor pet access).</div>';
   document.getElementById('trLinks').innerHTML = '<a href="' + mapUrl + '" target="_blank" style="background:#1d4ed8;color:#fff;border-color:#2563eb;">&#128506; Open Full Route in Google Maps</a>';
   document.getElementById('tripModal').style.display = 'flex';
 }
-
 window.addEventListener('DOMContentLoaded', loadComparison);
+
 
 
 
