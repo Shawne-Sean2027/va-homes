@@ -205,7 +205,7 @@ function calcVU(btn){
       : '<span style="color:#f87171;font-weight:700;">-' + fmt(Math.abs(diff)) + '/mo Short (Over 50% Cap)</span>';
   };
 
-  let statusTxt = '⚠️ OVER 50% VU DTI CAP ($4,035/mo) — Needs Rate Buydown';
+  let statusTxt = '❌ OVER 50% VU DTI CAP ($4,035/mo) — Does Not Qualify';
   let statusBg = '#7f1d1d';
   if (total <= 2217) { statusTxt = '✅ CLEARS 50% VU DTI NOW (+' + fmt(2217 - total) + '/mo Cushion w/ Car Loan)'; statusBg = '#065f46'; }
   else if (total <= 2692) { statusTxt = '🟡 CLEARS 50% VU DTI W/O CAR (+' + fmt(2692 - total) + '/mo Cushion)'; statusBg = '#78350f'; }
@@ -285,3 +285,4 @@ document.addEventListener('click', function(e){
   else if ((txt.includes('Hide') && !txt.includes('Unhide')) && c) { e.preventDefault(); hideHome(el); }
   else if (txt.includes('Unhide All')) { e.preventDefault(); unhideAll(); }
 }, true);
+

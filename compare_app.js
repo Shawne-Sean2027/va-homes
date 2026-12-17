@@ -151,7 +151,7 @@ async function loadComparison(){
     const ppsf = sqft > 0 ? (price / sqft) : 9999;
     const effPpsf = hasGen ? (ppsf * 0.85) : ppsf;
     return { url, title: info.title || url, price, st, sqft, ppsf, effPpsf, autoGen, hasGen, specs: sp, ...calcMonthly(price, st) };
-  }).filter(x => x.price > 0);
+  }).filter(x => x.price > 0 && x.total <= 4035);
   sortRows();
   renderTable();
 }
@@ -177,7 +177,7 @@ function renderTable(){
     '<div class="stat"><div class="stat-lbl">Average Monthly Payment</div><div class="stat-val">' + fmt(avgMo) + '/mo</div></div>' +
     '<div class="stat"><div class="stat-lbl">Ready Now ( Car)</div><div class="stat-val">' + s1Count + ' of ' + rows.length + ' (' + s2Count + ' w/o Car)</div></div>';
   tbody.innerHTML = rows.map((r, idx) => {
-    let badge = '<span class="pill p4">Needs Rate Buydown</span>';
+    let badge = '<span class="pill p4">Over $4,035/mo Cap</span>';
     if (r.total <= 2217) badge = '<span class="pill p1">Ready Now (w/ Car Loan)</span>';
     else if (r.total <= 2692) badge = '<span class="pill p2">Ready w/o Car Loan</span>';
     else if (r.total <= 4035) badge = '<span class="pill p3">Ready w/o Car + SSDI</span>';
@@ -269,5 +269,6 @@ function openOfferDraft(url){
   document.getElementById('offerModal').style.display = 'flex';
 }
 window.addEventListener('DOMContentLoaded', loadComparison);
+
 
 
