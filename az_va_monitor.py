@@ -1,4 +1,4 @@
-﻿from slpa_jobs import get_slpa_info, get_parents_drive, get_va_info, get_base_info, get_school_info
+from slpa_jobs import get_slpa_info, get_parents_drive, get_va_info, get_base_info, get_school_info
 import urllib.parse
 import csv, io, json, os, re, sys, time, urllib.parse, urllib.request, webbrowser
 
@@ -117,7 +117,7 @@ def build_html(new_homes, still_active):
         ".tabs{display:flex;gap:8px;margin-bottom:20px;flex-wrap:wrap;}",
         ".tab{padding:8px 14px;border-radius:6px;border:1px solid #334155;background:#1e293b;cursor:pointer;font-weight:600;color:#93c5fd;font-size:13px;}",
         ".tab.active{background:#2563eb;color:#fff;border-color:#2563eb;}",
-        ".card{background:#1e293b;padding:16px;margin:12px 0;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,0.35);border-left:4px solid #3b82f6;display:flex;justify-content:space-between;align-items:center;gap:15px;}",
+        ".card{background:#1e293b;padding:14px 16px;margin:10px 0;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,0.35);border-left:4px solid #3b82f6;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;} .badge-row{width:100%;display:flex;flex-wrap:wrap;gap:6px;padding-top:8px;border-top:1px solid #334155;}",
         ".card.old{border-left-color:#475569;} .card.gen{border-left:5px solid #10b981;background:#132a24;box-shadow:0 0 12px rgba(16,185,129,0.22);} .info{flex:1;}",
         "a.title{text-decoration:none;color:#93c5fd;font-weight:600;font-size:17px;} a.title:hover{text-decoration:underline;color:#bfdbfe;}",
         ".meta{color:#cbd5e1;font-size:14px;margin-top:5px;} .actions{display:flex;gap:8px;flex-wrap:wrap;}",
@@ -167,14 +167,14 @@ def build_html(new_homes, still_active):
             p_mins, p_str, p_url = get_parents_drive(info['title'], st)
             va_name, va_dist = get_va_info(info['title'], st)
             base_name, base_dist = get_base_info(info['title'], st)
-            base_badge = f" &bull; <strong style='color:#fde047;background:#422006;padding:2px 8px;border-radius:5px;border:1px solid #eab308;display:inline-block;margin-top:4px;'>&#127894; {base_name} ({base_dist})</strong>"
-            va_badge = f" &bull; <strong style='color:#67e8f9;background:#164e63;padding:2px 8px;border-radius:5px;border:1px solid #06b6d4;display:inline-block;margin-top:4px;'>&#127973; {va_name} ({va_dist})</strong>"
+            base_badge = f"<strong style='color:#fde047;background:#422006;padding:2px 8px;border-radius:5px;border:1px solid #eab308;display:inline-block;margin-top:0;'>&#127894; {base_name} ({base_dist})</strong>"
+            va_badge = f"<strong style='color:#67e8f9;background:#164e63;padding:2px 8px;border-radius:5px;border:1px solid #06b6d4;display:inline-block;margin-top:0;'>&#127973; {va_name} ({va_dist})</strong>"
             sch_lbl, sch_lvl = get_school_info(info['title'], st)
-            sch_badge = f" &bull; <strong style='color:#e9d5ff;background:#3b0764;padding:2px 8px;border-radius:5px;border:1px solid #a855f7;display:inline-block;margin-top:4px;'>&#127979; Schools: {sch_lbl}</strong>"
+            sch_badge = f"<strong style='color:#e9d5ff;background:#3b0764;padding:2px 8px;border-radius:5px;border:1px solid #a855f7;display:inline-block;margin-top:0;'>&#127979; Schools: {sch_lbl}</strong>"
             p_color = '#4ade80' if p_mins <= 90 else ('#fbbf24' if p_mins <= 270 else '#cbd5e1')
-            p_badge = f" &bull; <a href='{p_url}' target='_blank' style='color:#86efac;background:#14532d;padding:2px 8px;border-radius:5px;border:1px solid #22c55e;text-decoration:none;font-weight:700;display:inline-block;margin-top:4px;' title='Open route to 19118 Midland Dr, Shawnee KS'>&#128663; {p_str} to Parents</a>"
+            p_badge = f"<a href='{p_url}' target='_blank' style='color:#86efac;background:#14532d;padding:2px 8px;border-radius:5px;border:1px solid #22c55e;text-decoration:none;font-weight:700;display:inline-block;margin-top:0;' title='Open route to 19118 Midland Dr, Shawnee KS'>&#128663; {p_str} to Parents</a>"
             slpa_flag = '1' if slpa_lvl == 'strong' else '0'
-            slpa_badge = f" &bull; <strong style='color:#93c5fd;background:#1e3a8a;padding:2px 8px;border-radius:5px;border:1px solid #3b82f6;display:inline-block;margin-top:4px;'>&#127891; {slpa_lbl}</strong>" if slpa_lvl == 'strong' else (f" &bull; <strong style='color:#fcd34d;background:#451a03;padding:2px 8px;border-radius:5px;border:1px solid #d97706;display:inline-block;margin-top:4px;'>&#127891; {slpa_lbl}</strong>" if slpa_lvl == 'mod' else f" &bull; <span style='color:#cbd5e1;background:#334155;padding:2px 8px;border-radius:5px;display:inline-block;margin-top:4px;'>&#127891; {slpa_lbl}</span>")
+            slpa_badge = f"<strong style='color:#93c5fd;background:#1e3a8a;padding:2px 8px;border-radius:5px;border:1px solid #3b82f6;display:inline-block;margin-top:0;'>&#127891; {slpa_lbl}</strong>" if slpa_lvl == 'strong' else (f" &bull; <strong style='color:#fcd34d;background:#451a03;padding:2px 8px;border-radius:5px;border:1px solid #d97706;display:inline-block;margin-top:0;'>&#127891; {slpa_lbl}</strong>" if slpa_lvl == 'mod' else f" &bull; <span style='color:#cbd5e1;background:#334155;padding:2px 8px;border-radius:5px;display:inline-block;margin-top:0;'>&#127891; {slpa_lbl}</span>")
             a_flag = '1' if info.get('lot_sqft', 0) >= 43560 or '1acre' in STATE_FILE else '0'
             a_badge = " &bull; <strong style='color:#86efac;background:#14532d;padding:2px 7px;border-radius:4px;border:1px solid #22c55e;'>&#127794; 1+ Acre</strong>" if a_flag == '1' else ''
             g_flag = '1' if info.get('gen') else '0'
@@ -183,11 +183,11 @@ def build_html(new_homes, still_active):
             html.append(
                 f"<div class='{card_cls}' data-state='{st}' data-fenced='{f_flag}' data-acre='{a_flag}' data-gen='{g_flag}' data-slpa='{slpa_flag}' data-url='{url}' data-title='{safe_t}' data-price='{info['price']}'>"
                 f"<div class='info'><a class='title' href='{url}' target='_blank'>{info['title']}</a>"
-                f"<div class='meta'><strong>{info['price']}</strong> • {info['specs']} • {sub_txt}{f_badge}{g_badge}{a_badge}{slpa_badge}{p_badge}{base_badge}{va_badge}{sch_badge}</div></div>"
+                f"<div class='meta'><strong>{info['price']}</strong> • {info['specs']} • {sub_txt}{f_badge}{g_badge}{a_badge}</div></div>"
                 f"<div class='actions'><button type='button' class='btn-star' onclick='toggleStar(this)'>&#9734; Save</button><button type='button' class='btn-hide' onclick='hideCard(this)'>&#10005; Hide</button>"
                 f"<button type='button' class='btn-va' onclick=\"showVU('{safe_t}', {p_num}, '{st}')\">VU Payment (620)</button>"
                 f"<a class='btn-zillow' href='{z_link}' target='_blank'>Open on Zillow</a>"
-                f"<button type='button' class='btn-fcc' onclick=\"checkSpeed('{safe_t}', '{fcc_url}')\">Verify 1G+ Speed</button></div></div>"
+                f"<button type='button' class='btn-fcc' onclick=\"checkSpeed('{safe_t}', '{fcc_url}')\">Verify 1G+ Speed</button></div><div class='badge-row'>{slpa_badge}{p_badge}{base_badge}{va_badge}{sch_badge}</div></div>"
             )
     html.append(f"""
     <div id='copyToast' style='display:none;position:fixed;bottom:20px;right:20px;background:#1b7f46;color:#fff;padding:12px 18px;border-radius:8px;font-weight:600;box-shadow:0 4px 12px rgba(0,0,0,0.25);z-index:1000;'></div>
