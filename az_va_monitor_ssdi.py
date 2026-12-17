@@ -111,7 +111,7 @@ def build_html(new_homes, still_active):
     fcc_url = f"https:{s}{s}broadbandmap.fcc.gov{s}home"
     html = [
         "<html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width, initial-scale=1'>",
-        "<title>VA No-Car + SSDI Monitor — AZ, TN, TX & MO</title>",
+        "<title>Veterans VA House Hunter — No-Car + SSDI Tier ($396,701 – $617,150)</title>",
         "<style>body{font-family:'Segoe UI',sans-serif;max-width:1100px;margin:25px auto;padding:20px;background:#0f172a;color:#e2e8f0;}",
         "h2,h3{color:#93c5fd;margin-bottom:5px;} .sub{color:#94a3b8;margin-bottom:15px;}",
         ".tabs{display:flex;gap:8px;margin-bottom:20px;flex-wrap:wrap;}",
@@ -296,6 +296,7 @@ def main():
 
 if __name__ == "__main__":
     main()
+
 
 
 
