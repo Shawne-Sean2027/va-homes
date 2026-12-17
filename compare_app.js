@@ -226,3 +226,4 @@ window.addEventListener('DOMContentLoaded', loadComparison);
 
 
 
+
