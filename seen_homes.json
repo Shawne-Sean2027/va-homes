@@ -959,18 +959,6 @@
     "lot_sqft": 4574,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/12319-Almendra-Dr_San-Antonio_TX_78247_M76673-38266": {
-    "title": "12319 Almendra Dr, San Antonio, TX 78247",
-    "price": "$310,000",
-    "state": "TX",
-    "status": "Active",
-    "specs": "4 bd | 3.0 ba | 1,682 sqft | 9,252 sqft lot | Built 1994 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/12319-Almendra-Dr_San-Antonio_TX_78247_M76673-38266",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 9252,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/4936-Hawkwell-Ln_San-Antonio_TX_78263_M94156-59689": {
     "title": "4936 Hawkwell Ln, San Antonio, TX 78263",
     "price": "$289,990",
@@ -981,6 +969,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 0,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/12319-Almendra-Dr_San-Antonio_TX_78247_M76673-38266": {
+    "title": "12319 Almendra Dr, San Antonio, TX 78247",
+    "price": "$310,000",
+    "state": "TX",
+    "status": "Active",
+    "specs": "4 bd | 3.0 ba | 1,682 sqft | 9,252 sqft lot | Built 1994 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/12319-Almendra-Dr_San-Antonio_TX_78247_M76673-38266",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 9252,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/9022-Sarasota-Woods_San-Antonio_TX_78250_M83182-91007": {
@@ -1235,6 +1235,18 @@
     "lot_sqft": 6186,
     "date_added": "2026-12-16"
   },
+  "https://www.realtor.com/realestateandhomes-detail/10438-Hotspur-Rd_Converse_TX_78109_M93134-24333": {
+    "title": "10438 Hotspur Rd, Converse, TX 78109",
+    "price": "$294,990",
+    "state": "TX",
+    "status": "Active",
+    "specs": "4 bd | 3.5 ba | 2,255 sqft | Built 2026 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/10438-Hotspur-Rd_Converse_TX_78109_M93134-24333",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 0,
+    "date_added": "2026-12-16"
+  },
   "https://www.realtor.com/realestateandhomes-detail/9218-Shadow-Creek-Ln_Converse_TX_78109_M71213-92392": {
     "title": "9218 Shadow Creek Ln, Converse, TX 78109",
     "price": "$299,000",
@@ -1331,18 +1343,6 @@
     "lot_sqft": 5532,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/3939-Bacall-Way_Converse_TX_78109_M79335-95414": {
-    "title": "3939 Bacall Way, Converse, TX 78109",
-    "price": "$252,500",
-    "state": "TX",
-    "status": "Active",
-    "specs": "3 bd | 2.0 ba | 1,651 sqft | 5,532 sqft lot | Built 2014 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/3939-Bacall-Way_Converse_TX_78109_M79335-95414",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 5532,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/10223-Southcreek_Converse_TX_78109_M82214-19855": {
     "title": "10223 Southcreek, Converse, TX 78109",
     "price": "$269,900",
@@ -1353,6 +1353,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 5619,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/3939-Bacall-Way_Converse_TX_78109_M79335-95414": {
+    "title": "3939 Bacall Way, Converse, TX 78109",
+    "price": "$252,500",
+    "state": "TX",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 1,651 sqft | 5,532 sqft lot | Built 2014 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/3939-Bacall-Way_Converse_TX_78109_M79335-95414",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 5532,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/10475-White-Hart-Ln_Converse_TX_78109_M95823-83700": {
@@ -1434,18 +1446,6 @@
     "status": "Active",
     "specs": "3 bd | 2.0 ba | 1,800 sqft | Built 2026 | 2 Garage",
     "url": "https://www.realtor.com/realestateandhomes-detail/2707-Echinacea-Path_Converse_TX_78109_M90346-90532",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 0,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/10438-Hotspur-Rd_Converse_TX_78109_M93134-24333": {
-    "title": "10438 Hotspur Rd, Converse, TX 78109",
-    "price": "$294,990",
-    "state": "TX",
-    "status": "Active",
-    "specs": "4 bd | 3.5 ba | 2,255 sqft | Built 2026 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/10438-Hotspur-Rd_Converse_TX_78109_M93134-24333",
     "fenced": false,
     "gen": false,
     "lot_sqft": 0,
@@ -1787,18 +1787,6 @@
     "lot_sqft": 6098,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/301-Maple-Way_New-Braunfels_TX_78132_M82839-29270": {
-    "title": "301 Maple Way, New Braunfels, TX 78132",
-    "price": "$279,900",
-    "state": "TX",
-    "status": "Active",
-    "specs": "4 bd | 2.5 ba | 1,978 sqft | 9,583 sqft lot | Built 2009 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/301-Maple-Way_New-Braunfels_TX_78132_M82839-29270",
-    "fenced": true,
-    "gen": false,
-    "lot_sqft": 9583,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/4229-Harper-Lee-Ln_New-Braunfels_TX_78130_M94948-36937": {
     "title": "4229 Harper Lee Ln, New Braunfels, TX 78130",
     "price": "$276,002",
@@ -1809,6 +1797,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 0,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/301-Maple-Way_New-Braunfels_TX_78132_M82839-29270": {
+    "title": "301 Maple Way, New Braunfels, TX 78132",
+    "price": "$279,900",
+    "state": "TX",
+    "status": "Active",
+    "specs": "4 bd | 2.5 ba | 1,978 sqft | 9,583 sqft lot | Built 2009 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/301-Maple-Way_New-Braunfels_TX_78132_M82839-29270",
+    "fenced": true,
+    "gen": false,
+    "lot_sqft": 9583,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/4172-Carraway-St_New-Braunfels_TX_78130_M96175-29689": {
@@ -1917,18 +1917,6 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 4792,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/581-Lost-Pond_New-Braunfels_TX_78130_M95868-60852": {
-    "title": "581 Lost Pond, New Braunfels, TX 78130",
-    "price": "$289,000",
-    "state": "TX",
-    "status": "Active",
-    "specs": "3 bd | 2.5 ba | 1,935 sqft | 4,356 sqft lot | Built 2018 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/581-Lost-Pond_New-Braunfels_TX_78130_M95868-60852",
-    "fenced": true,
-    "gen": false,
-    "lot_sqft": 4356,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/4134-Harper-Lee-Ln_New-Braunfels_TX_78130_M93796-15210": {
@@ -3011,18 +2999,6 @@
     "lot_sqft": 6970,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/10137-Chapel-Springs-Trl_Fort-Worth_TX_76116_M84134-26005": {
-    "title": "10137 Chapel Springs Trl, Fort Worth, TX 76116",
-    "price": "$290,000",
-    "state": "TX",
-    "status": "Active",
-    "specs": "3 bd | 2.5 ba | 2,187 sqft | 5,227 sqft lot | Built 2001 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/10137-Chapel-Springs-Trl_Fort-Worth_TX_76116_M84134-26005",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 5227,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/8508-Cove-Meadow-Ln_Fort-Worth_TX_76123_M74693-36059": {
     "title": "8508 Cove Meadow Ln, Fort Worth, TX 76123",
     "price": "$285,500",
@@ -3033,6 +3009,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 6578,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/10137-Chapel-Springs-Trl_Fort-Worth_TX_76116_M84134-26005": {
+    "title": "10137 Chapel Springs Trl, Fort Worth, TX 76116",
+    "price": "$290,000",
+    "state": "TX",
+    "status": "Active",
+    "specs": "3 bd | 2.5 ba | 2,187 sqft | 5,227 sqft lot | Built 2001 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/10137-Chapel-Springs-Trl_Fort-Worth_TX_76116_M84134-26005",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 5227,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/4332-Sweet-Clover-Ln_Crowley_TX_76036_M73194-94748": {
@@ -3129,18 +3117,6 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 4138,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/2961-Salado-Trl_Fort-Worth_TX_76118_M72165-09384": {
-    "title": "2961 Salado Trl, Fort Worth, TX 76118",
-    "price": "$321,000",
-    "state": "TX",
-    "status": "Active",
-    "specs": "3 bd | 2.0 ba | 1,695 sqft | 4,792 sqft lot | Built 2002 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/2961-Salado-Trl_Fort-Worth_TX_76118_M72165-09384",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 4792,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/765-River-Hill-Ln_Fort-Worth_TX_76114_M85751-16448": {
@@ -3407,18 +3383,6 @@
     "lot_sqft": 8233,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/3222-Roosevelt-Ave_Fort-Worth_TX_76106_M75431-90338": {
-    "title": "3222 Roosevelt Ave, Fort Worth, TX 76106",
-    "price": "$295,000",
-    "state": "TX",
-    "status": "Active",
-    "specs": "4 bd | 2.5 ba | 1,985 sqft | 7,013 sqft lot | Built 2019 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/3222-Roosevelt-Ave_Fort-Worth_TX_76106_M75431-90338",
-    "fenced": true,
-    "gen": false,
-    "lot_sqft": 7013,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/309-Dupont-Cir_Fort-Worth_TX_76134_M81984-44744": {
     "title": "309 Dupont Cir, Fort Worth, TX 76134",
     "price": "$295,000",
@@ -3429,6 +3393,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 7231,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/3222-Roosevelt-Ave_Fort-Worth_TX_76106_M75431-90338": {
+    "title": "3222 Roosevelt Ave, Fort Worth, TX 76106",
+    "price": "$295,000",
+    "state": "TX",
+    "status": "Active",
+    "specs": "4 bd | 2.5 ba | 1,985 sqft | 7,013 sqft lot | Built 2019 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/3222-Roosevelt-Ave_Fort-Worth_TX_76106_M75431-90338",
+    "fenced": true,
+    "gen": false,
+    "lot_sqft": 7013,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/263-Territory-Trl-25_Fort-Worth_TX_76120_M96322-50078": {
@@ -4187,18 +4163,6 @@
     "lot_sqft": 5968,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/6214-Teague-Dr_Dallas_TX_75241_M71017-30312": {
-    "title": "6214 Teague Dr, Dallas, TX 75241",
-    "price": "$298,000",
-    "state": "TX",
-    "status": "Active",
-    "specs": "4 bd | 2.0 ba | 1,696 sqft | 7,928 sqft lot | Built 2017 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/6214-Teague-Dr_Dallas_TX_75241_M71017-30312",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 7928,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/2723-Gertrude-Ave_Dallas_TX_75210_M87393-32294": {
     "title": "2723 Gertrude Ave, Dallas, TX 75210",
     "price": "$290,699",
@@ -4209,6 +4173,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 5140,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/6214-Teague-Dr_Dallas_TX_75241_M71017-30312": {
+    "title": "6214 Teague Dr, Dallas, TX 75241",
+    "price": "$298,000",
+    "state": "TX",
+    "status": "Active",
+    "specs": "4 bd | 2.0 ba | 1,696 sqft | 7,928 sqft lot | Built 2017 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/6214-Teague-Dr_Dallas_TX_75241_M71017-30312",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 7928,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/2412-Merlin-St_Dallas_TX_75215_M77094-36186": {
@@ -4835,18 +4811,6 @@
     "lot_sqft": 7841,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/5103-Imperial-Eagle_Killeen_TX_76549_M88767-93483": {
-    "title": "5103 Imperial Eagle Dr, Killeen, TX 76549",
-    "price": "$224,900",
-    "state": "TX",
-    "status": "Active",
-    "specs": "4 bd | 2.0 ba | 1,737 sqft | 7,231 sqft lot | Built 2018 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/5103-Imperial-Eagle_Killeen_TX_76549_M88767-93483",
-    "fenced": true,
-    "gen": false,
-    "lot_sqft": 7231,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/1405-Excel-Dr_Killeen_TX_76542_M79309-82641": {
     "title": "1405 Excel Dr, Killeen, TX 76542",
     "price": "$279,900",
@@ -4857,6 +4821,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 9601,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/5103-Imperial-Eagle_Killeen_TX_76549_M88767-93483": {
+    "title": "5103 Imperial Eagle Dr, Killeen, TX 76549",
+    "price": "$224,900",
+    "state": "TX",
+    "status": "Active",
+    "specs": "4 bd | 2.0 ba | 1,737 sqft | 7,231 sqft lot | Built 2018 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/5103-Imperial-Eagle_Killeen_TX_76549_M88767-93483",
+    "fenced": true,
+    "gen": false,
+    "lot_sqft": 7231,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/3703-Frigate-Dr_Killeen_TX_76549_M88354-90959": {
@@ -5015,18 +4991,6 @@
     "lot_sqft": 7370,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/507-Ali-Dr_Killeen_TX_76542_M78556-92354": {
-    "title": "507 Ali Dr, Killeen, TX 76542",
-    "price": "$229,900",
-    "state": "TX",
-    "status": "Active",
-    "specs": "4 bd | 2.0 ba | 1,887 sqft | 10,947 sqft lot | Built 2004 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/507-Ali-Dr_Killeen_TX_76542_M78556-92354",
-    "fenced": true,
-    "gen": false,
-    "lot_sqft": 10947,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/405-W-Gemini-Ln_Killeen_TX_76542_M79266-97057": {
     "title": "405 W Gemini Ln, Killeen, TX 76542",
     "price": "$200,000",
@@ -5037,6 +5001,18 @@
     "fenced": true,
     "gen": false,
     "lot_sqft": 6961,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/507-Ali-Dr_Killeen_TX_76542_M78556-92354": {
+    "title": "507 Ali Dr, Killeen, TX 76542",
+    "price": "$229,900",
+    "state": "TX",
+    "status": "Active",
+    "specs": "4 bd | 2.0 ba | 1,887 sqft | 10,947 sqft lot | Built 2004 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/507-Ali-Dr_Killeen_TX_76542_M78556-92354",
+    "fenced": true,
+    "gen": false,
+    "lot_sqft": 10947,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/6113-Nessy-Dr_Killeen_TX_76549_M82310-21781": {
@@ -5195,18 +5171,6 @@
     "lot_sqft": 7797,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/4302-Tropicana-Dr_Killeen_TX_76549_M78264-62373": {
-    "title": "4302 Tropicana Dr, Killeen, TX 76549",
-    "price": "$234,900",
-    "state": "TX",
-    "status": "Active",
-    "specs": "3 bd | 2.0 ba | 1,687 sqft | 8,712 sqft lot | Built 2004 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/4302-Tropicana-Dr_Killeen_TX_76549_M78264-62373",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 8712,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/6109-Bridgewood-Dr_Killeen_TX_76549_M71799-92918": {
     "title": "6109 Bridgewood Dr, Killeen, TX 76549",
     "price": "$199,900",
@@ -5217,6 +5181,18 @@
     "fenced": true,
     "gen": false,
     "lot_sqft": 7802,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/4302-Tropicana-Dr_Killeen_TX_76549_M78264-62373": {
+    "title": "4302 Tropicana Dr, Killeen, TX 76549",
+    "price": "$234,900",
+    "state": "TX",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 1,687 sqft | 8,712 sqft lot | Built 2004 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/4302-Tropicana-Dr_Killeen_TX_76549_M78264-62373",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 8712,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/604-Perseus_Killeen_TX_76542_M79320-56904": {
@@ -5291,18 +5267,6 @@
     "lot_sqft": 7985,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/2206-Excel-Dr_Killeen_TX_76542_M70266-25801": {
-    "title": "2206 Excel Dr, Killeen, TX 76542",
-    "price": "$259,000",
-    "state": "TX",
-    "status": "Active",
-    "specs": "4 bd | 2.0 ba | 2,183 sqft | 9,971 sqft lot | Built 2001 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/2206-Excel-Dr_Killeen_TX_76542_M70266-25801",
-    "fenced": true,
-    "gen": false,
-    "lot_sqft": 9971,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/5010-Bending-Trl_Killeen_TX_76542_M81769-80081": {
     "title": "5010 Bending Trl, Killeen, TX 76542",
     "price": "$224,900",
@@ -5313,6 +5277,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 9348,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/2206-Excel-Dr_Killeen_TX_76542_M70266-25801": {
+    "title": "2206 Excel Dr, Killeen, TX 76542",
+    "price": "$259,000",
+    "state": "TX",
+    "status": "Active",
+    "specs": "4 bd | 2.0 ba | 2,183 sqft | 9,971 sqft lot | Built 2001 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/2206-Excel-Dr_Killeen_TX_76542_M70266-25801",
+    "fenced": true,
+    "gen": false,
+    "lot_sqft": 9971,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/604-W-Vega-Ln_Killeen_TX_76542_M76844-95424": {
@@ -5639,18 +5615,6 @@
     "lot_sqft": 7379,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/5407-Laustin-Ln_Killeen_TX_76543_M79917-57645": {
-    "title": "5407 Laustin Ln, Killeen, TX 76543",
-    "price": "$259,900",
-    "state": "TX",
-    "status": "Active",
-    "specs": "4 bd | 2.0 ba | 1,893 sqft | 6,094 sqft lot | Built 2018 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/5407-Laustin-Ln_Killeen_TX_76543_M79917-57645",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 6094,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/3810-John-Haedge-Dr_Killeen_TX_76549_M81007-50562": {
     "title": "3810 John Haedge Dr, Killeen, TX 76549",
     "price": "$227,000",
@@ -5661,6 +5625,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 10873,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/5407-Laustin-Ln_Killeen_TX_76543_M79917-57645": {
+    "title": "5407 Laustin Ln, Killeen, TX 76543",
+    "price": "$259,900",
+    "state": "TX",
+    "status": "Active",
+    "specs": "4 bd | 2.0 ba | 1,893 sqft | 6,094 sqft lot | Built 2018 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/5407-Laustin-Ln_Killeen_TX_76543_M79917-57645",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 6094,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/4100-Molly-Dyer-Dr_Killeen_TX_76549_M85353-05536": {
@@ -5795,18 +5771,6 @@
     "lot_sqft": 0,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/3906-Stallion-Dr_Killeen_TX_76549_M78458-68666": {
-    "title": "3906 Stallion Dr, Killeen, TX 76549",
-    "price": "$169,000",
-    "state": "TX",
-    "status": "Active",
-    "specs": "4 bd | 2.0 ba | 1,778 sqft | 7,993 sqft lot | Built 2004 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/3906-Stallion-Dr_Killeen_TX_76549_M78458-68666",
-    "fenced": true,
-    "gen": false,
-    "lot_sqft": 7993,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/2604-Legacy-Ln_Killeen_TX_76549_M84685-19250": {
     "title": "2604 Legacy Ln, Killeen, TX 76549",
     "price": "$299,000",
@@ -5817,6 +5781,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 8041,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/3906-Stallion-Dr_Killeen_TX_76549_M78458-68666": {
+    "title": "3906 Stallion Dr, Killeen, TX 76549",
+    "price": "$169,000",
+    "state": "TX",
+    "status": "Active",
+    "specs": "4 bd | 2.0 ba | 1,778 sqft | 7,993 sqft lot | Built 2004 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/3906-Stallion-Dr_Killeen_TX_76549_M78458-68666",
+    "fenced": true,
+    "gen": false,
+    "lot_sqft": 7993,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/5201-Holster-Dr_Killeen_TX_76549_M74680-67764": {
@@ -6143,18 +6119,6 @@
     "lot_sqft": 8041,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/4300-Pennington-Ave_Killeen_TX_76549_M85721-30617": {
-    "title": "4300 Pennington Ave, Killeen, TX 76549",
-    "price": "$229,000",
-    "state": "TX",
-    "status": "Active",
-    "specs": "3 bd | 2.0 ba | 1,710 sqft | 7,484 sqft lot | Built 2003 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/4300-Pennington-Ave_Killeen_TX_76549_M85721-30617",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 7484,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/211-W-Orion-Dr_Killeen_TX_76542_M87176-10130": {
     "title": "211 W Orion Dr, Killeen, TX 76542",
     "price": "$300,000",
@@ -6165,6 +6129,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 5798,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/4300-Pennington-Ave_Killeen_TX_76549_M85721-30617": {
+    "title": "4300 Pennington Ave, Killeen, TX 76549",
+    "price": "$229,000",
+    "state": "TX",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 1,710 sqft | 7,484 sqft lot | Built 2003 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/4300-Pennington-Ave_Killeen_TX_76549_M85721-30617",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 7484,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/5207-Causeway-Ct_Killeen_TX_76549_M83116-81575": {
@@ -6215,18 +6191,6 @@
     "lot_sqft": 7841,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/3611-Loma-Gaile-Ln_Killeen_TX_76549_M88816-29862": {
-    "title": "3611 Loma Gaile Ln, Killeen, TX 76549",
-    "price": "$320,000",
-    "state": "TX",
-    "status": "Active",
-    "specs": "4 bd | 3.5 ba | 2,572 sqft | 7,706 sqft lot | Built 2017 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/3611-Loma-Gaile-Ln_Killeen_TX_76549_M88816-29862",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 7706,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/6813-Deorsam-Loop_Killeen_TX_76542_M87477-32781": {
     "title": "6813 Deorsam Loop, Killeen, TX 76542",
     "price": "$259,000",
@@ -6237,6 +6201,18 @@
     "fenced": true,
     "gen": false,
     "lot_sqft": 7344,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/3611-Loma-Gaile-Ln_Killeen_TX_76549_M88816-29862": {
+    "title": "3611 Loma Gaile Ln, Killeen, TX 76549",
+    "price": "$320,000",
+    "state": "TX",
+    "status": "Active",
+    "specs": "4 bd | 3.5 ba | 2,572 sqft | 7,706 sqft lot | Built 2017 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/3611-Loma-Gaile-Ln_Killeen_TX_76549_M88816-29862",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 7706,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/108-W-Gemini-Ln_Killeen_TX_76542_M79250-57356": {
@@ -6311,18 +6287,6 @@
     "lot_sqft": 0,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/3401-Westwood-Dr_Killeen_TX_76549_M86086-37606": {
-    "title": "3401 Westwood Dr, Killeen, TX 76549",
-    "price": "$224,500",
-    "state": "TX",
-    "status": "Active",
-    "specs": "4 bd | 2.0 ba | 1,681 sqft | 8,215 sqft lot | Built 2003 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/3401-Westwood-Dr_Killeen_TX_76549_M86086-37606",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 8215,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/2205-Granex-Dr_Killeen_TX_76542_M86987-09389": {
     "title": "2205 Granex Dr, Killeen, TX 76542",
     "price": "$279,500",
@@ -6333,6 +6297,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 9622,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/3401-Westwood-Dr_Killeen_TX_76549_M86086-37606": {
+    "title": "3401 Westwood Dr, Killeen, TX 76549",
+    "price": "$224,500",
+    "state": "TX",
+    "status": "Active",
+    "specs": "4 bd | 2.0 ba | 1,681 sqft | 8,215 sqft lot | Built 2003 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/3401-Westwood-Dr_Killeen_TX_76549_M86086-37606",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 8215,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/5309-Gunnison-Dr_Killeen_TX_76542_M85218-46969": {
@@ -6347,16 +6323,16 @@
     "lot_sqft": 7928,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/5910-Cobalt-Ln_Killeen_TX_76542_M83048-82543": {
-    "title": "5910 Cobalt Ln, Killeen, TX 76542",
-    "price": "$295,000",
+  "https://www.realtor.com/realestateandhomes-detail/3501-Starfish-Dr_Killeen_TX_76549_M84238-42096": {
+    "title": "3501 Starfish Dr, Killeen, TX 76549",
+    "price": "$225,000",
     "state": "TX",
     "status": "Active",
-    "specs": "4 bd | 2.0 ba | 2,077 sqft | 10,920 sqft lot | Built 2006 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/5910-Cobalt-Ln_Killeen_TX_76542_M83048-82543",
-    "fenced": true,
+    "specs": "3 bd | 2.0 ba | 1,859 sqft | 7,283 sqft lot | Built 2005 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/3501-Starfish-Dr_Killeen_TX_76549_M84238-42096",
+    "fenced": false,
     "gen": false,
-    "lot_sqft": 10920,
+    "lot_sqft": 7283,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/2606-Camp-Cooper-Dr_Killeen_TX_76549_M89984-87238": {
@@ -6371,16 +6347,16 @@
     "lot_sqft": 7919,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/3501-Starfish-Dr_Killeen_TX_76549_M84238-42096": {
-    "title": "3501 Starfish Dr, Killeen, TX 76549",
-    "price": "$225,000",
+  "https://www.realtor.com/realestateandhomes-detail/5910-Cobalt-Ln_Killeen_TX_76542_M83048-82543": {
+    "title": "5910 Cobalt Ln, Killeen, TX 76542",
+    "price": "$295,000",
     "state": "TX",
     "status": "Active",
-    "specs": "3 bd | 2.0 ba | 1,859 sqft | 7,283 sqft lot | Built 2005 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/3501-Starfish-Dr_Killeen_TX_76549_M84238-42096",
-    "fenced": false,
+    "specs": "4 bd | 2.0 ba | 2,077 sqft | 10,920 sqft lot | Built 2006 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/5910-Cobalt-Ln_Killeen_TX_76542_M83048-82543",
+    "fenced": true,
     "gen": false,
-    "lot_sqft": 7283,
+    "lot_sqft": 10920,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/4304-Boots-Dr_Killeen_TX_76549_M75370-11500": {
@@ -6393,18 +6369,6 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 7370,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/2408-Mikulec-Dr_Killeen_TX_76542_M86253-24861": {
-    "title": "2408 Mikulec Dr, Killeen, TX 76542",
-    "price": "$245,000",
-    "state": "TX",
-    "status": "Active",
-    "specs": "3 bd | 2.5 ba | 2,272 sqft | 8,712 sqft lot | Built 2004 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/2408-Mikulec-Dr_Killeen_TX_76542_M86253-24861",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 8712,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/5204-Yellow-Pine-Ct_Killeen_TX_76542_M77464-81620": {
@@ -6489,18 +6453,6 @@
     "fenced": true,
     "gen": false,
     "lot_sqft": 8398,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/5308-Causeway-Ct_Killeen_TX_76549_M83869-26404": {
-    "title": "5308 Causeway Ct, Killeen, TX 76549",
-    "price": "$224,900",
-    "state": "TX",
-    "status": "Active",
-    "specs": "3 bd | 2.5 ba | 1,903 sqft | 5,401 sqft lot | Built 2005 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/5308-Causeway-Ct_Killeen_TX_76549_M83869-26404",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 5401,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/3905-Maid-Marian-Cir_Killeen_TX_76549_M88052-74057": {
@@ -6707,6 +6659,18 @@
     "lot_sqft": 0,
     "date_added": "2026-12-16"
   },
+  "https://www.realtor.com/realestateandhomes-detail/6405-Deorsam-Loop_Killeen_TX_76542_M81590-87475": {
+    "title": "6405 Deorsam Loop, Killeen, TX 76542",
+    "price": "$279,900",
+    "state": "TX",
+    "status": "Active",
+    "specs": "4 bd | 2.0 ba | 1,919 sqft | 7,701 sqft lot | Built 2013 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/6405-Deorsam-Loop_Killeen_TX_76542_M81590-87475",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 7701,
+    "date_added": "2026-12-16"
+  },
   "https://www.realtor.com/realestateandhomes-detail/413-Dobson-Dr_Killeen_TX_76542_M91944-01327": {
     "title": "413 Dobson Dr, Killeen, TX 76542",
     "price": "$312,950",
@@ -6717,18 +6681,6 @@
     "fenced": true,
     "gen": false,
     "lot_sqft": 6251,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/309-Constellation-Dr_Killeen_TX_76542_M82775-26772": {
-    "title": "309 Constellation Dr, Killeen, TX 76542",
-    "price": "$269,900",
-    "state": "TX",
-    "status": "Active",
-    "specs": "6 bd | 2.5 ba | 2,050 sqft | 8,712 sqft lot | Built 2012 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/309-Constellation-Dr_Killeen_TX_76542_M82775-26772",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 8712,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/6105-Graphite-Dr_Killeen_TX_76542_M84939-91456": {
@@ -6743,16 +6695,16 @@
     "lot_sqft": 11339,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/6405-Deorsam-Loop_Killeen_TX_76542_M81590-87475": {
-    "title": "6405 Deorsam Loop, Killeen, TX 76542",
-    "price": "$279,900",
+  "https://www.realtor.com/realestateandhomes-detail/309-Constellation-Dr_Killeen_TX_76542_M82775-26772": {
+    "title": "309 Constellation Dr, Killeen, TX 76542",
+    "price": "$269,900",
     "state": "TX",
     "status": "Active",
-    "specs": "4 bd | 2.0 ba | 1,919 sqft | 7,701 sqft lot | Built 2013 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/6405-Deorsam-Loop_Killeen_TX_76542_M81590-87475",
+    "specs": "6 bd | 2.5 ba | 2,050 sqft | 8,712 sqft lot | Built 2012 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/309-Constellation-Dr_Killeen_TX_76542_M82775-26772",
     "fenced": false,
     "gen": false,
-    "lot_sqft": 7701,
+    "lot_sqft": 8712,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/3905-Frigate-Dr_Killeen_TX_76549_M86634-13467": {
@@ -6791,18 +6743,6 @@
     "lot_sqft": 7780,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/4302-Molly-Dyer-Dr_Killeen_TX_76549_M82331-63730": {
-    "title": "4302 Molly Dyer Dr, Killeen, TX 76549",
-    "price": "$300,000",
-    "state": "TX",
-    "status": "Active",
-    "specs": "4 bd | 3.0 ba | 2,166 sqft | 7,802 sqft lot | Built 2018 | 3 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/4302-Molly-Dyer-Dr_Killeen_TX_76549_M82331-63730",
-    "fenced": true,
-    "gen": false,
-    "lot_sqft": 7802,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/3312-Viewcrest-Dr_Killeen_TX_76549_M71041-94877": {
     "title": "3312 Viewcrest Dr, Killeen, TX 76549",
     "price": "$250,000",
@@ -6813,6 +6753,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 9505,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/4302-Molly-Dyer-Dr_Killeen_TX_76549_M82331-63730": {
+    "title": "4302 Molly Dyer Dr, Killeen, TX 76549",
+    "price": "$300,000",
+    "state": "TX",
+    "status": "Active",
+    "specs": "4 bd | 3.0 ba | 2,166 sqft | 7,802 sqft lot | Built 2018 | 3 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/4302-Molly-Dyer-Dr_Killeen_TX_76549_M82331-63730",
+    "fenced": true,
+    "gen": false,
+    "lot_sqft": 7802,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/5305-Harvard-Ln_Killeen_TX_76543_M88593-35382": {
@@ -6827,18 +6779,6 @@
     "lot_sqft": 6325,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/3207-Briscoe-Dr_Killeen_TX_76549_M81795-83101": {
-    "title": "3207 Briscoe Dr, Killeen, TX 76549",
-    "price": "$234,900",
-    "state": "TX",
-    "status": "Active",
-    "specs": "3 bd | 2.0 ba | 1,712 sqft | 7,802 sqft lot | Built 2015 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/3207-Briscoe-Dr_Killeen_TX_76549_M81795-83101",
-    "fenced": true,
-    "gen": false,
-    "lot_sqft": 7802,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/203-Atlas-Ave_Killeen_TX_76542_M90528-92269": {
     "title": "203 Atlas Ave, Killeen, TX 76542",
     "price": "$286,900",
@@ -6849,6 +6789,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 0,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/3207-Briscoe-Dr_Killeen_TX_76549_M81795-83101": {
+    "title": "3207 Briscoe Dr, Killeen, TX 76549",
+    "price": "$234,900",
+    "state": "TX",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 1,712 sqft | 7,802 sqft lot | Built 2015 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/3207-Briscoe-Dr_Killeen_TX_76549_M81795-83101",
+    "fenced": true,
+    "gen": false,
+    "lot_sqft": 7802,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/2406-Moonstone-Dr_Killeen_TX_76549_M79350-28244": {
@@ -6899,18 +6851,6 @@
     "lot_sqft": 5401,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/9104-Sandyford-Ct_Killeen_TX_76542_M84517-86842": {
-    "title": "9104 Sandyford Ct, Killeen, TX 76542",
-    "price": "$285,000",
-    "state": "TX",
-    "status": "Active",
-    "specs": "3 bd | 2.5 ba | 2,440 sqft | 5,175 sqft lot | Built 2013 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/9104-Sandyford-Ct_Killeen_TX_76542_M84517-86842",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 5175,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/9704-Tarabon-Dr_Killeen_TX_76542_M95469-16433": {
     "title": "9704 Tarabon Dr, Killeen, TX 76542",
     "price": "$304,950",
@@ -6921,6 +6861,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 5401,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/9104-Sandyford-Ct_Killeen_TX_76542_M84517-86842": {
+    "title": "9104 Sandyford Ct, Killeen, TX 76542",
+    "price": "$285,000",
+    "state": "TX",
+    "status": "Active",
+    "specs": "3 bd | 2.5 ba | 2,440 sqft | 5,175 sqft lot | Built 2013 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/9104-Sandyford-Ct_Killeen_TX_76542_M84517-86842",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 5175,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/6311-Blayney-Dr_Killeen_TX_76549_M80132-79447": {
@@ -6947,18 +6899,6 @@
     "lot_sqft": 9100,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/217-Claborn-Dr_Killeen_TX_76542_M92904-83868": {
-    "title": "217 Claborn Dr, Killeen, TX 76542",
-    "price": "$295,900",
-    "state": "TX",
-    "status": "Active",
-    "specs": "3 bd | 2.0 ba | 1,855 sqft | Built 2027 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/217-Claborn-Dr_Killeen_TX_76542_M92904-83868",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 0,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/700-James-Parker-Cir_Killeen_TX_76542_M94703-63873": {
     "title": "700 James Parker Cir, Killeen, TX 76542",
     "price": "$285,900",
@@ -6978,6 +6918,18 @@
     "status": "Active",
     "specs": "3 bd | 2.0 ba | 1,855 sqft | Built 2027 | 2 Garage",
     "url": "https://www.realtor.com/realestateandhomes-detail/601-James-Parker-Cir_Killeen_TX_76542_M92052-34988",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 0,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/217-Claborn-Dr_Killeen_TX_76542_M92904-83868": {
+    "title": "217 Claborn Dr, Killeen, TX 76542",
+    "price": "$295,900",
+    "state": "TX",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 1,855 sqft | Built 2027 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/217-Claborn-Dr_Killeen_TX_76542_M92904-83868",
     "fenced": false,
     "gen": false,
     "lot_sqft": 0,
@@ -8471,18 +8423,6 @@
     "lot_sqft": 7841,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/7113-94th-St_Lubbock_TX_79424_M89085-22605": {
-    "title": "7113 94th St, Lubbock, TX 79424",
-    "price": "$240,128",
-    "state": "TX",
-    "status": "Active",
-    "specs": "3 bd | 2.0 ba | 1,876 sqft | 5,663 sqft lot | Built 2016 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/7113-94th-St_Lubbock_TX_79424_M89085-22605",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 5663,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/2406-94th-St_Lubbock_TX_79423_M81377-26265": {
     "title": "2406 94th St, Lubbock, TX 79423",
     "price": "$210,000",
@@ -8493,6 +8433,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 8712,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/7113-94th-St_Lubbock_TX_79424_M89085-22605": {
+    "title": "7113 94th St, Lubbock, TX 79424",
+    "price": "$240,128",
+    "state": "TX",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 1,876 sqft | 5,663 sqft lot | Built 2016 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/7113-94th-St_Lubbock_TX_79424_M89085-22605",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 5663,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/5801-110th-St_Lubbock_TX_79424_M88364-41500": {
@@ -9071,6 +9023,18 @@
     "lot_sqft": 6970,
     "date_added": "2026-12-16"
   },
+  "https://www.realtor.com/realestateandhomes-detail/2108-88th-St_Lubbock_TX_79423_M76859-63105": {
+    "title": "2108 88th St, Lubbock, TX 79423",
+    "price": "$285,000",
+    "state": "TX",
+    "status": "Active",
+    "specs": "4 bd | 3.0 ba | 2,016 sqft | 5,227 sqft lot | Built 2023 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/2108-88th-St_Lubbock_TX_79423_M76859-63105",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 5227,
+    "date_added": "2026-12-16"
+  },
   "https://www.realtor.com/realestateandhomes-detail/2803-87th-St_Lubbock_TX_79423_M77259-62087": {
     "title": "2803 87th St, Lubbock, TX 79423",
     "price": "$229,000",
@@ -9093,18 +9057,6 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 5663,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/2108-88th-St_Lubbock_TX_79423_M76859-63105": {
-    "title": "2108 88th St, Lubbock, TX 79423",
-    "price": "$285,000",
-    "state": "TX",
-    "status": "Active",
-    "specs": "4 bd | 3.0 ba | 2,016 sqft | 5,227 sqft lot | Built 2023 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/2108-88th-St_Lubbock_TX_79423_M76859-63105",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 5227,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/2106-88th-St_Lubbock_TX_79423_M80602-07296": {
@@ -9383,18 +9335,6 @@
     "lot_sqft": 5663,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/5911-Itasca-St_Lubbock_TX_79416_M93445-72838": {
-    "title": "5911 Itasca St, Lubbock, TX 79416",
-    "price": "$299,500",
-    "state": "TX",
-    "status": "Active",
-    "specs": "3 bd | 2.0 ba | 1,882 sqft | 5,663 sqft lot | Built 2020 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/5911-Itasca-St_Lubbock_TX_79416_M93445-72838",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 5663,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/2917-Wausau-Ave_Lubbock_TX_79407_M94736-08075": {
     "title": "2917 Wausau Ave, Lubbock, TX 79407",
     "price": "$230,000",
@@ -9405,6 +9345,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 6098,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/5911-Itasca-St_Lubbock_TX_79416_M93445-72838": {
+    "title": "5911 Itasca St, Lubbock, TX 79416",
+    "price": "$299,500",
+    "state": "TX",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 1,882 sqft | 5,663 sqft lot | Built 2020 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/5911-Itasca-St_Lubbock_TX_79416_M93445-72838",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 5663,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/2726-81st-St_Lubbock_TX_79423_M89161-95876": {
@@ -9515,18 +9467,6 @@
     "lot_sqft": 6098,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/909-N-Grover-Ave_Lubbock_TX_79416_M96203-18213": {
-    "title": "909 N Grover Ave, Lubbock, TX 79416",
-    "price": "$299,999",
-    "state": "TX",
-    "status": "Active",
-    "specs": "3 bd | 2.0 ba | 1,706 sqft | 5,227 sqft lot | Built 2021 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/909-N-Grover-Ave_Lubbock_TX_79416_M96203-18213",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 5227,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/1019-Fulton-Ave_Lubbock_TX_79416_M91994-03647": {
     "title": "1019 N Fulton Ave, Lubbock, TX 79416",
     "price": "$280,000",
@@ -9534,6 +9474,18 @@
     "status": "Active",
     "specs": "3 bd | 2.0 ba | 1,722 sqft | 5,227 sqft lot | Built 2020 | 2 Garage",
     "url": "https://www.realtor.com/realestateandhomes-detail/1019-Fulton-Ave_Lubbock_TX_79416_M91994-03647",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 5227,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/909-N-Grover-Ave_Lubbock_TX_79416_M96203-18213": {
+    "title": "909 N Grover Ave, Lubbock, TX 79416",
+    "price": "$299,999",
+    "state": "TX",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 1,706 sqft | 5,227 sqft lot | Built 2021 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/909-N-Grover-Ave_Lubbock_TX_79416_M96203-18213",
     "fenced": false,
     "gen": false,
     "lot_sqft": 5227,
@@ -9587,18 +9539,6 @@
     "lot_sqft": 8400,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/13901-Avenue-T_Lubbock_TX_79423_M93725-66980": {
-    "title": "13901 Avenue T, Lubbock, TX 79423",
-    "price": "$235,000",
-    "state": "TX",
-    "status": "Active",
-    "specs": "3 bd | 2.0 ba | 1,662 sqft | 5,663 sqft lot | Built 2021 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/13901-Avenue-T_Lubbock_TX_79423_M93725-66980",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 5663,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/1613-149th-St_Lubbock_TX_79423_M90271-83264": {
     "title": "1613 149th St, Lubbock, TX 79423",
     "price": "$293,999",
@@ -9609,6 +9549,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 4356,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/13901-Avenue-T_Lubbock_TX_79423_M93725-66980": {
+    "title": "13901 Avenue T, Lubbock, TX 79423",
+    "price": "$235,000",
+    "state": "TX",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 1,662 sqft | 5,663 sqft lot | Built 2021 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/13901-Avenue-T_Lubbock_TX_79423_M93725-66980",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 5663,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/2117-Elon-St_Lubbock_TX_79415_M99937-74856": {
@@ -9719,18 +9671,6 @@
     "lot_sqft": 5663,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/2110-88th-St_Lubbock_TX_79423_M89475-05198": {
-    "title": "2110 88th St, Lubbock, TX 79423",
-    "price": "$235,000",
-    "state": "TX",
-    "status": "Active",
-    "specs": "3 bd | 2.0 ba | 1,657 sqft | 5,227 sqft lot | Built 2022 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/2110-88th-St_Lubbock_TX_79423_M89475-05198",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 5227,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/2110-Edgewood-St_Lubbock_TX_79415_M91166-24412": {
     "title": "2110 Edgewood St, Lubbock, TX 79415",
     "price": "$242,740",
@@ -9741,6 +9681,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 4356,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/2110-88th-St_Lubbock_TX_79423_M89475-05198": {
+    "title": "2110 88th St, Lubbock, TX 79423",
+    "price": "$235,000",
+    "state": "TX",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 1,657 sqft | 5,227 sqft lot | Built 2022 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/2110-88th-St_Lubbock_TX_79423_M89475-05198",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 5227,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/5504-110th-St_Lubbock_TX_79424_M72626-45689": {
@@ -9779,18 +9731,6 @@
     "lot_sqft": 5227,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/6113-121st-St_Lubbock_TX_79424_M98978-75017": {
-    "title": "6113 121st St, Lubbock, TX 79424",
-    "price": "$285,100",
-    "state": "TX",
-    "status": "Active",
-    "specs": "3 bd | 2.0 ba | 1,760 sqft | 6,098 sqft lot | Built 2026 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/6113-121st-St_Lubbock_TX_79424_M98978-75017",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 6098,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/15423-Fulton-Ave_Lubbock_TX_79424_M94722-89211": {
     "title": "15423 Fulton Ave, Lubbock, TX 79424",
     "price": "$298,000",
@@ -9801,6 +9741,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 5663,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/6113-121st-St_Lubbock_TX_79424_M98978-75017": {
+    "title": "6113 121st St, Lubbock, TX 79424",
+    "price": "$285,100",
+    "state": "TX",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 1,760 sqft | 6,098 sqft lot | Built 2026 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/6113-121st-St_Lubbock_TX_79424_M98978-75017",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 6098,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/1707-Quincy-Ave_Lubbock_TX_79416_M91651-68227": {
@@ -9827,18 +9779,6 @@
     "lot_sqft": 5227,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/1705-149th-St_Lubbock_TX_79423_M98411-22836": {
-    "title": "1705 149th St, Lubbock, TX 79423",
-    "price": "$271,999",
-    "state": "TX",
-    "status": "Active",
-    "specs": "3 bd | 2.0 ba | 1,707 sqft | 4,356 sqft lot | Built 2027 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/1705-149th-St_Lubbock_TX_79423_M98411-22836",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 4356,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/1709-149th-St_Lubbock_TX_79424_M97458-23270": {
     "title": "1709 149th St, Lubbock, TX 79423",
     "price": "$314,999",
@@ -9849,6 +9789,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 4792,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/1705-149th-St_Lubbock_TX_79423_M98411-22836": {
+    "title": "1705 149th St, Lubbock, TX 79423",
+    "price": "$271,999",
+    "state": "TX",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 1,707 sqft | 4,356 sqft lot | Built 2027 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/1705-149th-St_Lubbock_TX_79423_M98411-22836",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 4356,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/6015-Venita-Ave_Lubbock_TX_79407_M95079-37753": {
@@ -9899,18 +9851,6 @@
     "lot_sqft": 6534,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/2112-Elon-St_Lubbock_TX_79415_M99077-08352": {
-    "title": "2112 Elon St, Lubbock, TX 79415",
-    "price": "$227,590",
-    "state": "TX",
-    "status": "Active",
-    "specs": "4 bd | 2.0 ba | 1,732 sqft | 5,663 sqft lot | Built 2026 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/2112-Elon-St_Lubbock_TX_79415_M99077-08352",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 5663,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/7407-10th-St_Lubbock_TX_79416_M97361-60986": {
     "title": "7407 10th St, Lubbock, TX 79416",
     "price": "$254,990",
@@ -9933,6 +9873,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 4356,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/2112-Elon-St_Lubbock_TX_79415_M99077-08352": {
+    "title": "2112 Elon St, Lubbock, TX 79415",
+    "price": "$227,590",
+    "state": "TX",
+    "status": "Active",
+    "specs": "4 bd | 2.0 ba | 1,732 sqft | 5,663 sqft lot | Built 2026 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/2112-Elon-St_Lubbock_TX_79415_M99077-08352",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 5663,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/5840-Itasca-St_Lubbock_TX_79416_M98124-58463": {
@@ -9983,6 +9935,18 @@
     "lot_sqft": 5663,
     "date_added": "2026-12-16"
   },
+  "https://www.realtor.com/realestateandhomes-detail/7621-85th-St_Lubbock_TX_79424_M82034-71335": {
+    "title": "7621 85th St, Lubbock, TX 79424",
+    "price": "$234,999",
+    "state": "TX",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 1,722 sqft | 5,663 sqft lot | Built 2011 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/7621-85th-St_Lubbock_TX_79424_M82034-71335",
+    "fenced": true,
+    "gen": false,
+    "lot_sqft": 5663,
+    "date_added": "2026-12-16"
+  },
   "https://www.realtor.com/realestateandhomes-detail/15002-Wheeler-St_Lubbock_TX_79423_M96471-57372": {
     "title": "15002 Wheeler Ave, Lubbock, TX 79423",
     "price": "$266,990",
@@ -9995,14 +9959,14 @@
     "lot_sqft": 4792,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/7621-85th-St_Lubbock_TX_79424_M82034-71335": {
-    "title": "7621 85th St, Lubbock, TX 79424",
-    "price": "$234,999",
+  "https://www.realtor.com/realestateandhomes-detail/6916-18th-Pl_Lubbock_TX_79416_M94840-51243": {
+    "title": "6916 18th Pl, Lubbock, TX 79416",
+    "price": "$304,950",
     "state": "TX",
     "status": "Active",
-    "specs": "3 bd | 2.0 ba | 1,722 sqft | 5,663 sqft lot | Built 2011 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/7621-85th-St_Lubbock_TX_79424_M82034-71335",
-    "fenced": true,
+    "specs": "4 bd | 3.0 ba | 1,848 sqft | 5,663 sqft lot | Built 2026 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/6916-18th-Pl_Lubbock_TX_79416_M94840-51243",
+    "fenced": false,
     "gen": false,
     "lot_sqft": 5663,
     "date_added": "2026-12-16"
@@ -10017,18 +9981,6 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 4356,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/6916-18th-Pl_Lubbock_TX_79416_M94840-51243": {
-    "title": "6916 18th Pl, Lubbock, TX 79416",
-    "price": "$304,950",
-    "state": "TX",
-    "status": "Active",
-    "specs": "4 bd | 3.0 ba | 1,848 sqft | 5,663 sqft lot | Built 2026 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/6916-18th-Pl_Lubbock_TX_79416_M94840-51243",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 5663,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/8523-24th-St_Lubbock_TX_79407_M97166-07670": {
@@ -10091,18 +10043,6 @@
     "lot_sqft": 4356,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/1619-149th-St_Lubbock_TX_79423_M91359-65656": {
-    "title": "1619 149th St, Lubbock, TX 79423",
-    "price": "$260,999",
-    "state": "TX",
-    "status": "Active",
-    "specs": "4 bd | 3.0 ba | 1,851 sqft | 4,356 sqft lot | Built 2027 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/1619-149th-St_Lubbock_TX_79423_M91359-65656",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 4356,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/1711-149th-St_Lubbock_TX_79424_M96324-53245": {
     "title": "1711 149th St, Lubbock, TX 79423",
     "price": "$283,999",
@@ -10113,6 +10053,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 2178,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/1619-149th-St_Lubbock_TX_79423_M91359-65656": {
+    "title": "1619 149th St, Lubbock, TX 79423",
+    "price": "$260,999",
+    "state": "TX",
+    "status": "Active",
+    "specs": "4 bd | 3.0 ba | 1,851 sqft | 4,356 sqft lot | Built 2027 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/1619-149th-St_Lubbock_TX_79423_M91359-65656",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 4356,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/1311-Trenton-Ave_Lubbock_TX_79416_M92030-24726": {
@@ -10451,18 +10403,6 @@
     "lot_sqft": 6098,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/2015-Durham-Ave_Wolfforth_TX_79382_M91613-74516": {
-    "title": "2015 Durham Ave, Wolfforth, TX 79382",
-    "price": "$231,000",
-    "state": "TX",
-    "status": "Active",
-    "specs": "4 bd | 2.0 ba | 1,700 sqft | 6,970 sqft lot | Built 2026 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/2015-Durham-Ave_Wolfforth_TX_79382_M91613-74516",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 6970,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/1014-Panhandle-Ave_Wolfforth_TX_79382_M91566-48421": {
     "title": "1014 Panhandle Ave, Wolfforth, TX 79382",
     "price": "$261,849",
@@ -10473,6 +10413,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 4356,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/2015-Durham-Ave_Wolfforth_TX_79382_M91613-74516": {
+    "title": "2015 Durham Ave, Wolfforth, TX 79382",
+    "price": "$231,000",
+    "state": "TX",
+    "status": "Active",
+    "specs": "4 bd | 2.0 ba | 1,700 sqft | 6,970 sqft lot | Built 2026 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/2015-Durham-Ave_Wolfforth_TX_79382_M91613-74516",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 6970,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/803-E-21st-St_Wolfforth_TX_79382_M97816-08027": {
@@ -11363,18 +11315,6 @@
     "lot_sqft": 4792,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/107-Desert-Wind_Abilene_TX_79602_M97653-17558": {
-    "title": "107 Desert Wind, Abilene, TX 79602",
-    "price": "$295,990",
-    "state": "TX",
-    "status": "Active",
-    "specs": "5 bd | 2.5 ba | 2,408 sqft | 4,356 sqft lot | Built 2026 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/107-Desert-Wind_Abilene_TX_79602_M97653-17558",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 4356,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/125-Desert-Wind_Abilene_TX_79602_M95929-61303": {
     "title": "125 Desert Wind, Abilene, TX 79602",
     "price": "$295,990",
@@ -11387,25 +11327,13 @@
     "lot_sqft": 4356,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/2825-Autumnwood-Ln_Abilene_TX_79602_M97981-98473": {
-    "title": "2825 Autumnwood Way, Abilene, TX 79602",
-    "price": "$279,990",
+  "https://www.realtor.com/realestateandhomes-detail/107-Desert-Wind_Abilene_TX_79602_M97653-17558": {
+    "title": "107 Desert Wind, Abilene, TX 79602",
+    "price": "$295,990",
     "state": "TX",
     "status": "Active",
-    "specs": "4 bd | 2.5 ba | 2,002 sqft | 4,792 sqft lot | Built 2026 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/2825-Autumnwood-Ln_Abilene_TX_79602_M97981-98473",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 4792,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/168-Creek-Bend-St_Abilene_TX_79602_M99095-11077": {
-    "title": "168 Creek Bend St, Abilene, TX 79602",
-    "price": "$289,990",
-    "state": "TX",
-    "status": "Active",
-    "specs": "4 bd | 2.5 ba | 2,203 sqft | 4,356 sqft lot | Built 2025 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/168-Creek-Bend-St_Abilene_TX_79602_M99095-11077",
+    "specs": "5 bd | 2.5 ba | 2,408 sqft | 4,356 sqft lot | Built 2026 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/107-Desert-Wind_Abilene_TX_79602_M97653-17558",
     "fenced": false,
     "gen": false,
     "lot_sqft": 4356,
@@ -11447,6 +11375,30 @@
     "lot_sqft": 4792,
     "date_added": "2026-12-16"
   },
+  "https://www.realtor.com/realestateandhomes-detail/168-Creek-Bend-St_Abilene_TX_79602_M99095-11077": {
+    "title": "168 Creek Bend St, Abilene, TX 79602",
+    "price": "$289,990",
+    "state": "TX",
+    "status": "Active",
+    "specs": "4 bd | 2.5 ba | 2,203 sqft | 4,356 sqft lot | Built 2025 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/168-Creek-Bend-St_Abilene_TX_79602_M99095-11077",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 4356,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/2825-Autumnwood-Ln_Abilene_TX_79602_M97981-98473": {
+    "title": "2825 Autumnwood Way, Abilene, TX 79602",
+    "price": "$279,990",
+    "state": "TX",
+    "status": "Active",
+    "specs": "4 bd | 2.5 ba | 2,002 sqft | 4,792 sqft lot | Built 2026 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/2825-Autumnwood-Ln_Abilene_TX_79602_M97981-98473",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 4792,
+    "date_added": "2026-12-16"
+  },
   "https://www.realtor.com/realestateandhomes-detail/2725-Autumnwood-Way_Abilene_TX_79602_M93478-04071": {
     "title": "2725 Autumnwood Way, Abilene, TX 79602",
     "price": "$295,990",
@@ -11457,18 +11409,6 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 4356,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/2831-Autumnwood-Ln_Abilene_TX_79602_M91471-74018": {
-    "title": "2831 Autumnwood Way, Abilene, TX 79602",
-    "price": "$296,990",
-    "state": "TX",
-    "status": "Active",
-    "specs": "5 bd | 2.5 ba | 2,408 sqft | 3,001 sqft lot | Built 2026 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/2831-Autumnwood-Ln_Abilene_TX_79602_M91471-74018",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 3001,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/125-Creek-Bend-St_Abilene_TX_79602_M96989-82288": {
@@ -11495,6 +11435,18 @@
     "lot_sqft": 3054,
     "date_added": "2026-12-16"
   },
+  "https://www.realtor.com/realestateandhomes-detail/2831-Autumnwood-Ln_Abilene_TX_79602_M91471-74018": {
+    "title": "2831 Autumnwood Way, Abilene, TX 79602",
+    "price": "$296,990",
+    "state": "TX",
+    "status": "Active",
+    "specs": "5 bd | 2.5 ba | 2,408 sqft | 3,001 sqft lot | Built 2026 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/2831-Autumnwood-Ln_Abilene_TX_79602_M91471-74018",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 3001,
+    "date_added": "2026-12-16"
+  },
   "https://www.realtor.com/realestateandhomes-detail/126-Polasek-Dr_Abilene_TX_79602_M95320-96994": {
     "title": "126 Polasek Dr, Abilene, TX 79602",
     "price": "$292,990",
@@ -11507,18 +11459,6 @@
     "lot_sqft": 4356,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/2783-Autumnwood-Way_Abilene_TX_79602_M97940-74545": {
-    "title": "2783 Autumnwood Way, Abilene, TX 79602",
-    "price": "$280,990",
-    "state": "TX",
-    "status": "Active",
-    "specs": "4 bd | 2.5 ba | 2,002 sqft | 4,356 sqft lot | Built 2025 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/2783-Autumnwood-Way_Abilene_TX_79602_M97940-74545",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 4356,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/119-Desert-Wind_Abilene_TX_79602_M94938-49871": {
     "title": "119 Desert Wind, Abilene, TX 79602",
     "price": "$280,990",
@@ -11526,6 +11466,18 @@
     "status": "Active",
     "specs": "4 bd | 2.5 ba | 2,002 sqft | 4,356 sqft lot | Built 2026 | 2 Garage",
     "url": "https://www.realtor.com/realestateandhomes-detail/119-Desert-Wind_Abilene_TX_79602_M94938-49871",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 4356,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/2783-Autumnwood-Way_Abilene_TX_79602_M97940-74545": {
+    "title": "2783 Autumnwood Way, Abilene, TX 79602",
+    "price": "$280,990",
+    "state": "TX",
+    "status": "Active",
+    "specs": "4 bd | 2.5 ba | 2,002 sqft | 4,356 sqft lot | Built 2025 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/2783-Autumnwood-Way_Abilene_TX_79602_M97940-74545",
     "fenced": false,
     "gen": false,
     "lot_sqft": 4356,
@@ -11591,18 +11543,6 @@
     "lot_sqft": 4356,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/2701-Autumnwood-Way_Abilene_TX_79602_M97169-94431": {
-    "title": "2701 Autumnwood Way, Abilene, TX 79602",
-    "price": "$286,990",
-    "state": "TX",
-    "status": "Active",
-    "specs": "5 bd | 2.5 ba | 2,408 sqft | 4,356 sqft lot | Built 2025 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/2701-Autumnwood-Way_Abilene_TX_79602_M97169-94431",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 4356,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/2719-Autumnwood-Way_Abilene_TX_79602_M93795-06068": {
     "title": "2719 Autumnwood Way, Abilene, TX 79602",
     "price": "$258,990",
@@ -11610,6 +11550,18 @@
     "status": "Active",
     "specs": "4 bd | 2.5 ba | 2,001 sqft | 4,356 sqft lot | Built 2025 | 2 Garage",
     "url": "https://www.realtor.com/realestateandhomes-detail/2719-Autumnwood-Way_Abilene_TX_79602_M93795-06068",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 4356,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/2701-Autumnwood-Way_Abilene_TX_79602_M97169-94431": {
+    "title": "2701 Autumnwood Way, Abilene, TX 79602",
+    "price": "$286,990",
+    "state": "TX",
+    "status": "Active",
+    "specs": "5 bd | 2.5 ba | 2,408 sqft | 4,356 sqft lot | Built 2025 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/2701-Autumnwood-Way_Abilene_TX_79602_M97169-94431",
     "fenced": false,
     "gen": false,
     "lot_sqft": 4356,
@@ -11639,18 +11591,6 @@
     "lot_sqft": 4356,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/113-Creek-Bend-St_Abilene_TX_79602_M98632-93816": {
-    "title": "113 Creek Bend St, Abilene, TX 79602",
-    "price": "$254,990",
-    "state": "TX",
-    "status": "Active",
-    "specs": "4 bd | 2.5 ba | 1,802 sqft | 4,792 sqft lot | Built 2026 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/113-Creek-Bend-St_Abilene_TX_79602_M98632-93816",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 4792,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/137-Creek-Bend-St_Abilene_TX_79602_M94142-68073": {
     "title": "137 Creek Bend St, Abilene, TX 79602",
     "price": "$254,990",
@@ -11658,6 +11598,18 @@
     "status": "Active",
     "specs": "4 bd | 2.5 ba | 1,802 sqft | 4,792 sqft lot | Built 2026 | 2 Garage",
     "url": "https://www.realtor.com/realestateandhomes-detail/137-Creek-Bend-St_Abilene_TX_79602_M94142-68073",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 4792,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/113-Creek-Bend-St_Abilene_TX_79602_M98632-93816": {
+    "title": "113 Creek Bend St, Abilene, TX 79602",
+    "price": "$254,990",
+    "state": "TX",
+    "status": "Active",
+    "specs": "4 bd | 2.5 ba | 1,802 sqft | 4,792 sqft lot | Built 2026 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/113-Creek-Bend-St_Abilene_TX_79602_M98632-93816",
     "fenced": false,
     "gen": false,
     "lot_sqft": 4792,
@@ -11711,18 +11663,6 @@
     "lot_sqft": 4356,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/2750-Cedar-Creek-Ln_Abilene_TX_79602_M95687-82348": {
-    "title": "2750 Cedar Creek Ln, Abilene, TX 79602",
-    "price": "$295,990",
-    "state": "TX",
-    "status": "Active",
-    "specs": "5 bd | 2.5 ba | 2,408 sqft | 4,356 sqft lot | Built 2026 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/2750-Cedar-Creek-Ln_Abilene_TX_79602_M95687-82348",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 4356,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/2801-Autumnwood-Ln_Abilene_TX_79602_M95507-97451": {
     "title": "2801 Autumnwood Way, Abilene, TX 79602",
     "price": "$254,990",
@@ -11733,6 +11673,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 4792,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/2750-Cedar-Creek-Ln_Abilene_TX_79602_M95687-82348": {
+    "title": "2750 Cedar Creek Ln, Abilene, TX 79602",
+    "price": "$295,990",
+    "state": "TX",
+    "status": "Active",
+    "specs": "5 bd | 2.5 ba | 2,408 sqft | 4,356 sqft lot | Built 2026 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/2750-Cedar-Creek-Ln_Abilene_TX_79602_M95687-82348",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 4356,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/2732-Cedar-Creek-Ln_Abilene_TX_79602_M90528-02041": {
@@ -12935,18 +12887,6 @@
     "lot_sqft": 7405,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/12183-Saint-Lucia_El-Paso_TX_79936_M71960-64352": {
-    "title": "12183 Saint Lucia Dr, El Paso, TX 79936",
-    "price": "$250,000",
-    "state": "TX",
-    "status": "Active",
-    "specs": "3 bd | 2.5 ba | 1,670 sqft | 5,663 sqft lot | Built 2003 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/12183-Saint-Lucia_El-Paso_TX_79936_M71960-64352",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 5663,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/14008-Sandy-Point-Ln_El-Paso_TX_79938_M71462-71428": {
     "title": "14008 Sandy Point Ln, El Paso, TX 79938",
     "price": "$298,000",
@@ -12969,6 +12909,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 5227,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/12183-Saint-Lucia_El-Paso_TX_79936_M71960-64352": {
+    "title": "12183 Saint Lucia Dr, El Paso, TX 79936",
+    "price": "$250,000",
+    "state": "TX",
+    "status": "Active",
+    "specs": "3 bd | 2.5 ba | 1,670 sqft | 5,663 sqft lot | Built 2003 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/12183-Saint-Lucia_El-Paso_TX_79936_M71960-64352",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 5663,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/4817-Christian-Azcarate-St_El-Paso_TX_79938_M94199-80554": {
@@ -13031,18 +12983,6 @@
     "lot_sqft": 7405,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/14633-Ciambriello-Ave_El-Paso_TX_79938_M99069-33283": {
-    "title": "14633 Ciambriello Ave, El Paso, TX 79938",
-    "price": "$304,950",
-    "state": "TX",
-    "status": "Active",
-    "specs": "4 bd | 2.5 ba | 2,213 sqft | 6,970 sqft lot | Built 2021 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/14633-Ciambriello-Ave_El-Paso_TX_79938_M99069-33283",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 6970,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/5525-Ignacio-Frias-Dr_El-Paso_TX_79934_M77672-03930": {
     "title": "5525 Ignacio Frias Dr, El Paso, TX 79934",
     "price": "$270,000",
@@ -13053,6 +12993,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 5663,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/14633-Ciambriello-Ave_El-Paso_TX_79938_M99069-33283": {
+    "title": "14633 Ciambriello Ave, El Paso, TX 79938",
+    "price": "$304,950",
+    "state": "TX",
+    "status": "Active",
+    "specs": "4 bd | 2.5 ba | 2,213 sqft | 6,970 sqft lot | Built 2021 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/14633-Ciambriello-Ave_El-Paso_TX_79938_M99069-33283",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 6970,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/2841-Sammy-Cervantes-St_El-Paso_TX_79938_M99486-64390": {
@@ -13187,18 +13139,6 @@
     "lot_sqft": 5663,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/5945-Hidden-Acres-Dr_El-Paso_TX_79924_M92198-20590": {
-    "title": "5945 Hidden Acres Dr, El Paso, TX 79924",
-    "price": "$275,000",
-    "state": "TX",
-    "status": "Active",
-    "specs": "3 bd | 2.0 ba | 1,695 sqft | 5,227 sqft lot | Built 2019 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/5945-Hidden-Acres-Dr_El-Paso_TX_79924_M92198-20590",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 5227,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/6920-Jericho-Tree-Dr_El-Paso_TX_79934_M82693-77058": {
     "title": "6920 Jericho Tree Dr, El Paso, TX 79934",
     "price": "$226,999",
@@ -13206,6 +13146,18 @@
     "status": "Active",
     "specs": "3 bd | 2.5 ba | 1,675 sqft | 5,227 sqft lot | Built 2010 | 2 Garage",
     "url": "https://www.realtor.com/realestateandhomes-detail/6920-Jericho-Tree-Dr_El-Paso_TX_79934_M82693-77058",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 5227,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/5945-Hidden-Acres-Dr_El-Paso_TX_79924_M92198-20590": {
+    "title": "5945 Hidden Acres Dr, El Paso, TX 79924",
+    "price": "$275,000",
+    "state": "TX",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 1,695 sqft | 5,227 sqft lot | Built 2019 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/5945-Hidden-Acres-Dr_El-Paso_TX_79924_M92198-20590",
     "fenced": false,
     "gen": false,
     "lot_sqft": 5227,
@@ -13727,18 +13679,6 @@
     "lot_sqft": 5227,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/14028-Paseo-Cortez-St_El-Paso_TX_79928_M90050-30955": {
-    "title": "14028 Paseo Cortez Ct, El Paso, TX 79928",
-    "price": "$319,320",
-    "state": "TX",
-    "status": "Active",
-    "specs": "4 bd | 2.0 ba | 1,752 sqft | Built 2027 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/14028-Paseo-Cortez-St_El-Paso_TX_79928_M90050-30955",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 0,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/1328-John-Edwards-Ponce-Pl_El-Paso_TX_79928_M94459-24729": {
     "title": "1328 John Edwards Ponce Pl, El Paso, TX 79928",
     "price": "$310,810",
@@ -13746,6 +13686,18 @@
     "status": "Active",
     "specs": "4 bd | 2.0 ba | 1,980 sqft | Built 2027 | 2 Garage",
     "url": "https://www.realtor.com/realestateandhomes-detail/1328-John-Edwards-Ponce-Pl_El-Paso_TX_79928_M94459-24729",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 0,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/14028-Paseo-Cortez-St_El-Paso_TX_79928_M90050-30955": {
+    "title": "14028 Paseo Cortez Ct, El Paso, TX 79928",
+    "price": "$319,320",
+    "state": "TX",
+    "status": "Active",
+    "specs": "4 bd | 2.0 ba | 1,752 sqft | Built 2027 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/14028-Paseo-Cortez-St_El-Paso_TX_79928_M90050-30955",
     "fenced": false,
     "gen": false,
     "lot_sqft": 0,
@@ -13823,18 +13775,6 @@
     "lot_sqft": 5663,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/3245-Bell-Point-Dr_El-Paso_TX_79938_M86164-12859": {
-    "title": "3245 Bell Point Dr, El Paso, TX 79938",
-    "price": "$265,000",
-    "state": "TX",
-    "status": "Active",
-    "specs": "4 bd | 2.5 ba | 1,893 sqft | 5,227 sqft lot | Built 2010 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/3245-Bell-Point-Dr_El-Paso_TX_79938_M86164-12859",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 5227,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/14324-Smokey-Point-Dr_El-Paso_TX_79938_M82998-59864": {
     "title": "14324 Smokey Point Dr, El Paso, TX 79938",
     "price": "$280,000",
@@ -13847,6 +13787,18 @@
     "lot_sqft": 5663,
     "date_added": "2026-12-16"
   },
+  "https://www.realtor.com/realestateandhomes-detail/3245-Bell-Point-Dr_El-Paso_TX_79938_M86164-12859": {
+    "title": "3245 Bell Point Dr, El Paso, TX 79938",
+    "price": "$265,000",
+    "state": "TX",
+    "status": "Active",
+    "specs": "4 bd | 2.5 ba | 1,893 sqft | 5,227 sqft lot | Built 2010 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/3245-Bell-Point-Dr_El-Paso_TX_79938_M86164-12859",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 5227,
+    "date_added": "2026-12-16"
+  },
   "https://www.realtor.com/realestateandhomes-detail/10799-Walden-Pond-St_El-Paso_TX_79924_M79248-06492": {
     "title": "10799 Walden Pond St, El Paso, TX 79924",
     "price": "$265,000",
@@ -13854,18 +13806,6 @@
     "status": "Active",
     "specs": "3 bd | 2.5 ba | 2,049 sqft | 5,227 sqft lot | Built 2006 | 2 Garage",
     "url": "https://www.realtor.com/realestateandhomes-detail/10799-Walden-Pond-St_El-Paso_TX_79924_M79248-06492",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 5227,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/12604-Josie-Tinajero-Ave_El-Paso_TX_79928_M88910-36288": {
-    "title": "12604 Josie Tinajero Ave, El Paso, TX 79928",
-    "price": "$310,000",
-    "state": "TX",
-    "status": "Active",
-    "specs": "4 bd | 1.0 ba | 1,790 sqft | 5,227 sqft lot | Built 2018 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/12604-Josie-Tinajero-Ave_El-Paso_TX_79928_M88910-36288",
     "fenced": false,
     "gen": false,
     "lot_sqft": 5227,
@@ -13881,6 +13821,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 6098,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/12604-Josie-Tinajero-Ave_El-Paso_TX_79928_M88910-36288": {
+    "title": "12604 Josie Tinajero Ave, El Paso, TX 79928",
+    "price": "$310,000",
+    "state": "TX",
+    "status": "Active",
+    "specs": "4 bd | 1.0 ba | 1,790 sqft | 5,227 sqft lot | Built 2018 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/12604-Josie-Tinajero-Ave_El-Paso_TX_79928_M88910-36288",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 5227,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/13876-Margaret-Ponce-Ave_El-Paso_TX_79928_M91834-56348": {
@@ -13919,18 +13871,6 @@
     "lot_sqft": 5227,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/15044-Conviction-Ave_El-Paso_TX_79938_M99143-17728": {
-    "title": "15044 Conviction Ave, El Paso, TX 79938",
-    "price": "$319,100",
-    "state": "TX",
-    "status": "Active",
-    "specs": "4 bd | 1.0 ba | 1,851 sqft | 5,227 sqft lot | Built 2026 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/15044-Conviction-Ave_El-Paso_TX_79938_M99143-17728",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 5227,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/14151-Buffalo-Bill-Dr_El-Paso_TX_79938_M85734-82219": {
     "title": "14151 Buffalo Bill Dr, El Paso, TX 79938",
     "price": "$259,950",
@@ -13941,6 +13881,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 15246,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/5424-Francisco-Roque-Dr_El-Paso_TX_79934_M76860-10887": {
+    "title": "5424 Francisco Roque Dr, El Paso, TX 79934",
+    "price": "$275,000",
+    "state": "TX",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 2,086 sqft | 5,663 sqft lot | Built 2008 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/5424-Francisco-Roque-Dr_El-Paso_TX_79934_M76860-10887",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 5663,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/12784-Giovanni-Grajeda-Ave_El-Paso_TX_79928_M93014-50632": {
@@ -13955,16 +13907,16 @@
     "lot_sqft": 5227,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/5424-Francisco-Roque-Dr_El-Paso_TX_79934_M76860-10887": {
-    "title": "5424 Francisco Roque Dr, El Paso, TX 79934",
-    "price": "$275,000",
+  "https://www.realtor.com/realestateandhomes-detail/15044-Conviction-Ave_El-Paso_TX_79938_M99143-17728": {
+    "title": "15044 Conviction Ave, El Paso, TX 79938",
+    "price": "$319,100",
     "state": "TX",
     "status": "Active",
-    "specs": "3 bd | 2.0 ba | 2,086 sqft | 5,663 sqft lot | Built 2008 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/5424-Francisco-Roque-Dr_El-Paso_TX_79934_M76860-10887",
+    "specs": "4 bd | 1.0 ba | 1,851 sqft | 5,227 sqft lot | Built 2026 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/15044-Conviction-Ave_El-Paso_TX_79938_M99143-17728",
     "fenced": false,
     "gen": false,
-    "lot_sqft": 5663,
+    "lot_sqft": 5227,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/11400-Pifas-Nevarez-Pl_El-Paso_TX_79934_M84175-20520": {
@@ -14147,18 +14099,6 @@
     "lot_sqft": 5227,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/12709-Cono-Norte-Dr_El-Paso_TX_79934_M97876-03824": {
-    "title": "12709 Cono Norte Dr, El Paso, TX 79934",
-    "price": "$296,950",
-    "state": "TX",
-    "status": "Active",
-    "specs": "4 bd | 2.5 ba | 1,810 sqft | 5,227 sqft lot | Built 2026 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/12709-Cono-Norte-Dr_El-Paso_TX_79934_M97876-03824",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 5227,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/14517-Adrian-Chavez-Dr_El-Paso_TX_79938_M91580-70035": {
     "title": "14517 Adrian Chavez Dr, El Paso, TX 79938",
     "price": "$270,000",
@@ -14166,6 +14106,18 @@
     "status": "Active",
     "specs": "3 bd | 1.0 ba | 1,709 sqft | 5,227 sqft lot | Built 2020 | 2 Garage",
     "url": "https://www.realtor.com/realestateandhomes-detail/14517-Adrian-Chavez-Dr_El-Paso_TX_79938_M91580-70035",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 5227,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/12709-Cono-Norte-Dr_El-Paso_TX_79934_M97876-03824": {
+    "title": "12709 Cono Norte Dr, El Paso, TX 79934",
+    "price": "$296,950",
+    "state": "TX",
+    "status": "Active",
+    "specs": "4 bd | 2.5 ba | 1,810 sqft | 5,227 sqft lot | Built 2026 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/12709-Cono-Norte-Dr_El-Paso_TX_79934_M97876-03824",
     "fenced": false,
     "gen": false,
     "lot_sqft": 5227,
@@ -14183,18 +14135,6 @@
     "lot_sqft": 5227,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/13008-Jorge-Grajeda_El-Paso_TX_79938_M74149-76787": {
-    "title": "13008 Jorge Grajeda, El Paso, TX 79938",
-    "price": "$262,000",
-    "state": "TX",
-    "status": "Active",
-    "specs": "4 bd | 2.0 ba | 1,892 sqft | 5,227 sqft lot | Built 2011 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/13008-Jorge-Grajeda_El-Paso_TX_79938_M74149-76787",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 5227,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/12736-Cono-Norte-Dr_El-Paso_TX_79934_M99195-07956": {
     "title": "12736 Cono Norte Dr, El Paso, TX 79934",
     "price": "$309,950",
@@ -14202,6 +14142,18 @@
     "status": "Active",
     "specs": "4 bd | 2.5 ba | 1,810 sqft | 5,227 sqft lot | Built 2027 | 2 Garage",
     "url": "https://www.realtor.com/realestateandhomes-detail/12736-Cono-Norte-Dr_El-Paso_TX_79934_M99195-07956",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 5227,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/13008-Jorge-Grajeda_El-Paso_TX_79938_M74149-76787": {
+    "title": "13008 Jorge Grajeda, El Paso, TX 79938",
+    "price": "$262,000",
+    "state": "TX",
+    "status": "Active",
+    "specs": "4 bd | 2.0 ba | 1,892 sqft | 5,227 sqft lot | Built 2011 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/13008-Jorge-Grajeda_El-Paso_TX_79938_M74149-76787",
     "fenced": false,
     "gen": false,
     "lot_sqft": 5227,
@@ -14471,18 +14423,6 @@
     "lot_sqft": 15682,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/15033-Imagine-Dr_El-Paso_TX_79938_M95580-04620": {
-    "title": "15033 Imagine Dr, El Paso, TX 79938",
-    "price": "$299,999",
-    "state": "TX",
-    "status": "Active",
-    "specs": "4 bd | 2.0 ba | 1,975 sqft | 5,227 sqft lot | Built 2021 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/15033-Imagine-Dr_El-Paso_TX_79938_M95580-04620",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 5227,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/13106-Salterton-Ave_El-Paso_TX_79928_M97471-31204": {
     "title": "13106 Salterton Ave, El Paso, TX 79928",
     "price": "$305,000",
@@ -14490,6 +14430,18 @@
     "status": "Active",
     "specs": "3 bd | 2.0 ba | 1,842 sqft | 5,227 sqft lot | Built 2022 | 2 Garage",
     "url": "https://www.realtor.com/realestateandhomes-detail/13106-Salterton-Ave_El-Paso_TX_79928_M97471-31204",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 5227,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/15033-Imagine-Dr_El-Paso_TX_79938_M95580-04620": {
+    "title": "15033 Imagine Dr, El Paso, TX 79938",
+    "price": "$299,999",
+    "state": "TX",
+    "status": "Active",
+    "specs": "4 bd | 2.0 ba | 1,975 sqft | 5,227 sqft lot | Built 2021 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/15033-Imagine-Dr_El-Paso_TX_79938_M95580-04620",
     "fenced": false,
     "gen": false,
     "lot_sqft": 5227,
@@ -14507,18 +14459,6 @@
     "lot_sqft": 5663,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/15113-Laura-Ln_El-Paso_TX_79938_M93419-63758": {
-    "title": "15113 Laura Ln, El Paso, TX 79938",
-    "price": "$319,950",
-    "state": "TX",
-    "status": "Active",
-    "specs": "4 bd | 2.5 ba | 1,723 sqft | 5,227 sqft lot | Built 2026 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/15113-Laura-Ln_El-Paso_TX_79938_M93419-63758",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 5227,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/12681-Cono-Norte-Dr_El-Paso_TX_79934_M99308-49267": {
     "title": "12681 Cono Norte Dr, El Paso, TX 79934",
     "price": "$294,950",
@@ -14531,16 +14471,28 @@
     "lot_sqft": 4792,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/15157-Endurance-Ave_El-Paso_TX_79938_M92654-71875": {
-    "title": "15157 Endurance Ave, El Paso, TX 79938",
-    "price": "$291,950",
+  "https://www.realtor.com/realestateandhomes-detail/15113-Laura-Ln_El-Paso_TX_79938_M93419-63758": {
+    "title": "15113 Laura Ln, El Paso, TX 79938",
+    "price": "$319,950",
     "state": "TX",
     "status": "Active",
-    "specs": "4 bd | 2.5 ba | 1,788 sqft | 5,663 sqft lot | Built 2026 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/15157-Endurance-Ave_El-Paso_TX_79938_M92654-71875",
+    "specs": "4 bd | 2.5 ba | 1,723 sqft | 5,227 sqft lot | Built 2026 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/15113-Laura-Ln_El-Paso_TX_79938_M93419-63758",
     "fenced": false,
     "gen": false,
-    "lot_sqft": 5663,
+    "lot_sqft": 5227,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/301-S-Manzanita-Dr_El-Paso_TX_79928_M88823-53323": {
+    "title": "301 S Manzanita Dr, El Paso, TX 79928",
+    "price": "$299,900",
+    "state": "TX",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 1,979 sqft | 6,098 sqft lot | Built 2017 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/301-S-Manzanita-Dr_El-Paso_TX_79928_M88823-53323",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 6098,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/15156-Expectation-Ave_El-Paso_TX_79938_M99323-44273": {
@@ -14567,16 +14519,16 @@
     "lot_sqft": 5663,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/301-S-Manzanita-Dr_El-Paso_TX_79928_M88823-53323": {
-    "title": "301 S Manzanita Dr, El Paso, TX 79928",
-    "price": "$299,900",
+  "https://www.realtor.com/realestateandhomes-detail/15157-Endurance-Ave_El-Paso_TX_79938_M92654-71875": {
+    "title": "15157 Endurance Ave, El Paso, TX 79938",
+    "price": "$291,950",
     "state": "TX",
     "status": "Active",
-    "specs": "3 bd | 2.0 ba | 1,979 sqft | 6,098 sqft lot | Built 2017 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/301-S-Manzanita-Dr_El-Paso_TX_79928_M88823-53323",
+    "specs": "4 bd | 2.5 ba | 1,788 sqft | 5,663 sqft lot | Built 2026 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/15157-Endurance-Ave_El-Paso_TX_79938_M92654-71875",
     "fenced": false,
     "gen": false,
-    "lot_sqft": 6098,
+    "lot_sqft": 5663,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/12813-Carefree-Ave_El-Paso_TX_79928_M94359-55615": {
@@ -14639,18 +14591,6 @@
     "lot_sqft": 5227,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/15109-Laura-Ln_El-Paso_TX_79938_M94921-19646": {
-    "title": "15109 Laura Ln, El Paso, TX 79938",
-    "price": "$316,950",
-    "state": "TX",
-    "status": "Active",
-    "specs": "4 bd | 2.5 ba | 2,142 sqft | 5,663 sqft lot | Built 2026 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/15109-Laura-Ln_El-Paso_TX_79938_M94921-19646",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 5663,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/15216-Expectation-Ave_El-Paso_TX_79938_M99871-51290": {
     "title": "15216 Expectation Ave, El Paso, TX 79938",
     "price": "$298,950",
@@ -14663,25 +14603,13 @@
     "lot_sqft": 5663,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/12821-Carefree-Ave_El-Paso_TX_79928_M95279-61875": {
-    "title": "12821 Carefree Ave, El Paso, TX 79928",
-    "price": "$304,385",
+  "https://www.realtor.com/realestateandhomes-detail/15109-Laura-Ln_El-Paso_TX_79938_M94921-19646": {
+    "title": "15109 Laura Ln, El Paso, TX 79938",
+    "price": "$316,950",
     "state": "TX",
     "status": "Active",
-    "specs": "4 bd | 1.0 ba | 1,790 sqft | 6,970 sqft lot | Built 2026 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/12821-Carefree-Ave_El-Paso_TX_79928_M95279-61875",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 6970,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/15169-Endurance-Ave_El-Paso_TX_79938_M90237-71433": {
-    "title": "15169 Endurance Ave, El Paso, TX 79938",
-    "price": "$302,450",
-    "state": "TX",
-    "status": "Active",
-    "specs": "4 bd | 2.5 ba | 1,830 sqft | 5,663 sqft lot | Built 2026 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/15169-Endurance-Ave_El-Paso_TX_79938_M90237-71433",
+    "specs": "4 bd | 2.5 ba | 2,142 sqft | 5,663 sqft lot | Built 2026 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/15109-Laura-Ln_El-Paso_TX_79938_M94921-19646",
     "fenced": false,
     "gen": false,
     "lot_sqft": 5663,
@@ -14697,6 +14625,30 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 4792,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/15169-Endurance-Ave_El-Paso_TX_79938_M90237-71433": {
+    "title": "15169 Endurance Ave, El Paso, TX 79938",
+    "price": "$302,450",
+    "state": "TX",
+    "status": "Active",
+    "specs": "4 bd | 2.5 ba | 1,830 sqft | 5,663 sqft lot | Built 2026 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/15169-Endurance-Ave_El-Paso_TX_79938_M90237-71433",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 5663,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/12821-Carefree-Ave_El-Paso_TX_79928_M95279-61875": {
+    "title": "12821 Carefree Ave, El Paso, TX 79928",
+    "price": "$304,385",
+    "state": "TX",
+    "status": "Active",
+    "specs": "4 bd | 1.0 ba | 1,790 sqft | 6,970 sqft lot | Built 2026 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/12821-Carefree-Ave_El-Paso_TX_79928_M95279-61875",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 6970,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/12605-Azulejos-St_El-Paso_TX_79928_M79266-73517": {
@@ -14723,18 +14675,6 @@
     "lot_sqft": 5663,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/3151-Red-Velvet-Pl_El-Paso_TX_79938_M89277-85704": {
-    "title": "3151 Red Velvet Pl, El Paso, TX 79938",
-    "price": "$320,500",
-    "state": "TX",
-    "status": "Active",
-    "specs": "3 bd | 1.0 ba | 1,994 sqft | 6,098 sqft lot | Built 2015 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/3151-Red-Velvet-Pl_El-Paso_TX_79938_M89277-85704",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 6098,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/15141-Endurance-Ave_El-Paso_TX_79938_M95645-82562": {
     "title": "15141 Endurance Ave, El Paso, TX 79938",
     "price": "$298,950",
@@ -14747,16 +14687,16 @@
     "lot_sqft": 5663,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/209-Reigate-Dr_El-Paso_TX_79928_M99732-30469": {
-    "title": "209 Reigate Dr, El Paso, TX 79928",
-    "price": "$309,900",
+  "https://www.realtor.com/realestateandhomes-detail/3151-Red-Velvet-Pl_El-Paso_TX_79938_M89277-85704": {
+    "title": "3151 Red Velvet Pl, El Paso, TX 79938",
+    "price": "$320,500",
     "state": "TX",
     "status": "Active",
-    "specs": "4 bd | 2.5 ba | 2,171 sqft | 4,792 sqft lot | Built 2020 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/209-Reigate-Dr_El-Paso_TX_79928_M99732-30469",
+    "specs": "3 bd | 1.0 ba | 1,994 sqft | 6,098 sqft lot | Built 2015 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/3151-Red-Velvet-Pl_El-Paso_TX_79938_M89277-85704",
     "fenced": false,
     "gen": false,
-    "lot_sqft": 4792,
+    "lot_sqft": 6098,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/14924-Jerry-Armstrong-Ct_El-Paso_TX_79938_M82067-44867": {
@@ -14771,16 +14711,16 @@
     "lot_sqft": 5227,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/13973-Thunder-Sky-Ave_El-Paso_TX_79928_M95870-95208": {
-    "title": "13973 Thunder Sky Ave, El Paso, TX 79928",
-    "price": "$284,990",
+  "https://www.realtor.com/realestateandhomes-detail/209-Reigate-Dr_El-Paso_TX_79928_M99732-30469": {
+    "title": "209 Reigate Dr, El Paso, TX 79928",
+    "price": "$309,900",
     "state": "TX",
     "status": "Active",
-    "specs": "3 bd | 2.0 ba | 1,655 sqft | 5,663 sqft lot | Built 2026 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/13973-Thunder-Sky-Ave_El-Paso_TX_79928_M95870-95208",
+    "specs": "4 bd | 2.5 ba | 2,171 sqft | 4,792 sqft lot | Built 2020 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/209-Reigate-Dr_El-Paso_TX_79928_M99732-30469",
     "fenced": false,
     "gen": false,
-    "lot_sqft": 5663,
+    "lot_sqft": 4792,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/15137-Endurance-Ave_El-Paso_TX_79938_M90384-94166": {
@@ -14790,6 +14730,18 @@
     "status": "Active",
     "specs": "4 bd | 2.0 ba | 1,752 sqft | 5,663 sqft lot | Built 2027 | 2 Garage",
     "url": "https://www.realtor.com/realestateandhomes-detail/15137-Endurance-Ave_El-Paso_TX_79938_M90384-94166",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 5663,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/13973-Thunder-Sky-Ave_El-Paso_TX_79928_M95870-95208": {
+    "title": "13973 Thunder Sky Ave, El Paso, TX 79928",
+    "price": "$284,990",
+    "state": "TX",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 1,655 sqft | 5,663 sqft lot | Built 2026 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/13973-Thunder-Sky-Ave_El-Paso_TX_79928_M95870-95208",
     "fenced": false,
     "gen": false,
     "lot_sqft": 5663,
@@ -14843,18 +14795,6 @@
     "lot_sqft": 5663,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/15217-Endurance-Ave_El-Paso_TX_79938_M98660-18694": {
-    "title": "15217 Endurance Ave, El Paso, TX 79938",
-    "price": "$283,950",
-    "state": "TX",
-    "status": "Active",
-    "specs": "4 bd | 2.0 ba | 1,752 sqft | 5,663 sqft lot | Built 2026 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/15217-Endurance-Ave_El-Paso_TX_79938_M98660-18694",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 5663,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/15164-Expectation-Ave_El-Paso_TX_79938_M97414-13584": {
     "title": "15164 Expectation Ave, El Paso, TX 79938",
     "price": "$286,950",
@@ -14862,6 +14802,18 @@
     "status": "Active",
     "specs": "4 bd | 2.0 ba | 1,752 sqft | 5,663 sqft lot | Built 2026 | 2 Garage",
     "url": "https://www.realtor.com/realestateandhomes-detail/15164-Expectation-Ave_El-Paso_TX_79938_M97414-13584",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 5663,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/15217-Endurance-Ave_El-Paso_TX_79938_M98660-18694": {
+    "title": "15217 Endurance Ave, El Paso, TX 79938",
+    "price": "$283,950",
+    "state": "TX",
+    "status": "Active",
+    "specs": "4 bd | 2.0 ba | 1,752 sqft | 5,663 sqft lot | Built 2026 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/15217-Endurance-Ave_El-Paso_TX_79938_M98660-18694",
     "fenced": false,
     "gen": false,
     "lot_sqft": 5663,
@@ -14915,6 +14867,18 @@
     "lot_sqft": 5227,
     "date_added": "2026-12-16"
   },
+  "https://www.realtor.com/realestateandhomes-detail/11720-Autumn-Wheat-Dr_El-Paso_TX_79934_M89672-10963": {
+    "title": "11720 Autumn Wheat Dr, El Paso, TX 79934",
+    "price": "$255,000",
+    "state": "TX",
+    "status": "Active",
+    "specs": "4 bd | 2.0 ba | 1,654 sqft | 4,792 sqft lot | Built 2010 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/11720-Autumn-Wheat-Dr_El-Paso_TX_79934_M89672-10963",
+    "fenced": true,
+    "gen": false,
+    "lot_sqft": 4792,
+    "date_added": "2026-12-16"
+  },
   "https://www.realtor.com/realestateandhomes-detail/15120-Resolve-Dr_El-Paso_TX_79938_M99996-08562": {
     "title": "15120 Resolve Dr, El Paso, TX 79938",
     "price": "$284,950",
@@ -14937,18 +14901,6 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 5663,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/11720-Autumn-Wheat-Dr_El-Paso_TX_79934_M89672-10963": {
-    "title": "11720 Autumn Wheat Dr, El Paso, TX 79934",
-    "price": "$255,000",
-    "state": "TX",
-    "status": "Active",
-    "specs": "4 bd | 2.0 ba | 1,654 sqft | 4,792 sqft lot | Built 2010 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/11720-Autumn-Wheat-Dr_El-Paso_TX_79934_M89672-10963",
-    "fenced": true,
-    "gen": false,
-    "lot_sqft": 4792,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/12792-Carefree-Ave_El-Paso_TX_79928_M99898-63553": {
@@ -15035,18 +14987,6 @@
     "lot_sqft": 5663,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/15136-Expectation-Ave_El-Paso_TX_79938_M94101-52660": {
-    "title": "15136 Expectation Ave, El Paso, TX 79938",
-    "price": "$320,950",
-    "state": "TX",
-    "status": "Active",
-    "specs": "4 bd | 2.5 ba | 2,210 sqft | 5,663 sqft lot | Built 2027 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/15136-Expectation-Ave_El-Paso_TX_79938_M94101-52660",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 5663,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/3300-Tierra-Mision-Dr_El-Paso_TX_79938_M77951-03342": {
     "title": "3300 Tierra Mision Dr, El Paso, TX 79938",
     "price": "$280,950",
@@ -15059,13 +14999,13 @@
     "lot_sqft": 7841,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/15165-Endurance-Ave_El-Paso_TX_79938_M99777-31896": {
-    "title": "15165 Endurance Ave, El Paso, TX 79938",
-    "price": "$281,950",
+  "https://www.realtor.com/realestateandhomes-detail/15136-Expectation-Ave_El-Paso_TX_79938_M94101-52660": {
+    "title": "15136 Expectation Ave, El Paso, TX 79938",
+    "price": "$320,950",
     "state": "TX",
     "status": "Active",
-    "specs": "3 bd | 2.0 ba | 1,723 sqft | 5,663 sqft lot | Built 2026 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/15165-Endurance-Ave_El-Paso_TX_79938_M99777-31896",
+    "specs": "4 bd | 2.5 ba | 2,210 sqft | 5,663 sqft lot | Built 2027 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/15136-Expectation-Ave_El-Paso_TX_79938_M94101-52660",
     "fenced": false,
     "gen": false,
     "lot_sqft": 5663,
@@ -15083,6 +15023,18 @@
     "lot_sqft": 5663,
     "date_added": "2026-12-16"
   },
+  "https://www.realtor.com/realestateandhomes-detail/15165-Endurance-Ave_El-Paso_TX_79938_M99777-31896": {
+    "title": "15165 Endurance Ave, El Paso, TX 79938",
+    "price": "$281,950",
+    "state": "TX",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 1,723 sqft | 5,663 sqft lot | Built 2026 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/15165-Endurance-Ave_El-Paso_TX_79938_M99777-31896",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 5663,
+    "date_added": "2026-12-16"
+  },
   "https://www.realtor.com/realestateandhomes-detail/13236-Emerald-Isle-St_Horizon-City_TX_79928_M78456-28591": {
     "title": "13236 Emerald Isle St, El Paso, TX 79928",
     "price": "$309,000",
@@ -15095,18 +15047,6 @@
     "lot_sqft": 6098,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/15144-Expectation-Ave_El-Paso_TX_79938_M90243-30799": {
-    "title": "15144 Expectation Ave, El Paso, TX 79938",
-    "price": "$281,950",
-    "state": "TX",
-    "status": "Active",
-    "specs": "3 bd | 2.0 ba | 1,723 sqft | 5,663 sqft lot | Built 2027 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/15144-Expectation-Ave_El-Paso_TX_79938_M90243-30799",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 5663,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/15225-Endurance-Ave_El-Paso_TX_79938_M96882-94842": {
     "title": "15225 Endurance Ave, El Paso, TX 79938",
     "price": "$291,950",
@@ -15114,6 +15054,18 @@
     "status": "Active",
     "specs": "4 bd | 2.5 ba | 1,788 sqft | 5,663 sqft lot | Built 2026 | 2 Garage",
     "url": "https://www.realtor.com/realestateandhomes-detail/15225-Endurance-Ave_El-Paso_TX_79938_M96882-94842",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 5663,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/15144-Expectation-Ave_El-Paso_TX_79938_M90243-30799": {
+    "title": "15144 Expectation Ave, El Paso, TX 79938",
+    "price": "$281,950",
+    "state": "TX",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 1,723 sqft | 5,663 sqft lot | Built 2027 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/15144-Expectation-Ave_El-Paso_TX_79938_M90243-30799",
     "fenced": false,
     "gen": false,
     "lot_sqft": 5663,
@@ -15191,18 +15143,6 @@
     "lot_sqft": 7405,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/205-Anglesy-Pl_El-Paso_TX_79928_M98650-71017": {
-    "title": "205 Anglesy Pl, El Paso, TX 79928",
-    "price": "$289,950",
-    "state": "TX",
-    "status": "Active",
-    "specs": "3 bd | 2.5 ba | 1,855 sqft | 5,227 sqft lot | Built 2020 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/205-Anglesy-Pl_El-Paso_TX_79928_M98650-71017",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 5227,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/10899-Francisco-Vaquera-Dr_El-Paso_TX_79928_M93325-94650": {
     "title": "10899 Francisco Vaquera Dr, El Paso, TX 79928",
     "price": "$319,950",
@@ -15213,6 +15153,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 6970,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/205-Anglesy-Pl_El-Paso_TX_79928_M98650-71017": {
+    "title": "205 Anglesy Pl, El Paso, TX 79928",
+    "price": "$289,950",
+    "state": "TX",
+    "status": "Active",
+    "specs": "3 bd | 2.5 ba | 1,855 sqft | 5,227 sqft lot | Built 2020 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/205-Anglesy-Pl_El-Paso_TX_79928_M98650-71017",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 5227,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/11516-Pedro-Lucero-Dr_El-Paso_TX_79934_M86638-35895": {
@@ -15239,18 +15191,6 @@
     "lot_sqft": 5663,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/15121-Endurance-Ave_El-Paso_TX_79938_M95634-30488": {
-    "title": "15121 Endurance Ave, El Paso, TX 79938",
-    "price": "$284,950",
-    "state": "TX",
-    "status": "Active",
-    "specs": "3 bd | 2.0 ba | 1,723 sqft | 5,663 sqft lot | Built 2026 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/15121-Endurance-Ave_El-Paso_TX_79938_M95634-30488",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 5663,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/3848-Belief-Ln_El-Paso_TX_79938_M98343-39384": {
     "title": "3848 Belief Ln, El Paso, TX 79938",
     "price": "$312,950",
@@ -15258,6 +15198,18 @@
     "status": "Active",
     "specs": "4 bd | 3.0 ba | 2,340 sqft | 5,663 sqft lot | Built 2026 | 2 Garage",
     "url": "https://www.realtor.com/realestateandhomes-detail/3848-Belief-Ln_El-Paso_TX_79938_M98343-39384",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 5663,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/15121-Endurance-Ave_El-Paso_TX_79938_M95634-30488": {
+    "title": "15121 Endurance Ave, El Paso, TX 79938",
+    "price": "$284,950",
+    "state": "TX",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 1,723 sqft | 5,663 sqft lot | Built 2026 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/15121-Endurance-Ave_El-Paso_TX_79938_M95634-30488",
     "fenced": false,
     "gen": false,
     "lot_sqft": 5663,
@@ -15275,18 +15227,6 @@
     "lot_sqft": 5227,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/15140-Expectation-Ave_El-Paso_TX_79938_M93861-25358": {
-    "title": "15140 Expectation Ave, El Paso, TX 79938",
-    "price": "$318,950",
-    "state": "TX",
-    "status": "Active",
-    "specs": "4 bd | 2.5 ba | 2,142 sqft | 5,663 sqft lot | Built 2027 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/15140-Expectation-Ave_El-Paso_TX_79938_M93861-25358",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 5663,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/13853-Summer-Wave-Ave_El-Paso_TX_79928_M94856-68105": {
     "title": "13853 Summer Wave Ave, El Paso, TX 79928",
     "price": "$319,950",
@@ -15297,6 +15237,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 5227,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/15140-Expectation-Ave_El-Paso_TX_79938_M93861-25358": {
+    "title": "15140 Expectation Ave, El Paso, TX 79938",
+    "price": "$318,950",
+    "state": "TX",
+    "status": "Active",
+    "specs": "4 bd | 2.5 ba | 2,142 sqft | 5,663 sqft lot | Built 2027 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/15140-Expectation-Ave_El-Paso_TX_79938_M93861-25358",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 5663,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/7156-N-Skies-Ln_El-Paso_TX_79934_M82586-02643": {
@@ -15827,18 +15779,6 @@
     "lot_sqft": 6761,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/10337-Creek-Bottom-Dr_Corpus-Christi_TX_78410_M94648-12929": {
-    "title": "10337 Creek Bottom Dr, Corpus Christi, TX 78410",
-    "price": "$314,500",
-    "state": "TX",
-    "status": "Active",
-    "specs": "3 bd | 2.0 ba | 1,688 sqft | 5,053 sqft lot | Built 2021 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/10337-Creek-Bottom-Dr_Corpus-Christi_TX_78410_M94648-12929",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 5053,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/7805-Van-Zandt-Dr_Corpus-Christi_TX_78413_M82471-42068": {
     "title": "7805 Van Zandt Dr, Corpus Christi, TX 78413",
     "price": "$289,000",
@@ -16343,18 +16283,6 @@
     "lot_sqft": 4792,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/7013-Madiera-Dr_Corpus-Christi_TX_78414_M89679-43749": {
-    "title": "7013 Madiera Dr, Corpus Christi, TX 78414",
-    "price": "$298,800",
-    "state": "TX",
-    "status": "Active",
-    "specs": "3 bd | 2.0 ba | 1,819 sqft | 6,761 sqft lot | Built 2003 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/7013-Madiera-Dr_Corpus-Christi_TX_78414_M89679-43749",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 6761,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/9234-Irish-Oak-St_Corpus-Christi_TX_78410_M93440-33857": {
     "title": "9234 Irish Oak St, Corpus Christi, TX 78410",
     "price": "$245,899",
@@ -16365,6 +16293,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 4792,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/7013-Madiera-Dr_Corpus-Christi_TX_78414_M89679-43749": {
+    "title": "7013 Madiera Dr, Corpus Christi, TX 78414",
+    "price": "$298,800",
+    "state": "TX",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 1,819 sqft | 6,761 sqft lot | Built 2003 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/7013-Madiera-Dr_Corpus-Christi_TX_78414_M89679-43749",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 6761,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/6545-Lyons-St_Corpus-Christi_TX_78414_M74069-75096": {
@@ -17159,18 +17099,6 @@
     "lot_sqft": 213444,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/30035-Highway-AB_Lincoln_MO_65338_M87683-62462": {
-    "title": "30035 Highway AB, Lincoln, MO 65338",
-    "price": "$174,500",
-    "state": "MO",
-    "status": "Active",
-    "specs": "5 bd | 3.0 ba | 2,792 sqft | Built 2005 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/30035-Highway-AB_Lincoln_MO_65338_M87683-62462",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 0,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/2402-Indiana-Ave_Joplin_MO_64804_M77239-56695": {
     "title": "2402 S Indiana Ave, Joplin, MO 64804",
     "price": "$275,000",
@@ -17181,6 +17109,18 @@
     "fenced": true,
     "gen": false,
     "lot_sqft": 12632,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/30035-Highway-AB_Lincoln_MO_65338_M87683-62462": {
+    "title": "30035 Highway AB, Lincoln, MO 65338",
+    "price": "$174,500",
+    "state": "MO",
+    "status": "Active",
+    "specs": "5 bd | 3.0 ba | 2,792 sqft | Built 2005 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/30035-Highway-AB_Lincoln_MO_65338_M87683-62462",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 0,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/105-Parkview-Dr_Scott-City_MO_63780_M72910-52854": {
@@ -17879,18 +17819,6 @@
     "lot_sqft": 13504,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/12501-Evening-Shade-Dr_Black-Jack_MO_63033_M71976-93048": {
-    "title": "12501 Evening Shade Dr, Black Jack, MO 63033",
-    "price": "$249,980",
-    "state": "MO",
-    "status": "Active",
-    "specs": "4 bd | 2.0 ba | 1,800 sqft | 10,454 sqft lot | Built 2005 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/12501-Evening-Shade-Dr_Black-Jack_MO_63033_M71976-93048",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 10454,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/209-N-Mitchell-St_Alma_MO_64001_M89282-34394": {
     "title": "209 N Mitchell St, Alma, MO 64001",
     "price": "$299,500",
@@ -17901,6 +17829,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 12807,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/12501-Evening-Shade-Dr_Black-Jack_MO_63033_M71976-93048": {
+    "title": "12501 Evening Shade Dr, Black Jack, MO 63033",
+    "price": "$249,980",
+    "state": "MO",
+    "status": "Active",
+    "specs": "4 bd | 2.0 ba | 1,800 sqft | 10,454 sqft lot | Built 2005 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/12501-Evening-Shade-Dr_Black-Jack_MO_63033_M71976-93048",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 10454,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/921-Clay-Meadows-Ct_Liberty_MO_64068_M76700-50059": {
@@ -18131,18 +18071,6 @@
     "lot_sqft": 14000,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/2406-W-Donna-Dr_Poplar-Bluff_MO_63901_M93786-42322": {
-    "title": "2406 W Donna Dr, Poplar Bluff, MO 63901",
-    "price": "$284,900",
-    "state": "MO",
-    "status": "Active",
-    "specs": "4 bd | 2.0 ba | 1,754 sqft | 16,117 sqft lot | Built 2019 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/2406-W-Donna-Dr_Poplar-Bluff_MO_63901_M93786-42322",
-    "fenced": true,
-    "gen": false,
-    "lot_sqft": 16117,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/2739-Ridgeway-Dr_Jackson_MO_63755_M83377-76568": {
     "title": "2739 Ridgeway Dr, Jackson, MO 63755",
     "price": "$284,900",
@@ -18153,6 +18081,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 7841,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/2406-W-Donna-Dr_Poplar-Bluff_MO_63901_M93786-42322": {
+    "title": "2406 W Donna Dr, Poplar Bluff, MO 63901",
+    "price": "$284,900",
+    "state": "MO",
+    "status": "Active",
+    "specs": "4 bd | 2.0 ba | 1,754 sqft | 16,117 sqft lot | Built 2019 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/2406-W-Donna-Dr_Poplar-Bluff_MO_63901_M93786-42322",
+    "fenced": true,
+    "gen": false,
+    "lot_sqft": 16117,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/833-NE-Bristol-Dr_Lees-Summit_MO_64086_M86838-09677": {
@@ -18311,18 +18251,6 @@
     "lot_sqft": 9583,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/417-N-Sunset-Ave_Bolivar_MO_65613_M83687-60830": {
-    "title": "417 N Sunset Ave, Bolivar, MO 65613",
-    "price": "$269,500",
-    "state": "MO",
-    "status": "Active",
-    "specs": "3 bd | 2.0 ba | 2,130 sqft | 3,049 sqft lot | Built 2007 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/417-N-Sunset-Ave_Bolivar_MO_65613_M83687-60830",
-    "fenced": true,
-    "gen": false,
-    "lot_sqft": 3049,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/1001-Colorado-Ave_Eldon_MO_65026_M83419-52249": {
     "title": "1001 Colorado Ave, Eldon, MO 65026",
     "price": "$269,900",
@@ -18333,6 +18261,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 0,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/417-N-Sunset-Ave_Bolivar_MO_65613_M83687-60830": {
+    "title": "417 N Sunset Ave, Bolivar, MO 65613",
+    "price": "$269,500",
+    "state": "MO",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 2,130 sqft | 3,049 sqft lot | Built 2007 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/417-N-Sunset-Ave_Bolivar_MO_65613_M83687-60830",
+    "fenced": true,
+    "gen": false,
+    "lot_sqft": 3049,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/13651-Pella-Ln_Neosho_MO_64850_M96971-06366": {
@@ -18395,18 +18335,6 @@
     "lot_sqft": 98010,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/945-S-Dc-Ln_Harrisburg_MO_65256_M80358-60254": {
-    "title": "945 S Dc Ln, Harrisburg, MO 65256",
-    "price": "$320,000",
-    "state": "MO",
-    "status": "Active",
-    "specs": "3 bd | 2.0 ba | 1,857 sqft | Built 2004 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/945-S-Dc-Ln_Harrisburg_MO_65256_M80358-60254",
-    "fenced": true,
-    "gen": false,
-    "lot_sqft": 0,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/7807-Cr-564_Winona_MO_65588_M87957-42198": {
     "title": "7807 County Road 564, Winona, MO 65588",
     "price": "$272,600",
@@ -18417,6 +18345,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 435600,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/945-S-Dc-Ln_Harrisburg_MO_65256_M80358-60254": {
+    "title": "945 S Dc Ln, Harrisburg, MO 65256",
+    "price": "$320,000",
+    "state": "MO",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 1,857 sqft | Built 2004 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/945-S-Dc-Ln_Harrisburg_MO_65256_M80358-60254",
+    "fenced": true,
+    "gen": false,
+    "lot_sqft": 0,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/202-S-Norwood-St_Montgomery-City_MO_63361_M88556-07596": {
@@ -18479,18 +18419,6 @@
     "lot_sqft": 107158,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/902-N-Prairie-St_Bloomfield_MO_63825_M85058-22153": {
-    "title": "902 N Prairie St, Bloomfield, MO 63825",
-    "price": "$235,000",
-    "state": "MO",
-    "status": "Active",
-    "specs": "3 bd | 2.0 ba | 1,712 sqft | 27,007 sqft lot | Built 1994 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/902-N-Prairie-St_Bloomfield_MO_63825_M85058-22153",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 27007,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/3968-Walnut-Ridge-Ct_Imperial_MO_63052_M87424-13106": {
     "title": "3968 Walnut Ridge Ct, Imperial, MO 63052",
     "price": "$320,000",
@@ -18501,6 +18429,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 29085,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/902-N-Prairie-St_Bloomfield_MO_63825_M85058-22153": {
+    "title": "902 N Prairie St, Bloomfield, MO 63825",
+    "price": "$235,000",
+    "state": "MO",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 1,712 sqft | 27,007 sqft lot | Built 1994 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/902-N-Prairie-St_Bloomfield_MO_63825_M85058-22153",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 27007,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/13570-Patti-Ln_Neosho_MO_64850_M90079-72560": {
@@ -18767,18 +18707,6 @@
     "lot_sqft": 6098,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/2184-J-Bird-Ln_Poplar-Bluff_MO_63901_M77657-89871": {
-    "title": "2184J Bird Ln, Poplar Bluff, MO 63901",
-    "price": "$305,000",
-    "state": "MO",
-    "status": "Active",
-    "specs": "4 bd | 3.0 ba | 3,200 sqft | 16,117 sqft lot | Built 2013 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/2184-J-Bird-Ln_Poplar-Bluff_MO_63901_M77657-89871",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 16117,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/22130-Rhyme-Ln_Waynesville_MO_65583_M78344-54311": {
     "title": "22130 Rhyme Ln, Waynesville, MO 65583",
     "price": "$292,000",
@@ -18789,6 +18717,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 47045,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/2184-J-Bird-Ln_Poplar-Bluff_MO_63901_M77657-89871": {
+    "title": "2184J Bird Ln, Poplar Bluff, MO 63901",
+    "price": "$305,000",
+    "state": "MO",
+    "status": "Active",
+    "specs": "4 bd | 3.0 ba | 3,200 sqft | 16,117 sqft lot | Built 2013 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/2184-J-Bird-Ln_Poplar-Bluff_MO_63901_M77657-89871",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 16117,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/1941-David-St_Cape-Girardeau_MO_63701_M86634-80905": {
@@ -19091,18 +19031,6 @@
     "lot_sqft": 104544,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/302-W-Linn-St_Marionville_MO_65705_M92541-96370": {
-    "title": "302 W Linn St, Marionville, MO 65705",
-    "price": "$294,900",
-    "state": "MO",
-    "status": "Active",
-    "specs": "3 bd | 2.0 ba | 1,715 sqft | 17,860 sqft lot | Built 2026 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/302-W-Linn-St_Marionville_MO_65705_M92541-96370",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 17860,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/4097-State-Highway-K_Seymour_MO_65746_M70344-98881": {
     "title": "4097 State Highway K, Seymour, MO 65746",
     "price": "$269,900",
@@ -19113,6 +19041,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 148975,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/302-W-Linn-St_Marionville_MO_65705_M92541-96370": {
+    "title": "302 W Linn St, Marionville, MO 65705",
+    "price": "$294,900",
+    "state": "MO",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 1,715 sqft | 17,860 sqft lot | Built 2026 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/302-W-Linn-St_Marionville_MO_65705_M92541-96370",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 17860,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/19455-County-Road-5430_Rolla_MO_65401_M78441-01482": {
@@ -19223,18 +19163,6 @@
     "lot_sqft": 12197,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/107-Meadow-Ln_Saint-Robert_MO_65584_M71724-67764": {
-    "title": "107 Meadow Ln, Saint Robert, MO 65584",
-    "price": "$255,000",
-    "state": "MO",
-    "status": "Active",
-    "specs": "4 bd | 2.5 ba | 1,687 sqft | 30,753 sqft lot | Built 1992 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/107-Meadow-Ln_Saint-Robert_MO_65584_M71724-67764",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 30753,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/1451-Tanner-Ct_Lebanon_MO_65536_M97477-98246": {
     "title": "1451 Tanner Ct, Lebanon, MO 65536",
     "price": "$259,900",
@@ -19245,6 +19173,18 @@
     "fenced": true,
     "gen": false,
     "lot_sqft": 14841,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/107-Meadow-Ln_Saint-Robert_MO_65584_M71724-67764": {
+    "title": "107 Meadow Ln, Saint Robert, MO 65584",
+    "price": "$255,000",
+    "state": "MO",
+    "status": "Active",
+    "specs": "4 bd | 2.5 ba | 1,687 sqft | 30,753 sqft lot | Built 1992 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/107-Meadow-Ln_Saint-Robert_MO_65584_M71724-67764",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 30753,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/231-Shangri-La-Rd_Centertown_MO_65023_M89436-36295": {
@@ -19427,18 +19367,6 @@
     "lot_sqft": 9583,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/720-Shiloh-Dr_Raymore_MO_64083_M77646-49576": {
-    "title": "720 Shiloh Dr, Raymore, MO 64083",
-    "price": "$315,000",
-    "state": "MO",
-    "status": "Active",
-    "specs": "3 bd | 2.5 ba | 1,862 sqft | 8,712 sqft lot | Built 2000 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/720-Shiloh-Dr_Raymore_MO_64083_M77646-49576",
-    "fenced": true,
-    "gen": false,
-    "lot_sqft": 8712,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/304-E-164th-Ter_Belton_MO_64012_M70765-14321": {
     "title": "304 E 164th Ter, Belton, MO 64012",
     "price": "$189,900",
@@ -19449,6 +19377,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 15072,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/720-Shiloh-Dr_Raymore_MO_64083_M77646-49576": {
+    "title": "720 Shiloh Dr, Raymore, MO 64083",
+    "price": "$315,000",
+    "state": "MO",
+    "status": "Active",
+    "specs": "3 bd | 2.5 ba | 1,862 sqft | 8,712 sqft lot | Built 2000 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/720-Shiloh-Dr_Raymore_MO_64083_M77646-49576",
+    "fenced": true,
+    "gen": false,
+    "lot_sqft": 8712,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/102-Wesbecher-St_Marble-Hill_MO_63764_M89418-01430": {
@@ -20555,18 +20495,6 @@
     "lot_sqft": 10890,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/1778-Broadripple-Dr_Clarksville_TN_37042_M70502-23459": {
-    "title": "1778 Broadripple Dr, Clarksville, TN 37042",
-    "price": "$299,999",
-    "state": "TN",
-    "status": "Active",
-    "specs": "3 bd | 2.5 ba | 2,100 sqft | 20,038 sqft lot | Built 1991 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/1778-Broadripple-Dr_Clarksville_TN_37042_M70502-23459",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 20038,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/692-Crestone-Ct_Clarksville_TN_37042_M74701-62787": {
     "title": "692 Crestone Ct, Clarksville, TN 37042",
     "price": "$308,000",
@@ -20577,6 +20505,18 @@
     "fenced": true,
     "gen": false,
     "lot_sqft": 11326,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/1778-Broadripple-Dr_Clarksville_TN_37042_M70502-23459": {
+    "title": "1778 Broadripple Dr, Clarksville, TN 37042",
+    "price": "$299,999",
+    "state": "TN",
+    "status": "Active",
+    "specs": "3 bd | 2.5 ba | 2,100 sqft | 20,038 sqft lot | Built 1991 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/1778-Broadripple-Dr_Clarksville_TN_37042_M70502-23459",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 20038,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/2864-Teakwood-Dr_Clarksville_TN_37040_M83804-16389": {
@@ -21334,5 +21274,53 @@
     "gen": false,
     "lot_sqft": 0,
     "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/6804-Griffith-Loop_Killeen_TX_76549_M73907-93943": {
+    "title": "6804 Griffith Loop, Killeen, TX 76549",
+    "price": "$220,000",
+    "state": "TX",
+    "status": "Active",
+    "specs": "3 bd | 2.5 ba | 2,505 sqft | 5,998 sqft lot | Built 2009 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/6804-Griffith-Loop_Killeen_TX_76549_M73907-93943",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 5998,
+    "date_added": "2026-12-17"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/1614-137th-St_Lubbock_TX_79423_M99493-14120": {
+    "title": "1614 137th St, Lubbock, TX 79423",
+    "price": "$268,500",
+    "state": "TX",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 1,787 sqft | 5,663 sqft lot | Built 2022 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/1614-137th-St_Lubbock_TX_79423_M99493-14120",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 5663,
+    "date_added": "2026-12-17"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/14728-Tierra-Fortaleza-Ave_El-Paso_TX_79938_M95932-50020": {
+    "title": "14728 Tierra Fortaleza Ave, El Paso, TX 79938",
+    "price": "$310,000",
+    "state": "TX",
+    "status": "Active",
+    "specs": "4 bd | 2.5 ba | 2,001 sqft | 6,098 sqft lot | Built 2021 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/14728-Tierra-Fortaleza-Ave_El-Paso_TX_79938_M95932-50020",
+    "fenced": true,
+    "gen": false,
+    "lot_sqft": 6098,
+    "date_added": "2026-12-17"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/23862-Raspberry-Ln_Waynesville_MO_65583_M79077-08638": {
+    "title": "23862 Raspberry Ln, Waynesville, MO 65583",
+    "price": "$255,000",
+    "state": "MO",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 1,850 sqft | 29,185 sqft lot | Built 2011 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/23862-Raspberry-Ln_Waynesville_MO_65583_M79077-08638",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 29185,
+    "date_added": "2026-12-17"
   }
 }
