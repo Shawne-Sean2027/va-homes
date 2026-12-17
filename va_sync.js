@@ -114,6 +114,7 @@ function refreshWLUI(){
     if (currentFilter === 'ALL') c.style.display = 'flex';
     else if (currentFilter === 'FENCE') c.style.display = c.dataset.fenced === '1' ? 'flex' : 'none';
     else if (currentFilter === 'GEN') c.style.display = c.dataset.gen === '1' ? 'flex' : 'none';
+    else if (currentFilter === 'ACRE') c.style.display = c.dataset.acre === '1' ? 'flex' : 'none';
     else c.style.display = (c.dataset.state === currentFilter) ? 'flex' : 'none';
   });
 
@@ -285,4 +286,5 @@ document.addEventListener('click', function(e){
   else if ((txt.includes('Hide') && !txt.includes('Unhide')) && c) { e.preventDefault(); hideHome(el); }
   else if (txt.includes('Unhide All')) { e.preventDefault(); unhideAll(); }
 }, true);
+
 
