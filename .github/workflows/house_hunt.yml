@@ -1,0 +1,41 @@
+﻿name: Update VA House Hunt Listings
+
+on:
+  schedule:
+    - cron: '17 */4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scan-homes:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install homeharvest pandas
+
+      - name: Run all 4 VA house hunt monitors
+        run: |
+          python az_va_monitor.py
+          python az_va_monitor_1acre.py
+          python az_va_monitor_nocar.py
+          python az_va_monitor_ssdi.py
+
+      - name: Commit and push updated listings
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@https://github.com"
+          git add index.html acreage.html nocar.html ssdi.html specs_lookup.json seen_homes*.json
+          git diff --staged --quiet || git commit -m "Auto-update VA house hunt listings"
+          git push
