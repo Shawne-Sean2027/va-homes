@@ -1,4 +1,4 @@
-from slpa_jobs import get_slpa_info, get_parents_drive, get_va_info, get_base_info, get_school_info
+from slpa_jobs import get_slpa_info, get_parents_drive, get_va_info, get_base_info, get_school_info, get_kid_info
 import urllib.parse
 import csv, io, json, os, re, sys, time, urllib.parse, urllib.request, webbrowser
 
@@ -169,7 +169,7 @@ def build_html(new_homes, still_active):
             base_name, base_dist = get_base_info(info['title'], st)
             base_badge = f"<strong style='color:#fde047;background:#422006;padding:3px 9px;border-radius:5px;border:1px solid #eab308;display:inline-block;margin-top:0;'>&#127894; {base_name} ({base_dist})</strong>"
             va_badge = f"<strong style='color:#67e8f9;background:#164e63;padding:3px 9px;border-radius:5px;border:1px solid #06b6d4;display:inline-block;margin-top:0;'>&#127973; {va_name} ({va_dist})</strong>"
-            sch_lbl, sch_lvl = get_school_info(info['title'], st)
+            sch_lbl, sch_lvl = get_school_info, get_kid_info(info['title'], st)
             sch_badge = f"<strong style='color:#e9d5ff;background:#3b0764;padding:3px 9px;border-radius:5px;border:1px solid #a855f7;display:inline-block;margin-top:0;'>&#127979; Schools: {sch_lbl}</strong>"
             p_color = '#4ade80' if p_mins <= 90 else ('#fbbf24' if p_mins <= 270 else '#cbd5e1')
             p_badge = f"<a class='hb-trip-badge' data-basetime='{p_str}' href='{p_url}' target='_blank' style='color:#86efac;background:#14532d;padding:3px 9px;border-radius:5px;border:1px solid #22c55e;text-decoration:none;font-weight:700;display:inline-block;margin-top:0;' title='Open HomeBase Trip route'>&#128663; HomeBase Trip: {p_str}</a>"
@@ -187,7 +187,7 @@ def build_html(new_homes, still_active):
                 f"<div class='actions'><button type='button' class='btn-star' onclick='toggleStar(this)'>&#9734; Save</button><button type='button' class='btn-hide' onclick='hideCard(this)'>&#10005; Hide</button>"
                 f"<button type='button' class='btn-va' onclick=\"showVU('{safe_t}', {p_num}, '{st}')\">VU Payment (620)</button>"
                 f"<a class='btn-zillow' href='{z_link}' target='_blank'>Open on Zillow</a>"
-                f"<button type='button' class='btn-fcc' onclick=\"checkSpeed('{safe_t}', '{fcc_url}')\">Verify 1G+ Speed</button></div><div class='badge-row'>{slpa_badge}{p_badge}{base_badge}{va_badge}{sch_badge}</div></div>"
+                f"<button type='button' class='btn-fcc' onclick=\"checkSpeed('{safe_t}', '{fcc_url}')\">Verify 1G+ Speed</button></div><div class='badge-row'>{slpa_badge}{p_badge}{base_badge}{va_badge}{sch_badge}{kid_badge}</div></div>"
             )
     html.append(f"""
     <div id='copyToast' style='display:none;position:fixed;bottom:20px;right:20px;background:#1b7f46;color:#fff;padding:12px 18px;border-radius:8px;font-weight:600;box-shadow:0 4px 12px rgba(0,0,0,0.25);z-index:1000;'></div>

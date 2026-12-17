@@ -136,3 +136,11 @@ def get_school_info(title, st=""):
     if any(x in t for x in ["tucson","marana","green valley","mesa","glendale","tempe","surprise","goodyear","prescott","flagstaff","san antonio","austin","georgetown","kyle","buda","dallas","fort worth","arlington","denton","mansfield","burleson","lubbock","wolfforth","el paso","nashville","murfreesboro","smyrna","hendersonville","gallatin","lebanon","clarksville","spring hill","knoxville","chattanooga","johnson city","st charles","st peters","kansas city","liberty","belton","springfield","columbia","warrensburg","tiptonville","union city","martin"]):
         return ("B+ / Solid Schools (6-7/10)", "med")
     return ("C+ / Rural District (5-6/10)", "avg")
+
+def get_kid_info(title, st=""):
+    t = (title or "").lower()
+    if any(x in t for x in ["tucson","marana","oro valley","vail","sahuarita","gilbert","chandler","scottsdale","peoria","mesa","glendale","tempe","queen creek","san antonio","new braunfels","schertz","boerne","austin","round rock","cedar park","frisco","plano","mckinney","arlington","fort worth","dallas","denton","mansfield","katy","sugar land","nashville","franklin","brentwood","murfreesboro","smyrna","hendersonville","mt juliet","mount juliet","knoxville","maryville","farragut","chattanooga","ooltewah","st charles","o'fallon","ofallon","wentzville","chesterfield","ballwin","kansas city","lee's summit","lees summit","blue springs","liberty","springfield","nixa","ozark","branson"]):
+        return ("High (Parks, Rec & Youth Sports)", "high")
+    if any(x in t for x in ["sierra vista","prescott","flagstaff","yuma","lake havasu","casa grande","maricopa","san tan valley","waco","temple","killeen","tyler","corpus christi","lubbock","wolfforth","el paso","amarillo","clarksville","spring hill","gallatin","lebanon","cookeville","jackson","johnson city","kingsport","st peters","belton","columbia","jefferson city","joplin","st joseph","warrensburg","sedalia","union city","martin","dyersburg"]):
+        return ("Solid (City Pools, Parks & Leagues)", "med")
+    return ("Outdoor / Rural (Lakes & State Parks)", "rural")
