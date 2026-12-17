@@ -1,4 +1,4 @@
-from slpa_jobs import get_slpa_info, get_parents_drive, get_va_info, get_base_info, get_school_info
+﻿from slpa_jobs import get_slpa_info, get_parents_drive, get_va_info, get_base_info, get_school_info
 import urllib.parse
 import csv, io, json, os, re, sys, time, urllib.parse, urllib.request, webbrowser
 
@@ -167,7 +167,7 @@ def build_html(new_homes, still_active):
             slpa_lvl, slpa_lbl = get_slpa_info(info['title'], st)
             p_mins, p_str, p_url = get_parents_drive(info['title'], st)
             va_name, va_dist = get_va_info(info['title'], st)
-            base_name, base_dist = get_base_info, get_school_info(info['title'], st)
+            base_name, base_dist = get_base_info(info['title'], st)
             base_badge = f" &bull; <strong style='color:#fde047;background:#422006;padding:2px 8px;border-radius:5px;border:1px solid #eab308;display:inline-block;margin-top:4px;'>&#127894; {base_name} ({base_dist})</strong>"
             va_badge = f" &bull; <strong style='color:#67e8f9;background:#164e63;padding:2px 8px;border-radius:5px;border:1px solid #06b6d4;display:inline-block;margin-top:4px;'>&#127973; {va_name} ({va_dist})</strong>"
             sch_lbl, sch_lvl = get_school_info(info['title'], st)
