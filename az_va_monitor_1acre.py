@@ -1,5 +1,5 @@
 from slpa_jobs import get_slpa_info
-﻿import urllib.parse
+import urllib.parse
 import csv, io, json, os, re, sys, time, urllib.parse, urllib.request, webbrowser
 
 MAX_PRICE = 321550
