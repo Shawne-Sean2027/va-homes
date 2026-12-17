@@ -1,4 +1,4 @@
-from slpa_jobs import get_slpa_info, get_parents_drive, get_va_info, get_base_info, get_school_info, get_kid_info
+﻿from slpa_jobs import get_slpa_info, get_parents_drive, get_va_info, get_base_info, get_school_info, get_kid_info
 import urllib.parse
 import csv, io, json, os, re, sys, time, urllib.parse, urllib.request, webbrowser
 
@@ -170,7 +170,9 @@ def build_html(new_homes, still_active):
             base_name, base_dist = get_base_info(info['title'], st)
             base_badge = f"<strong style='color:#fde047;background:#422006;padding:3px 9px;border-radius:5px;border:1px solid #eab308;display:inline-block;margin-top:0;'>&#127894; {base_name} ({base_dist})</strong>"
             va_badge = f"<strong style='color:#67e8f9;background:#164e63;padding:3px 9px;border-radius:5px;border:1px solid #06b6d4;display:inline-block;margin-top:0;'>&#127973; {va_name} ({va_dist})</strong>"
-            sch_lbl, sch_lvl = get_school_info, get_kid_info(info['title'], st)
+            sch_lbl, sch_lvl = get_school_info(info['title'], st)
+            kid_lbl, kid_lvl = get_kid_info(info['title'], st)
+            kid_badge = f"<strong style='color:#fbcfe8;background:#500724;padding:3px 9px;border-radius:5px;border:1px solid #ec4899;display:inline-block;margin-top:0;font-size:13px;'>&#127905; Kid Activities: {kid_lbl}</strong>"
             sch_badge = f"<strong style='color:#e9d5ff;background:#3b0764;padding:3px 9px;border-radius:5px;border:1px solid #a855f7;display:inline-block;margin-top:0;'>&#127979; Schools: {sch_lbl}</strong>"
             p_color = '#4ade80' if p_mins <= 90 else ('#fbbf24' if p_mins <= 270 else '#cbd5e1')
             p_badge = f"<a class='hb-trip-badge' data-basetime='{p_str}' href='{p_url}' target='_blank' style='color:#86efac;background:#14532d;padding:3px 9px;border-radius:5px;border:1px solid #22c55e;text-decoration:none;font-weight:700;display:inline-block;margin-top:0;' title='Open HomeBase Trip route'>&#128663; HomeBase Trip: {p_str}</a>"
