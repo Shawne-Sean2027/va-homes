@@ -173,7 +173,7 @@ def build_html(new_homes, still_active):
                 f"<div class='meta'><strong>{info['price']}</strong> • {info['specs']} • {sub_txt}{f_badge}{g_badge}{a_badge}</div></div>"
                 f"<div class='actions'><button type='button' class='btn-star' onclick='toggleStar(this)'>&#9734; Save</button><button type='button' class='btn-hide' onclick='hideCard(this)'>&#10005; Hide</button>"
                 f"<button type='button' class='btn-va' onclick=\"showVU('{safe_t}', {p_num}, '{st}')\">VU Payment (620)</button>"
-                f"<a class='btn-zillow' href='{z_link}' target='_blank'>Open on Zillow</a><button type='button' class='btn-realtor' onclick='copyAndOpenRealtor(this)'>Open on Realtor.com</button>"
+                f"<a class='btn-zillow' href='{z_link}' target='_blank'>Open on Zillow</a>"
                 f"<button type='button' class='btn-fcc' onclick=\"checkSpeed('{safe_t}', '{fcc_url}')\">Verify 1G+ Speed</button></div></div>"
             )
     html.append(f"""
@@ -295,6 +295,7 @@ def main():
 
 if __name__ == "__main__":
     main()
+
 
 
 
