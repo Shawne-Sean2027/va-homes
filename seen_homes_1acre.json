@@ -23,6 +23,54 @@
     "lot_sqft": 43560,
     "date_added": "2026-12-16"
   },
+  "https://www.realtor.com/realestateandhomes-detail/4602-Stonehaven-Dr_Temple_TX_76502_M79880-66392": {
+    "title": "4602 Stonehaven Dr, Temple, TX 76502",
+    "price": "$299,995",
+    "state": "TX",
+    "status": "Active",
+    "specs": "4 bd | 2.0 ba | 1,920 sqft | 59,054 sqft lot | Built 2007 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/4602-Stonehaven-Dr_Temple_TX_76502_M79880-66392",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 59054,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/12415-N-FM-2528_Lubbock_TX_79415_M93887-45101": {
+    "title": "12415 N FM 2528, Lubbock, TX 79415",
+    "price": "$290,500",
+    "state": "TX",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 1,754 sqft | 180,338 sqft lot | Built 2017 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/12415-N-FM-2528_Lubbock_TX_79415_M93887-45101",
+    "fenced": true,
+    "gen": false,
+    "lot_sqft": 180338,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/8507-S-County-Road-1260_Midland_TX_79706_M97629-71381": {
+    "title": "8507 S County Road 1260, Midland, TX 79706",
+    "price": "$140,000",
+    "state": "TX",
+    "status": "Active",
+    "specs": "4 bd | 3.0 ba | 3,200 sqft | 49,658 sqft lot | Built 2026 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/8507-S-County-Road-1260_Midland_TX_79706_M97629-71381",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 49658,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/14026-Bradley-Rd_El-Paso_TX_79938_M74385-79428": {
+    "title": "14026 Bradley Rd, Clint, TX 79938",
+    "price": "$299,999",
+    "state": "TX",
+    "status": "Active",
+    "specs": "7 bd | 3.5 ba | 4,223 sqft | 116,305 sqft lot | Built 2006 | 3 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/14026-Bradley-Rd_El-Paso_TX_79938_M74385-79428",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 116305,
+    "date_added": "2026-12-16"
+  },
   "https://www.realtor.com/realestateandhomes-detail/3861-Loma-Cortez-Dr_El-Paso_TX_79938_M73325-51155": {
     "title": "3861 Loma Cortez Dr, El Paso, TX 79938",
     "price": "$265,000",
@@ -33,6 +81,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 203860800,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/12013-County-Road-4163_Tyler_TX_75704_M87094-58428": {
+    "title": "12013 County Road 4163, Tyler, TX 75704",
+    "price": "$289,900",
+    "state": "TX",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 2,000 sqft | 98,446 sqft lot | Built 1997 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/12013-County-Road-4163_Tyler_TX_75704_M87094-58428",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 98446,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/5450-Dutch-Creek-Rd_Cedar-Hill_MO_63016_M88075-23160": {
@@ -59,6 +119,18 @@
     "lot_sqft": 280526,
     "date_added": "2026-12-16"
   },
+  "https://www.realtor.com/realestateandhomes-detail/1197-County-Road-482_Poplar-Bluff_MO_63901_M93489-47714": {
+    "title": "1197 County Road 482, Poplar Bluff, MO 63901",
+    "price": "$299,000",
+    "state": "MO",
+    "status": "Active",
+    "specs": "4 bd | 2.0 ba | 1,700 sqft | 130,680 sqft lot | Built 2026 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/1197-County-Road-482_Poplar-Bluff_MO_63901_M93489-47714",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 130680,
+    "date_added": "2026-12-16"
+  },
   "https://www.realtor.com/realestateandhomes-detail/32539-Odessa-Dr_Lebanon_MO_65536_M89547-16324": {
     "title": "32539 Odessa Dr, Lebanon, MO 65536",
     "price": "$189,900",
@@ -71,6 +143,18 @@
     "lot_sqft": 79279,
     "date_added": "2026-12-16"
   },
+  "https://www.realtor.com/realestateandhomes-detail/8935-County-Road-457_Steedman_MO_65077_M72167-90390": {
+    "title": "8935 County Road 457, Steedman, MO 65077",
+    "price": "$274,000",
+    "state": "MO",
+    "status": "Active",
+    "specs": "5 bd | 3.0 ba | 2,584 sqft | 400,752 sqft lot | Built 1990 | 3 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/8935-County-Road-457_Steedman_MO_65077_M72167-90390",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 400752,
+    "date_added": "2026-12-16"
+  },
   "https://www.realtor.com/realestateandhomes-detail/13758-E-Lawrence-Rd_Nevada_MO_64772_M81248-89690": {
     "title": "13758 E Lawrence Rd, Nevada, MO 64772",
     "price": "$225,000",
@@ -79,6 +163,42 @@
     "specs": "3 bd | 2.0 ba | 2,982 sqft | 130,680 sqft lot | Built 1998 | 2 Garage",
     "url": "https://www.realtor.com/realestateandhomes-detail/13758-E-Lawrence-Rd_Nevada_MO_64772_M81248-89690",
     "fenced": false,
+    "gen": false,
+    "lot_sqft": 130680,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/213-Westbrook-Rd_Cuba_MO_65453_M83964-23868": {
+    "title": "213 Westbrook Rd, Cuba, MO 65453",
+    "price": "$185,000",
+    "state": "MO",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 2,250 sqft | 60,984 sqft lot | Built 1994 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/213-Westbrook-Rd_Cuba_MO_65453_M83964-23868",
+    "fenced": true,
+    "gen": false,
+    "lot_sqft": 60984,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/32829-Kite-Rd_Saint-Catharine_MO_64628_M93174-15856": {
+    "title": "32829 Kite Rd, Saint Catharine, MO 64628",
+    "price": "$279,000",
+    "state": "MO",
+    "status": "Active",
+    "specs": "5 bd | 2.0 ba | 6,640 sqft | 871,200 sqft lot | Built 2019 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/32829-Kite-Rd_Saint-Catharine_MO_64628_M93174-15856",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 871200,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/17883-County-Road-522_Gainesville_MO_65655_M88502-02292": {
+    "title": "17883 County Road 522, Gainesville, MO 65655",
+    "price": "$199,900",
+    "state": "MO",
+    "status": "Active",
+    "specs": "6 bd | 3.0 ba | 2,198 sqft | 130,680 sqft lot | Built 1992 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/17883-County-Road-522_Gainesville_MO_65655_M88502-02292",
+    "fenced": true,
     "gen": false,
     "lot_sqft": 130680,
     "date_added": "2026-12-16"
@@ -105,6 +225,30 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 187308,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/9624-Krommer-Rd_Cedar-Hill_MO_63016_M70255-31914": {
+    "title": "9624 Krommer Rd, Cedar Hill, MO 63016",
+    "price": "$239,000",
+    "state": "MO",
+    "status": "Active",
+    "specs": "4 bd | 3.0 ba | 2,280 sqft | 109,771 sqft lot | Built 2003 | 4 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/9624-Krommer-Rd_Cedar-Hill_MO_63016_M70255-31914",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 109771,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/18323-County-Road-118_Malden_MO_63863_M99130-01956": {
+    "title": "18323 County Road 118, Malden, MO 63863",
+    "price": "$119,900",
+    "state": "MO",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 2,400 sqft | 213,444 sqft lot | Built 1990 | 4 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/18323-County-Road-118_Malden_MO_63863_M99130-01956",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 213444,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/11510-Hassel-Ln_Licking_MO_65542_M86689-12408": {
@@ -143,6 +287,30 @@
     "lot_sqft": 152460,
     "date_added": "2026-12-16"
   },
+  "https://www.realtor.com/realestateandhomes-detail/9083-State-Highway-A_Billings_MO_65610_M72791-91186": {
+    "title": "9083 State Highway A, Billings, MO 65610",
+    "price": "$225,000",
+    "state": "MO",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 1,800 sqft | 153,767 sqft lot | Built 1991 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/9083-State-Highway-A_Billings_MO_65610_M72791-91186",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 153767,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/392-State-Road-P_Long-Lane_MO_65590_M79968-80016": {
+    "title": "392 State Road P, Long Lane, MO 65590",
+    "price": "$226,900",
+    "state": "MO",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 1,744 sqft | 216,493 sqft lot | Built 1997 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/392-State-Road-P_Long-Lane_MO_65590_M79968-80016",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 216493,
+    "date_added": "2026-12-16"
+  },
   "https://www.realtor.com/realestateandhomes-detail/2599-County-Road-604_Poplar-Bluff_MO_63901_M79500-29297": {
     "title": "2599 County Road 604, Poplar Bluff, MO 63901",
     "price": "$240,000",
@@ -177,6 +345,18 @@
     "fenced": true,
     "gen": false,
     "lot_sqft": 130244,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/32458-W-Marble-Rd_Bethany_MO_64424_M74881-25613": {
+    "title": "32458 W Marble Rd, Bethany, MO 64424",
+    "price": "$284,999",
+    "state": "MO",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 1,820 sqft | 529,254 sqft lot | Built 2002 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/32458-W-Marble-Rd_Bethany_MO_64424_M74881-25613",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 529254,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/812-SW-520th-Rd_Holden_MO_64040_M96946-16383": {
@@ -227,6 +407,30 @@
     "lot_sqft": 57935,
     "date_added": "2026-12-16"
   },
+  "https://www.realtor.com/realestateandhomes-detail/1786-County-Road-6220_West-Plains_MO_65775_M74151-96377": {
+    "title": "1786 County Road 6220, West Plains, MO 65775",
+    "price": "$252,000",
+    "state": "MO",
+    "status": "Active",
+    "specs": "4 bd | 3.0 ba | 3,024 sqft | 204,732 sqft lot | Built 2000 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/1786-County-Road-6220_West-Plains_MO_65775_M74151-96377",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 204732,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/1918-Boone-Ln_Campbell_MO_63933_M95957-37496": {
+    "title": "1918 Boone Ln, Campbell, MO 63933",
+    "price": "$247,500",
+    "state": "MO",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 2,060 sqft | 60,984 sqft lot | Built 2000 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/1918-Boone-Ln_Campbell_MO_63933_M95957-37496",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 60984,
+    "date_added": "2026-12-16"
+  },
   "https://www.realtor.com/realestateandhomes-detail/2477-State-Hwy-E_Scott-City_MO_63780_M73610-01028": {
     "title": "2477 State Hwy, Scott City, MO 63780",
     "price": "$299,900",
@@ -249,6 +453,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 78408,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/24630-Taylor-Ln_Saint-Robert_MO_65584_M71714-24318": {
+    "title": "24630 Taylor Ln, Saint Robert, MO 65584",
+    "price": "$264,900",
+    "state": "MO",
+    "status": "Active",
+    "specs": "4 bd | 3.0 ba | 2,856 sqft | 174,240 sqft lot | Built 2006 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/24630-Taylor-Ln_Saint-Robert_MO_65584_M71714-24318",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 174240,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/31430-W-153rd-St_Excelsior-Springs_MO_64024_M89355-17394": {
@@ -275,6 +491,30 @@
     "lot_sqft": 199940,
     "date_added": "2026-12-16"
   },
+  "https://www.realtor.com/realestateandhomes-detail/17206-Highway-B_Wheatland_MO_65779_M80896-62093": {
+    "title": "17206 Highway B, Wheatland, MO 65779",
+    "price": "$299,000",
+    "state": "MO",
+    "status": "Active",
+    "specs": "3 bd | 3.5 ba | 1,784 sqft | 130,680 sqft lot | Built 2009 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/17206-Highway-B_Wheatland_MO_65779_M80896-62093",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 130680,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/10058-County-Road-8590_West-Plains_MO_65775_M80878-12647": {
+    "title": "10058 County Road 8590, West Plains, MO 65775",
+    "price": "$299,000",
+    "state": "MO",
+    "status": "Active",
+    "specs": "3 bd | 3.0 ba | 2,296 sqft | 113,256 sqft lot | Built 1994 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/10058-County-Road-8590_West-Plains_MO_65775_M80878-12647",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 113256,
+    "date_added": "2026-12-16"
+  },
   "https://www.realtor.com/realestateandhomes-detail/3154-Bertha-Ave_Flemington_MO_65650_M77888-74914": {
     "title": "3154 Bertha Ave, Flemington, MO 65650",
     "price": "$211,000",
@@ -285,6 +525,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 87120,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/14377-Daisy-Dr_Plato_MO_65552_M71843-29614": {
+    "title": "14377 Daisy Dr, Plato, MO 65552",
+    "price": "$265,000",
+    "state": "MO",
+    "status": "Active",
+    "specs": "5 bd | 3.0 ba | 2,100 sqft | 136,778 sqft lot | Built 2016 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/14377-Daisy-Dr_Plato_MO_65552_M71843-29614",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 136778,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/3880-Fountain-City-Rd_De-Soto_MO_63020_M81892-77658": {
@@ -311,546 +563,6 @@
     "lot_sqft": 435600,
     "date_added": "2026-12-16"
   },
-  "https://www.realtor.com/realestateandhomes-detail/5020-Highway-95_Mountain-Grove_MO_65711_M70773-54715": {
-    "title": "5020 MO 95, Mountain Grove, MO 65711",
-    "price": "$284,800",
-    "state": "MO",
-    "status": "Active",
-    "specs": "3 bd | 2.0 ba | 2,490 sqft | 93,218 sqft lot | Built 1998 | 7 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/5020-Highway-95_Mountain-Grove_MO_65711_M70773-54715",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 93218,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/15006-US-Highway-54_Weaubleau_MO_65774_M97950-15090": {
-    "title": "15006U S 54 Hwy, Weaubleau, MO 65774",
-    "price": "$298,000",
-    "state": "MO",
-    "status": "Active",
-    "specs": "3 bd | 2.0 ba | 1,830 sqft | 239,580 sqft lot | Built 2021 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/15006-US-Highway-54_Weaubleau_MO_65774_M97950-15090",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 239580,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/16301-Early-Ln_Lebanon_MO_65536_M70682-28411": {
-    "title": "16301 Early Ln, Lebanon, MO 65536",
-    "price": "$295,000",
-    "state": "MO",
-    "status": "Active",
-    "specs": "3 bd | 2.0 ba | 1,800 sqft | 132,422 sqft lot | Built 1998 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/16301-Early-Ln_Lebanon_MO_65536_M70682-28411",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 132422,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/4097-State-Highway-K_Seymour_MO_65746_M70344-98881": {
-    "title": "4097 State Highway K, Seymour, MO 65746",
-    "price": "$269,900",
-    "state": "MO",
-    "status": "Active",
-    "specs": "3 bd | 2.0 ba | 1,751 sqft | 148,975 sqft lot | Built 2001 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/4097-State-Highway-K_Seymour_MO_65746_M70344-98881",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 148975,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/13786-Sunflower-Ln_Plato_MO_65552_M85032-27234": {
-    "title": "13786 Sunflower Ln, Plato, MO 65552",
-    "price": "$225,000",
-    "state": "MO",
-    "status": "Active",
-    "specs": "4 bd | 2.0 ba | 2,060 sqft | 43,560 sqft lot | Built 1997 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/13786-Sunflower-Ln_Plato_MO_65552_M85032-27234",
-    "fenced": true,
-    "gen": false,
-    "lot_sqft": 43560,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/377-Great-Oaks-Dr_Camdenton_MO_65020_M99342-31972": {
-    "title": "377 Great Oaks Dr, Camdenton, MO 65020",
-    "price": "$265,000",
-    "state": "MO",
-    "status": "Active",
-    "specs": "3 bd | 2.0 ba | 1,984 sqft | 217,800 sqft lot | Built 2003 | 6 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/377-Great-Oaks-Dr_Camdenton_MO_65020_M99342-31972",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 217800,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/1940-Payton-Place-Dr_Van-Buren_MO_63965_M98101-26686": {
-    "title": "1940 Payton Place Dr, Van Buren, MO 63965",
-    "price": "$279,900",
-    "state": "MO",
-    "status": "Active",
-    "specs": "3 bd | 2.0 ba | 2,016 sqft | 130,680 sqft lot | Built 2026 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/1940-Payton-Place-Dr_Van-Buren_MO_63965_M98101-26686",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 130680,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/24670-Raleigh-Rd_Waynesville_MO_65583_M78371-26086": {
-    "title": "24670 Raleigh Rd, Waynesville, MO 65583",
-    "price": "$300,000",
-    "state": "MO",
-    "status": "Active",
-    "specs": "4 bd | 3.0 ba | 2,455 sqft | 104,544 sqft lot | Built 2011 | 3 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/24670-Raleigh-Rd_Waynesville_MO_65583_M78371-26086",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 104544,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/1938-Halifax-Rd_Holts-Summit_MO_65043_M72922-53924": {
-    "title": "1938 Halifax Rd, Holts Summit, MO 65043",
-    "price": "$299,900",
-    "state": "MO",
-    "status": "Active",
-    "specs": "4 bd | 3.0 ba | 1,829 sqft | 52,272 sqft lot | Built 1994 | 4 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/1938-Halifax-Rd_Holts-Summit_MO_65043_M72922-53924",
-    "fenced": true,
-    "gen": false,
-    "lot_sqft": 52272,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/95-Luke-Morgan-Ln_East-Prairie_MO_63845_M80892-14810": {
-    "title": "95 Luke Morgan Ln, East Prairie, MO 63845",
-    "price": "$239,000",
-    "state": "MO",
-    "status": "Active",
-    "specs": "3 bd | 2.0 ba | 1,806 sqft | 43,996 sqft lot | Built 2004 | 10 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/95-Luke-Morgan-Ln_East-Prairie_MO_63845_M80892-14810",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 43996,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/917-Highway-FF_Salem_MO_65560_M84964-37555": {
-    "title": "917 Highway FF, Salem, MO 65560",
-    "price": "$320,000",
-    "state": "MO",
-    "status": "Active",
-    "specs": "3 bd | 2.0 ba | 1,662 sqft | 143,312 sqft lot | Built 2011 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/917-Highway-FF_Salem_MO_65560_M84964-37555",
-    "fenced": true,
-    "gen": false,
-    "lot_sqft": 143312,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/7571-E-Hartman-Rd_Hartsburg_MO_65039_M94883-70670": {
-    "title": "7571 E Hartman Rd, Hartsburg, MO 65039",
-    "price": "$299,900",
-    "state": "MO",
-    "status": "Active",
-    "specs": "3 bd | 3.0 ba | 2,291 sqft | 217,800 sqft lot | Built 2002 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/7571-E-Hartman-Rd_Hartsburg_MO_65039_M94883-70670",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 217800,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/1729-Shady-Ln_Holts-Summit_MO_65043_M72893-84446": {
-    "title": "1729 Shady Ln, Holts Summit, MO 65043",
-    "price": "$276,000",
-    "state": "MO",
-    "status": "Active",
-    "specs": "3 bd | 2.5 ba | 1,816 sqft | 59,242 sqft lot | Built 1996 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/1729-Shady-Ln_Holts-Summit_MO_65043_M72893-84446",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 59242,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/12632-Dogwood-Rd_Carthage_MO_64836_M77690-97491": {
-    "title": "12632 Dogwood Rd, Carthage, MO 64836",
-    "price": "$299,900",
-    "state": "MO",
-    "status": "Active",
-    "specs": "4 bd | 3.0 ba | 2,208 sqft | 101,059 sqft lot | Built 1993 | 3 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/12632-Dogwood-Rd_Carthage_MO_64836_M77690-97491",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 101059,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/20212-Highway-36_Laclede_MO_64651_M76267-55133": {
-    "title": "20212 Highway 36, Laclede, MO 64651",
-    "price": "$199,900",
-    "state": "MO",
-    "status": "Active",
-    "specs": "3 bd | 2.0 ba | 1,960 sqft | 62,726 sqft lot | Built 1996 | 4 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/20212-Highway-36_Laclede_MO_64651_M76267-55133",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 62726,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/26572-5-Hwy_Milan_MO_63556_M95046-80046": {
-    "title": "26572 5 Hwy, Milan, MO 63556",
-    "price": "$320,000",
-    "state": "MO",
-    "status": "Active",
-    "specs": "4 bd | 3.0 ba | 4,112 sqft | 265,716 sqft lot | Built 2000 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/26572-5-Hwy_Milan_MO_63556_M95046-80046",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 265716,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/2908-S-Day-Rd_Joplin_MO_64804_M75073-67038": {
-    "title": "2908 S Day Rd, Joplin, MO 64804",
-    "price": "$299,000",
-    "state": "MO",
-    "status": "Active",
-    "specs": "4 bd | 3.0 ba | 2,241 sqft | 43,560 sqft lot | Built 1995 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/2908-S-Day-Rd_Joplin_MO_64804_M75073-67038",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 43560,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/890-SE-1021-Rd_Deepwater_MO_64740_M82552-23212": {
-    "title": "890 SE 1021 Rd, Deepwater, MO 64740",
-    "price": "$125,000",
-    "state": "MO",
-    "status": "Active",
-    "specs": "3 bd | 2.0 ba | 2,139 sqft | 60,984 sqft lot | Built 2002 | 3 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/890-SE-1021-Rd_Deepwater_MO_64740_M82552-23212",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 60984,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/977-SE-87-Rd_Deepwater_MO_64740_M84600-66701": {
-    "title": "977 SE 87P Rd, Deepwater, MO 64740",
-    "price": "$294,900",
-    "state": "MO",
-    "status": "Active",
-    "specs": "3 bd | 2.0 ba | 1,654 sqft | 217,800 sqft lot | Built 1996 | 7 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/977-SE-87-Rd_Deepwater_MO_64740_M84600-66701",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 217800,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/26217-Silver-Ln_Waynesville_MO_65583_M74095-46293": {
-    "title": "26217 Silver Ln, Waynesville, MO 65583",
-    "price": "$299,900",
-    "state": "MO",
-    "status": "Active",
-    "specs": "3 bd | 2.0 ba | 1,710 sqft | 229,561 sqft lot | Built 1990 | 4 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/26217-Silver-Ln_Waynesville_MO_65583_M74095-46293",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 229561,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/10780-Austin-Ln_Plato_MO_65552_M78998-12448": {
-    "title": "10780 Austin Ln, Plato, MO 65552",
-    "price": "$245,000",
-    "state": "MO",
-    "status": "Active",
-    "specs": "4 bd | 3.0 ba | 3,072 sqft | 56,628 sqft lot | Built 2005 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/10780-Austin-Ln_Plato_MO_65552_M78998-12448",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 56628,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/231-Harold-Dr_Clarksville_TN_37040_M78597-72164": {
-    "title": "231 Harold Dr, Clarksville, TN 37040",
-    "price": "$271,500",
-    "state": "TN",
-    "status": "Active",
-    "specs": "5 bd | 3.0 ba | 2,239 sqft | 50,094 sqft lot | Built 2005 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/231-Harold-Dr_Clarksville_TN_37040_M78597-72164",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 50094,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/1454-McClardy-Rd_Clarksville_TN_37042_M77035-54036": {
-    "title": "1454 McClardy Rd, Clarksville, TN 37042",
-    "price": "$309,990",
-    "state": "TN",
-    "status": "Active",
-    "specs": "3 bd | 3.0 ba | 1,903 sqft | 65,340 sqft lot | Built 1994 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/1454-McClardy-Rd_Clarksville_TN_37042_M77035-54036",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 65340,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/2897-Sharpie-Dr_Clarksville_TN_37040_M75129-13366": {
-    "title": "2897 Sharpie Dr, Clarksville, TN 37040",
-    "price": "$299,900",
-    "state": "TN",
-    "status": "Active",
-    "specs": "3 bd | 3.0 ba | 1,870 sqft | 45,738 sqft lot | Built 2009 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/2897-Sharpie-Dr_Clarksville_TN_37040_M75129-13366",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 45738,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/4602-Stonehaven-Dr_Temple_TX_76502_M79880-66392": {
-    "title": "4602 Stonehaven Dr, Temple, TX 76502",
-    "price": "$299,995",
-    "state": "TX",
-    "status": "Active",
-    "specs": "4 bd | 2.0 ba | 1,920 sqft | 59,054 sqft lot | Built 2007 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/4602-Stonehaven-Dr_Temple_TX_76502_M79880-66392",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 59054,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/12415-N-FM-2528_Lubbock_TX_79415_M93887-45101": {
-    "title": "12415 N FM 2528, Lubbock, TX 79415",
-    "price": "$290,500",
-    "state": "TX",
-    "status": "Active",
-    "specs": "3 bd | 2.0 ba | 1,754 sqft | 180,338 sqft lot | Built 2017 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/12415-N-FM-2528_Lubbock_TX_79415_M93887-45101",
-    "fenced": true,
-    "gen": false,
-    "lot_sqft": 180338,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/8507-S-County-Road-1260_Midland_TX_79706_M97629-71381": {
-    "title": "8507 S County Road 1260, Midland, TX 79706",
-    "price": "$140,000",
-    "state": "TX",
-    "status": "Active",
-    "specs": "4 bd | 3.0 ba | 3,200 sqft | 49,658 sqft lot | Built 2026 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/8507-S-County-Road-1260_Midland_TX_79706_M97629-71381",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 49658,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/14026-Bradley-Rd_El-Paso_TX_79938_M74385-79428": {
-    "title": "14026 Bradley Rd, Clint, TX 79938",
-    "price": "$299,999",
-    "state": "TX",
-    "status": "Active",
-    "specs": "7 bd | 3.5 ba | 4,223 sqft | 116,305 sqft lot | Built 2006 | 3 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/14026-Bradley-Rd_El-Paso_TX_79938_M74385-79428",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 116305,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/12013-County-Road-4163_Tyler_TX_75704_M87094-58428": {
-    "title": "12013 County Road 4163, Tyler, TX 75704",
-    "price": "$289,900",
-    "state": "TX",
-    "status": "Active",
-    "specs": "3 bd | 2.0 ba | 2,000 sqft | 98,446 sqft lot | Built 1997 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/12013-County-Road-4163_Tyler_TX_75704_M87094-58428",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 98446,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/1197-County-Road-482_Poplar-Bluff_MO_63901_M93489-47714": {
-    "title": "1197 County Road 482, Poplar Bluff, MO 63901",
-    "price": "$299,000",
-    "state": "MO",
-    "status": "Active",
-    "specs": "4 bd | 2.0 ba | 1,700 sqft | 130,680 sqft lot | Built 2026 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/1197-County-Road-482_Poplar-Bluff_MO_63901_M93489-47714",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 130680,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/8935-County-Road-457_Steedman_MO_65077_M72167-90390": {
-    "title": "8935 County Road 457, Steedman, MO 65077",
-    "price": "$274,000",
-    "state": "MO",
-    "status": "Active",
-    "specs": "5 bd | 3.0 ba | 2,584 sqft | 400,752 sqft lot | Built 1990 | 3 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/8935-County-Road-457_Steedman_MO_65077_M72167-90390",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 400752,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/213-Westbrook-Rd_Cuba_MO_65453_M83964-23868": {
-    "title": "213 Westbrook Rd, Cuba, MO 65453",
-    "price": "$185,000",
-    "state": "MO",
-    "status": "Active",
-    "specs": "3 bd | 2.0 ba | 2,250 sqft | 60,984 sqft lot | Built 1994 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/213-Westbrook-Rd_Cuba_MO_65453_M83964-23868",
-    "fenced": true,
-    "gen": false,
-    "lot_sqft": 60984,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/32829-Kite-Rd_Saint-Catharine_MO_64628_M93174-15856": {
-    "title": "32829 Kite Rd, Saint Catharine, MO 64628",
-    "price": "$279,000",
-    "state": "MO",
-    "status": "Active",
-    "specs": "5 bd | 2.0 ba | 6,640 sqft | 871,200 sqft lot | Built 2019 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/32829-Kite-Rd_Saint-Catharine_MO_64628_M93174-15856",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 871200,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/17883-County-Road-522_Gainesville_MO_65655_M88502-02292": {
-    "title": "17883 County Road 522, Gainesville, MO 65655",
-    "price": "$199,900",
-    "state": "MO",
-    "status": "Active",
-    "specs": "6 bd | 3.0 ba | 2,198 sqft | 130,680 sqft lot | Built 1992 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/17883-County-Road-522_Gainesville_MO_65655_M88502-02292",
-    "fenced": true,
-    "gen": false,
-    "lot_sqft": 130680,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/9624-Krommer-Rd_Cedar-Hill_MO_63016_M70255-31914": {
-    "title": "9624 Krommer Rd, Cedar Hill, MO 63016",
-    "price": "$239,000",
-    "state": "MO",
-    "status": "Active",
-    "specs": "4 bd | 3.0 ba | 2,280 sqft | 109,771 sqft lot | Built 2003 | 4 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/9624-Krommer-Rd_Cedar-Hill_MO_63016_M70255-31914",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 109771,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/18323-County-Road-118_Malden_MO_63863_M99130-01956": {
-    "title": "18323 County Road 118, Malden, MO 63863",
-    "price": "$119,900",
-    "state": "MO",
-    "status": "Active",
-    "specs": "3 bd | 2.0 ba | 2,400 sqft | 213,444 sqft lot | Built 1990 | 4 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/18323-County-Road-118_Malden_MO_63863_M99130-01956",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 213444,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/9083-State-Highway-A_Billings_MO_65610_M72791-91186": {
-    "title": "9083 State Highway A, Billings, MO 65610",
-    "price": "$225,000",
-    "state": "MO",
-    "status": "Active",
-    "specs": "3 bd | 2.0 ba | 1,800 sqft | 153,767 sqft lot | Built 1991 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/9083-State-Highway-A_Billings_MO_65610_M72791-91186",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 153767,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/392-State-Road-P_Long-Lane_MO_65590_M79968-80016": {
-    "title": "392 State Road P, Long Lane, MO 65590",
-    "price": "$226,900",
-    "state": "MO",
-    "status": "Active",
-    "specs": "3 bd | 2.0 ba | 1,744 sqft | 216,493 sqft lot | Built 1997 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/392-State-Road-P_Long-Lane_MO_65590_M79968-80016",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 216493,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/32458-W-Marble-Rd_Bethany_MO_64424_M74881-25613": {
-    "title": "32458 W Marble Rd, Bethany, MO 64424",
-    "price": "$284,999",
-    "state": "MO",
-    "status": "Active",
-    "specs": "3 bd | 2.0 ba | 1,820 sqft | 529,254 sqft lot | Built 2002 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/32458-W-Marble-Rd_Bethany_MO_64424_M74881-25613",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 529254,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/1786-County-Road-6220_West-Plains_MO_65775_M74151-96377": {
-    "title": "1786 County Road 6220, West Plains, MO 65775",
-    "price": "$252,000",
-    "state": "MO",
-    "status": "Active",
-    "specs": "4 bd | 3.0 ba | 3,024 sqft | 204,732 sqft lot | Built 2000 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/1786-County-Road-6220_West-Plains_MO_65775_M74151-96377",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 204732,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/1918-Boone-Ln_Campbell_MO_63933_M95957-37496": {
-    "title": "1918 Boone Ln, Campbell, MO 63933",
-    "price": "$247,500",
-    "state": "MO",
-    "status": "Active",
-    "specs": "3 bd | 2.0 ba | 2,060 sqft | 60,984 sqft lot | Built 2000 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/1918-Boone-Ln_Campbell_MO_63933_M95957-37496",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 60984,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/24630-Taylor-Ln_Saint-Robert_MO_65584_M71714-24318": {
-    "title": "24630 Taylor Ln, Saint Robert, MO 65584",
-    "price": "$264,900",
-    "state": "MO",
-    "status": "Active",
-    "specs": "4 bd | 3.0 ba | 2,856 sqft | 174,240 sqft lot | Built 2006 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/24630-Taylor-Ln_Saint-Robert_MO_65584_M71714-24318",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 174240,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/17206-Highway-B_Wheatland_MO_65779_M80896-62093": {
-    "title": "17206 Highway B, Wheatland, MO 65779",
-    "price": "$299,000",
-    "state": "MO",
-    "status": "Active",
-    "specs": "3 bd | 3.5 ba | 1,784 sqft | 130,680 sqft lot | Built 2009 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/17206-Highway-B_Wheatland_MO_65779_M80896-62093",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 130680,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/10058-County-Road-8590_West-Plains_MO_65775_M80878-12647": {
-    "title": "10058 County Road 8590, West Plains, MO 65775",
-    "price": "$299,000",
-    "state": "MO",
-    "status": "Active",
-    "specs": "3 bd | 3.0 ba | 2,296 sqft | 113,256 sqft lot | Built 1994 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/10058-County-Road-8590_West-Plains_MO_65775_M80878-12647",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 113256,
-    "date_added": "2026-12-16"
-  },
-  "https://www.realtor.com/realestateandhomes-detail/14377-Daisy-Dr_Plato_MO_65552_M71843-29614": {
-    "title": "14377 Daisy Dr, Plato, MO 65552",
-    "price": "$265,000",
-    "state": "MO",
-    "status": "Active",
-    "specs": "5 bd | 3.0 ba | 2,100 sqft | 136,778 sqft lot | Built 2016 | 2 Garage",
-    "url": "https://www.realtor.com/realestateandhomes-detail/14377-Daisy-Dr_Plato_MO_65552_M71843-29614",
-    "fenced": false,
-    "gen": false,
-    "lot_sqft": 136778,
-    "date_added": "2026-12-16"
-  },
   "https://www.realtor.com/realestateandhomes-detail/8422-Old-Orchard-Ln_Dittmer_MO_63023_M74714-72110": {
     "title": "8422 Old Orchard Ln, Dittmer, MO 63023",
     "price": "$299,500",
@@ -863,6 +575,18 @@
     "lot_sqft": 107158,
     "date_added": "2026-12-16"
   },
+  "https://www.realtor.com/realestateandhomes-detail/5020-Highway-95_Mountain-Grove_MO_65711_M70773-54715": {
+    "title": "5020 MO 95, Mountain Grove, MO 65711",
+    "price": "$284,800",
+    "state": "MO",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 2,490 sqft | 93,218 sqft lot | Built 1998 | 7 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/5020-Highway-95_Mountain-Grove_MO_65711_M70773-54715",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 93218,
+    "date_added": "2026-12-16"
+  },
   "https://www.realtor.com/realestateandhomes-detail/15540-N-St_Ava_MO_65608_M98581-22718": {
     "title": "15540 N State Highway 5, Ava, MO 65608",
     "price": "$274,550",
@@ -873,6 +597,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 422532,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/15006-US-Highway-54_Weaubleau_MO_65774_M97950-15090": {
+    "title": "15006U S 54 Hwy, Weaubleau, MO 65774",
+    "price": "$298,000",
+    "state": "MO",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 1,830 sqft | 239,580 sqft lot | Built 2021 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/15006-US-Highway-54_Weaubleau_MO_65774_M97950-15090",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 239580,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/67-Broadview-Dr_Marshfield_MO_65706_M81761-30485": {
@@ -897,6 +633,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 47045,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/16301-Early-Ln_Lebanon_MO_65536_M70682-28411": {
+    "title": "16301 Early Ln, Lebanon, MO 65536",
+    "price": "$295,000",
+    "state": "MO",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 1,800 sqft | 132,422 sqft lot | Built 1998 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/16301-Early-Ln_Lebanon_MO_65536_M70682-28411",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 132422,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/9468-State-Highway-19_Winona_MO_65588_M88230-71768": {
@@ -959,6 +707,18 @@
     "lot_sqft": 104544,
     "date_added": "2026-12-16"
   },
+  "https://www.realtor.com/realestateandhomes-detail/4097-State-Highway-K_Seymour_MO_65746_M70344-98881": {
+    "title": "4097 State Highway K, Seymour, MO 65746",
+    "price": "$269,900",
+    "state": "MO",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 1,751 sqft | 148,975 sqft lot | Built 2001 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/4097-State-Highway-K_Seymour_MO_65746_M70344-98881",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 148975,
+    "date_added": "2026-12-16"
+  },
   "https://www.realtor.com/realestateandhomes-detail/19455-County-Road-5430_Rolla_MO_65401_M78441-01482": {
     "title": "19455 County Road 5430, Rolla, MO 65401",
     "price": "$225,000",
@@ -969,6 +729,42 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 131551,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/13786-Sunflower-Ln_Plato_MO_65552_M85032-27234": {
+    "title": "13786 Sunflower Ln, Plato, MO 65552",
+    "price": "$225,000",
+    "state": "MO",
+    "status": "Active",
+    "specs": "4 bd | 2.0 ba | 2,060 sqft | 43,560 sqft lot | Built 1997 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/13786-Sunflower-Ln_Plato_MO_65552_M85032-27234",
+    "fenced": true,
+    "gen": false,
+    "lot_sqft": 43560,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/377-Great-Oaks-Dr_Camdenton_MO_65020_M99342-31972": {
+    "title": "377 Great Oaks Dr, Camdenton, MO 65020",
+    "price": "$265,000",
+    "state": "MO",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 1,984 sqft | 217,800 sqft lot | Built 2003 | 6 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/377-Great-Oaks-Dr_Camdenton_MO_65020_M99342-31972",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 217800,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/1940-Payton-Place-Dr_Van-Buren_MO_63965_M98101-26686": {
+    "title": "1940 Payton Place Dr, Van Buren, MO 63965",
+    "price": "$279,900",
+    "state": "MO",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 2,016 sqft | 130,680 sqft lot | Built 2026 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/1940-Payton-Place-Dr_Van-Buren_MO_63965_M98101-26686",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 130680,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/13390-Slabtown-Rd_Plato_MO_65552_M94447-44254": {
@@ -1007,6 +803,18 @@
     "lot_sqft": 43560,
     "date_added": "2026-12-16"
   },
+  "https://www.realtor.com/realestateandhomes-detail/24670-Raleigh-Rd_Waynesville_MO_65583_M78371-26086": {
+    "title": "24670 Raleigh Rd, Waynesville, MO 65583",
+    "price": "$300,000",
+    "state": "MO",
+    "status": "Active",
+    "specs": "4 bd | 3.0 ba | 2,455 sqft | 104,544 sqft lot | Built 2011 | 3 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/24670-Raleigh-Rd_Waynesville_MO_65583_M78371-26086",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 104544,
+    "date_added": "2026-12-16"
+  },
   "https://www.realtor.com/realestateandhomes-detail/17435-Lori_Saint-Robert_MO_65584_M78143-67968": {
     "title": "17435 Lori Dr, Saint Robert, MO 65584",
     "price": "$269,000",
@@ -1043,6 +851,42 @@
     "lot_sqft": 119354,
     "date_added": "2026-12-16"
   },
+  "https://www.realtor.com/realestateandhomes-detail/1938-Halifax-Rd_Holts-Summit_MO_65043_M72922-53924": {
+    "title": "1938 Halifax Rd, Holts Summit, MO 65043",
+    "price": "$299,900",
+    "state": "MO",
+    "status": "Active",
+    "specs": "4 bd | 3.0 ba | 1,829 sqft | 52,272 sqft lot | Built 1994 | 4 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/1938-Halifax-Rd_Holts-Summit_MO_65043_M72922-53924",
+    "fenced": true,
+    "gen": false,
+    "lot_sqft": 52272,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/95-Luke-Morgan-Ln_East-Prairie_MO_63845_M80892-14810": {
+    "title": "95 Luke Morgan Ln, East Prairie, MO 63845",
+    "price": "$239,000",
+    "state": "MO",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 1,806 sqft | 43,996 sqft lot | Built 2004 | 10 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/95-Luke-Morgan-Ln_East-Prairie_MO_63845_M80892-14810",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 43996,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/917-Highway-FF_Salem_MO_65560_M84964-37555": {
+    "title": "917 Highway FF, Salem, MO 65560",
+    "price": "$320,000",
+    "state": "MO",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 1,662 sqft | 143,312 sqft lot | Built 2011 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/917-Highway-FF_Salem_MO_65560_M84964-37555",
+    "fenced": true,
+    "gen": false,
+    "lot_sqft": 143312,
+    "date_added": "2026-12-16"
+  },
   "https://www.realtor.com/realestateandhomes-detail/506-S-Washington-St_Maysville_MO_64469_M78833-68413": {
     "title": "506 S Washington St, Maysville, MO 64469",
     "price": "$265,000",
@@ -1053,6 +897,18 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 68825,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/7571-E-Hartman-Rd_Hartsburg_MO_65039_M94883-70670": {
+    "title": "7571 E Hartman Rd, Hartsburg, MO 65039",
+    "price": "$299,900",
+    "state": "MO",
+    "status": "Active",
+    "specs": "3 bd | 3.0 ba | 2,291 sqft | 217,800 sqft lot | Built 2002 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/7571-E-Hartman-Rd_Hartsburg_MO_65039_M94883-70670",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 217800,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/20266-Hyatt-Ln_Saint-Robert_MO_65584_M89190-93876": {
@@ -1067,6 +923,18 @@
     "lot_sqft": 50094,
     "date_added": "2026-12-16"
   },
+  "https://www.realtor.com/realestateandhomes-detail/1729-Shady-Ln_Holts-Summit_MO_65043_M72893-84446": {
+    "title": "1729 Shady Ln, Holts Summit, MO 65043",
+    "price": "$276,000",
+    "state": "MO",
+    "status": "Active",
+    "specs": "3 bd | 2.5 ba | 1,816 sqft | 59,242 sqft lot | Built 1996 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/1729-Shady-Ln_Holts-Summit_MO_65043_M72893-84446",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 59242,
+    "date_added": "2026-12-16"
+  },
   "https://www.realtor.com/realestateandhomes-detail/20230-Harlequin-Ln_Dixon_MO_65459_M87446-59611": {
     "title": "20230 Harlequin Ln, Dixon, MO 65459",
     "price": "$260,000",
@@ -1079,6 +947,18 @@
     "lot_sqft": 50094,
     "date_added": "2026-12-16"
   },
+  "https://www.realtor.com/realestateandhomes-detail/12632-Dogwood-Rd_Carthage_MO_64836_M77690-97491": {
+    "title": "12632 Dogwood Rd, Carthage, MO 64836",
+    "price": "$299,900",
+    "state": "MO",
+    "status": "Active",
+    "specs": "4 bd | 3.0 ba | 2,208 sqft | 101,059 sqft lot | Built 1993 | 3 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/12632-Dogwood-Rd_Carthage_MO_64836_M77690-97491",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 101059,
+    "date_added": "2026-12-16"
+  },
   "https://www.realtor.com/realestateandhomes-detail/37-Wayne-353B_Piedmont_MO_63957_M93802-91090": {
     "title": "37 Wayne 353B, Piedmont, MO 63957",
     "price": "$225,000",
@@ -1089,6 +969,42 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 47916,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/20212-Highway-36_Laclede_MO_64651_M76267-55133": {
+    "title": "20212 Highway 36, Laclede, MO 64651",
+    "price": "$199,900",
+    "state": "MO",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 1,960 sqft | 62,726 sqft lot | Built 1996 | 4 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/20212-Highway-36_Laclede_MO_64651_M76267-55133",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 62726,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/26572-5-Hwy_Milan_MO_63556_M95046-80046": {
+    "title": "26572 5 Hwy, Milan, MO 63556",
+    "price": "$320,000",
+    "state": "MO",
+    "status": "Active",
+    "specs": "4 bd | 3.0 ba | 4,112 sqft | 265,716 sqft lot | Built 2000 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/26572-5-Hwy_Milan_MO_63556_M95046-80046",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 265716,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/2908-S-Day-Rd_Joplin_MO_64804_M75073-67038": {
+    "title": "2908 S Day Rd, Joplin, MO 64804",
+    "price": "$299,000",
+    "state": "MO",
+    "status": "Active",
+    "specs": "4 bd | 3.0 ba | 2,241 sqft | 43,560 sqft lot | Built 1995 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/2908-S-Day-Rd_Joplin_MO_64804_M75073-67038",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 43560,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/610-Kimberly-Creek-Rd_Rockaway-Beach_MO_65740_M74906-64619": {
@@ -1127,6 +1043,54 @@
     "lot_sqft": 43560,
     "date_added": "2026-12-16"
   },
+  "https://www.realtor.com/realestateandhomes-detail/890-SE-1021-Rd_Deepwater_MO_64740_M82552-23212": {
+    "title": "890 SE 1021 Rd, Deepwater, MO 64740",
+    "price": "$125,000",
+    "state": "MO",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 2,139 sqft | 60,984 sqft lot | Built 2002 | 3 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/890-SE-1021-Rd_Deepwater_MO_64740_M82552-23212",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 60984,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/977-SE-87-Rd_Deepwater_MO_64740_M84600-66701": {
+    "title": "977 SE 87P Rd, Deepwater, MO 64740",
+    "price": "$294,900",
+    "state": "MO",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 1,654 sqft | 217,800 sqft lot | Built 1996 | 7 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/977-SE-87-Rd_Deepwater_MO_64740_M84600-66701",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 217800,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/26217-Silver-Ln_Waynesville_MO_65583_M74095-46293": {
+    "title": "26217 Silver Ln, Waynesville, MO 65583",
+    "price": "$299,900",
+    "state": "MO",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 1,710 sqft | 229,561 sqft lot | Built 1990 | 4 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/26217-Silver-Ln_Waynesville_MO_65583_M74095-46293",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 229561,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/10780-Austin-Ln_Plato_MO_65552_M78998-12448": {
+    "title": "10780 Austin Ln, Plato, MO 65552",
+    "price": "$245,000",
+    "state": "MO",
+    "status": "Active",
+    "specs": "4 bd | 3.0 ba | 3,072 sqft | 56,628 sqft lot | Built 2005 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/10780-Austin-Ln_Plato_MO_65552_M78998-12448",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 56628,
+    "date_added": "2026-12-16"
+  },
   "https://www.realtor.com/realestateandhomes-detail/10135-County-Road-8010_West-Plains_MO_65775_M93980-20708": {
     "title": "10135 County Road 8010, West Plains, MO 65775",
     "price": "$319,900",
@@ -1137,6 +1101,42 @@
     "fenced": false,
     "gen": false,
     "lot_sqft": 108900,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/231-Harold-Dr_Clarksville_TN_37040_M78597-72164": {
+    "title": "231 Harold Dr, Clarksville, TN 37040",
+    "price": "$271,500",
+    "state": "TN",
+    "status": "Active",
+    "specs": "5 bd | 3.0 ba | 2,239 sqft | 50,094 sqft lot | Built 2005 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/231-Harold-Dr_Clarksville_TN_37040_M78597-72164",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 50094,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/1454-McClardy-Rd_Clarksville_TN_37042_M77035-54036": {
+    "title": "1454 McClardy Rd, Clarksville, TN 37042",
+    "price": "$309,990",
+    "state": "TN",
+    "status": "Active",
+    "specs": "3 bd | 3.0 ba | 1,903 sqft | 65,340 sqft lot | Built 1994 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/1454-McClardy-Rd_Clarksville_TN_37042_M77035-54036",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 65340,
+    "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/2897-Sharpie-Dr_Clarksville_TN_37040_M75129-13366": {
+    "title": "2897 Sharpie Dr, Clarksville, TN 37040",
+    "price": "$299,900",
+    "state": "TN",
+    "status": "Active",
+    "specs": "3 bd | 3.0 ba | 1,870 sqft | 45,738 sqft lot | Built 2009 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/2897-Sharpie-Dr_Clarksville_TN_37040_M75129-13366",
+    "fenced": false,
+    "gen": false,
+    "lot_sqft": 45738,
     "date_added": "2026-12-16"
   },
   "https://www.realtor.com/realestateandhomes-detail/8203-Twin-Springs-Rd_Knoxville_TN_37920_M82736-18862": {
