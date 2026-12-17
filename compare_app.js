@@ -1,4 +1,4 @@
-﻿const SYNC_BIN = '6b1e2c8d9ae09061bbaaee85';
+const SYNC_BIN = '6b1e2c8d9ae09061bbaaee85';
 const SYNC_KEY = '$2a$10$1PGjX5QqpkGaoenRtcW5huzMz8ovFXSJuGbn60NNlK4FV52BzhL/e';
 const SYNC_API = 'https://api.jsonbin.io/v3/b/';
 const RATE = 6.875;
@@ -155,6 +155,7 @@ function renderTable(){
     return '<tr><td><strong>#' + (idx + 1) + '</strong></td><td><a class="addr" href="' + r.url + '" target="_blank">' + r.title + '</a>' + genBadge + vaLine + '</td><td><strong>' + fmt(r.price) + '</strong><br><span style="font-size:12px;color:#4ade80;font-weight:600;">' + sqftLine + '</span></td><td><strong>' + fmt(r.total) + '/mo</strong><br><span style="font-size:12px;color:#94a3b8;">P&amp;I ' + fmt(r.pi) + ' + Ins ' + fmt(r.ins) + ' (' + r.st + ')</span></td><td><strong>Start Escrow (1%): ' + fmt(r.price * 0.01) + '</strong><br><span style="font-size:12px;color:#4ade80;font-weight:600;">At Closing: $0 Due (+' + fmt(r.price * 0.01) + ' Refund)</span><br><span style="font-size:11px;color:#94a3b8;">Seller Credit: ' + fmt(r.price * 0.0325) + ' (4% max: ' + fmt(r.price * 0.04) + ')</span></td><td>' + badge + '</td><td class="links">' + btns + '</td></tr>';
   }).join('');
 }
+
 function copyBox(id, btn){
   const el = document.getElementById(id); if (!el) return; el.select();
   try { document.execCommand('copy'); } catch(e) {}
@@ -175,10 +176,10 @@ function openUtilities(url){
     else if (t.includes('chattanooga') || t.includes('cleveland') || t.includes('hixson') || t.includes('ooltewah')) u = { elec: 'EPB Energy (423-648-1372) or Cleveland Utilities', gas: 'Chattanooga Gas (866-643-4168)', water: 'TN American Water (866-736-6420)', isp: 'EPB Fiber (1G-25G) or AT&T Fiber' };
     else if (t.includes('clarksville')) u = { elec: 'CDE Lightband (931-648-8151) or CEMC', gas: 'Clarksville Gas & Water (931-645-7400)', water: 'Clarksville Gas & Water (931-645-7400)', isp: 'CDE Lightband Fiber (1G+) or AT&T Fiber' };
     else u = { elec: 'Nashville Electric (615-736-6900) or MTEMC', gas: 'Piedmont Natural Gas (800-752-7504)', water: 'Metro Water (615-862-4600) or City Water', isp: 'AT&T Fiber (1G-5G), Google Fiber, or Xfinity' };
-  } else if (r.st === 'TX') { u = { elec: 'Deregulated Electric — compare plans at PowerToChoose.org (or CPS/Austin Energy)', gas: 'Atmos Energy (888-286-6700) or CenterPoint', water: 'Municipal City Water/Sewer/Trash (or MUD)', isp: 'AT&T Fiber, Frontier Fiber, Google Fiber, or Spectrum' }; }
-  else { u = { elec: 'City Utilities of Springfield (417-863-9000), Liberty (800-206-2300), or Evergy', gas: 'Spire Missouri (800-582-1234)', water: 'Municipal City Water/Sewer/Trash', isp: 'Quantum/Brightspeed Fiber (1G+) or Mediacom Xtream' }; }
+  } else if (r.st === 'TX') { u = { elec: 'Deregulated Electric - PowerToChoose.org', gas: 'Atmos Energy (888-286-6700) or CenterPoint', water: 'Municipal City Water/Sewer/Trash', isp: 'AT&T Fiber, Frontier Fiber, Google Fiber, or Spectrum' }; }
+  else { u = { elec: 'City Utilities of Springfield (417-863-9000) or Evergy', gas: 'Spire Missouri (800-582-1234)', water: 'Municipal City Water/Sewer/Trash', isp: 'Quantum/Brightspeed Fiber (1G+) or Mediacom Xtream' }; }
   const qSearch = 'https://google.com' + encodeURIComponent(r.title + ' electric water utility providers');
-  const fccUrl = 'https://broadbandmap.fcc.gov/location-summary/fixed?address=' + encodeURIComponent(r.title);
+  const fccUrl = 'https://fcc.gov' + encodeURIComponent(r.title);
   document.getElementById('utTitle').innerText = 'Utilities & 1G+ Internet: ' + r.title;
   document.getElementById('utSub').innerText = 'Schedule service start dates 5-7 business days before closing.';
   document.getElementById('utGrid').innerHTML = '<div class="util-card"><strong>&#9889; Electric</strong>' + u.elec + '</div><div class="util-card"><strong>&#128293; Gas / Propane</strong>' + u.gas + '</div><div class="util-card"><strong>&#128167; Water / Trash</strong>' + u.water + '</div><div class="util-card"><strong>&#127760; 1G+ Internet</strong>' + u.isp + '</div>';
@@ -186,7 +187,6 @@ function openUtilities(url){
   document.getElementById('utLinks').innerHTML = '<a href="' + fccUrl + '" target="_blank" style="background:#15803d;color:#fff;border-color:#16a34a;">Verify Exact 1G+ Speed on FCC Map</a><a href="' + qSearch + '" target="_blank">Search Local City Utilities</a>' + (r.st === 'TX' ? '<a href="https://powertochoose.org" target="_blank">Compare TX Electric Rates</a>' : '');
   document.getElementById('utilModal').style.display = 'flex';
 }
-
 function openFlightCheck(url){
   const r = cachedRows.find(x => x.url === url); if (!r) return;
   const t = r.title.toLowerCase();
@@ -195,21 +195,20 @@ function openFlightCheck(url){
   else if (t.includes('tucson') || t.includes('vail') || t.includes('sahuarita') || t.includes('green valley') || t.includes('marana') || t.includes('oro valley')) ap = { p: 'TUS', pN: 'Tucson International (TUS)', d: '~15-40 min drive from TUS', b: 'PHX', bN: 'Phoenix (PHX)' };
   else if (t.includes('flagstaff') || t.includes('sedona')) ap = { p: 'FLG', pN: 'Flagstaff Pulliam (FLG)', d: '~15-45 min drive from FLG', b: 'PHX', bN: 'Phoenix (PHX)' };
   else if (t.includes('lake havasu') || t.includes('bullhead')) ap = { p: 'LAS', pN: 'Las Vegas Harry Reid (LAS)', d: '~2 hr drive from LAS', b: 'PHX', bN: 'Phoenix (PHX)' };
-  const gf1 = 'https://www.google.com/travel/flights?q=' + encodeURIComponent('Flights from MEM to ' + ap.p + ' for 2 adults');
-  const gf2 = 'https://www.google.com/travel/flights?q=' + encodeURIComponent('Flights from MEM to ' + ap.b + ' for 2 adults');
-  document.getElementById('flTitle').innerText = 'Fly MEM to ' + ap.p + ' — ' + r.title;
+  const gf1 = 'https://google.com' + encodeURIComponent('Flights from MEM to ' + ap.p + ' for 2 adults');
+  const gf2 = 'https://google.com' + encodeURIComponent('Flights from MEM to ' + ap.b + ' for 2 adults');
+  document.getElementById('flTitle').innerText = 'Fly MEM to ' + ap.p + ' - ' + r.title;
   document.getElementById('flSub').innerText = 'Departure: Memphis International (MEM) (~2 hr drive from Tiptonville, TN)';
   document.getElementById('flDetails').innerHTML = '<strong>Best Airport:</strong> ' + ap.pN + '<br><strong>Drive to Property:</strong> ' + ap.d + '<br><strong>Alternate Hub:</strong> ' + ap.bN;
-  document.getElementById('flLinks').innerHTML = '<a href="' + gf1 + '" target="_blank" style="background:#1d4ed8;color:#fff;border-color:#2563eb;">Google Flights: MEM &rarr; ' + ap.p + '</a><a href="' + gf2 + '" target="_blank">Alternate: MEM &rarr; ' + ap.b + '</a><a href="https://www.kayak.com/cars/' + ap.p + '" target="_blank">Rental Cars at ' + ap.p + '</a>';
+  document.getElementById('flLinks').innerHTML = '<a href="' + gf1 + '" target="_blank" style="background:#1d4ed8;color:#fff;border-color:#2563eb;">Google Flights: MEM -> ' + ap.p + '</a><a href="' + gf2 + '" target="_blank">Alternate: MEM -> ' + ap.b + '</a><a href="https://kayak.com' + ap.p + '" target="_blank">Rental Cars at ' + ap.p + '</a>';
   document.getElementById('flightModal').style.display = 'flex';
 }
-
 function openMoveQuote(url){
   const r = cachedRows.find(x => x.url === url); if (!r) return;
   const est = r.st === 'TN' ? '$4,500 - $7,500' : (r.st === 'AZ' ? '$8,500 - $13,500' : '$6,000 - $9,800');
   document.getElementById('mvTitle').innerText = 'Full-Service Moving Quote: ' + r.title;
   document.getElementById('mvSub').innerText = 'From 212 Cherry St, Tiptonville, TN 38079 | Est. White-Glove Range: ' + est;
-  document.getElementById('moveDraft').value = ['Subject: Binding Not-to-Exceed Full-Service Moving Quote (38079 to ' + r.st + ')', '', 'Hello,', '', 'We are requesting a Binding Not-to-Exceed quote (with virtual video walkthrough) for a full-service white-glove move:', '', 'Origin: 212 Cherry St, Tiptonville, TN 38079', 'Destination: ' + r.title, 'Home Size: 1,650 - 2,400 sq ft (3+ Bed, 2+ Bath, 2-Car Garage)', '', 'Required Services:', '1. Full-home packing (all boxes, wrap, dish packs, mattress bags).', '2. Furniture disassembly & full loading at 212 Cherry St, Tiptonville, TN.', '3. Direct transport & room-by-room placement into marked rooms.', '4. Specialty Item: Vertical pellet BBQ smoker (cleaned/emptied).', '5. Medical Lifting Restriction: Strict 10-lb lifting limit - full white-glove pack, reassembly & room placement required.', '', 'Please include your USDOT/MC license number and virtual survey availability.', '', 'Thank you,', 'Sean'].join('\n');
+  document.getElementById('moveDraft').value = ['Subject: Binding Not-to-Exceed Full-Service Moving Quote (38079 to ' + r.st + ')', '', 'Origin: 212 Cherry St, Tiptonville, TN 38079', 'Destination: ' + r.title, 'Home Size: 1,650 - 2,400 sq ft (3+ Bed, 2+ Bath, 2-Car Garage)', 'Requirements: Full-home white-glove packing, disassembly/reassembly, room placement, vertical pellet smoker (cleaned/emptied), strict 10-lb medical lifting restriction.', '', 'Thank you,', 'Sean'].join('\n');
   document.getElementById('moveModal').style.display = 'flex';
 }
 function openOfferDraft(url){
@@ -217,13 +216,8 @@ function openOfferDraft(url){
   const closeEst = fmt(r.price * 0.0325), concMax = fmt(r.price * 0.04);
   document.getElementById('offTitle').innerText = 'Draft Offer: ' + r.title;
   document.getElementById('offSub').innerText = 'List Price: ' + fmt(r.price) + ' | Est. Payment: ' + fmt(r.total) + '/mo';
-  document.getElementById('agentDraft').value = ['Hi [Agent Name],', '', 'We are ready to submit a VA Zero-Down offer on:', 'Property: ' + r.title, 'Offer Price: ' + fmt(r.price) + ' (100% VA Financing,  Down)', 'Listing: ' + r.url, '', 'Please include:', '1. VA Amendatory / Escape Clause & VA Financing Contingency.', '2. Seller-paid closing costs (est. ' + closeEst + ') + up to ' + concMax + ' (4% VA max) in seller concessions.', '3. Seller-paid Termite (WDI) inspection & repairs.', '4. Confirmation of county road maintenance, water/sewer, and MLS floor plan.', '', 'Thanks,', 'Sean'].join('\n');
-  document.getElementById('vuDraft').value = ['Hi [Veterans United Loan Officer],', '', 'Please issue an updated Pre-Approval Letter and Loan Estimate for:', 'Property: ' + r.title, 'Price: ' + fmt(r.price) + ' | VA 30-Yr Fixed ( Down)', 'Status: 100% P&T Disabled Veteran ( VA Funding Fee &  ' + r.st + ' Property Tax)', 'Concessions: Seller-paid closing costs (est. ' + closeEst + ') + up to ' + concMax + ' (4% VA max).', '', 'Thank you,', 'Sean'].join('\n');
+  document.getElementById('agentDraft').value = ['Hi [Agent Name],', '', 'Ready to submit a VA Zero-Down offer on ' + r.title + ' at ' + fmt(r.price) + ' ($0 Down).', 'Include: VA Amendatory/Escape Clause, seller-paid closing (' + closeEst + ') + up to ' + concMax + ' (4% max) concessions, seller-paid Termite (WDI) inspection/repairs, county road & water/sewer confirmation.', '', 'Thanks,', 'Sean'].join('\n');
+  document.getElementById('vuDraft').value = ['Hi [Veterans United Loan Officer],', '', 'Please issue updated Pre-Approval & Loan Estimate for ' + r.title + ' at ' + fmt(r.price) + ' (VA 30-Yr Fixed, $0 Down, 100% P&T Exempt: $0 Funding Fee & $0 ' + r.st + ' Property Tax, up to ' + concMax + ' seller concessions).', '', 'Thank you,', 'Sean'].join('\n');
   document.getElementById('offerModal').style.display = 'flex';
 }
 window.addEventListener('DOMContentLoaded', loadComparison);
-
-
-
-
-
