@@ -110,7 +110,7 @@ def build_html(new_homes, still_active):
     fcc_url = f"https:{s}{s}broadbandmap.fcc.gov{s}home"
     html = [
         "<html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width, initial-scale=1'>",
-        "<title>VA Home Monitor — AZ, TN, TX & MO</title>",
+        "<title>Veterans VA House Hunter — AZ, TN, TX & MO</title>",
         "<style>body{font-family:'Segoe UI',sans-serif;max-width:1100px;margin:25px auto;padding:20px;background:#0f172a;color:#e2e8f0;}",
         "h2,h3{color:#93c5fd;margin-bottom:5px;} .sub{color:#94a3b8;margin-bottom:15px;}",
         ".tabs{display:flex;gap:8px;margin-bottom:20px;flex-wrap:wrap;}",
@@ -133,7 +133,7 @@ def build_html(new_homes, still_active):
         ".row.total{font-weight:700;font-size:16px;color:#93c5fd;border-top:2px solid #3b82f6;border-bottom:none;margin-top:6px;padding-top:10px;}",
         ".badge{background:#0f172a;color:#bfdbfe;padding:10px;border-radius:6px;font-size:13px;margin-top:14px;line-height:1.45;border:1px solid #334155;}",
         ".close-btn{margin-top:16px;width:100%;padding:10px;background:#2563eb;color:#fff;border:none;border-radius:6px;font-weight:600;cursor:pointer;}</style></head><body>",
-        f"<h2>VA Home Monitor: AZ, TN, TX &amp; MO (Veterans United 620) — {time.strftime('%B %d, %Y')}</h2>",
+        f"<h2>Veterans VA House Hunter: AZ, TN, TX &amp; MO (Veterans United 620) — {time.strftime('%B %d, %Y')}</h2>",
         f"<div class='sub'>Max Price: ${MAX_PRICE:,} ($0 Down / $0 100% Vet Tax / $0 HOA / 1990+) • 3+ Bed, 2+ Bath, 1,650+ SqFt, 2+ Garage • 1G+ Markets</div>",
         "<div class='tabs'>",
         "<button class='tab active' onclick=\"filterSt('ALL', this)\">All States</button>",
@@ -162,13 +162,13 @@ def build_html(new_homes, still_active):
             z_link = make_zillow_url(info['title'])
             r_link = make_realtor_url(info['title'])
             f_flag = "1" if info.get("fenced") else "0"
+            a_flag = '1' if info.get('lot_sqft', 0) >= 43560 or '1acre' in STATE_FILE else '0'
+            a_badge = " &bull; <strong style='color:#86efac;background:#14532d;padding:2px 7px;border-radius:4px;border:1px solid #22c55e;'>&#127794; 1+ Acre</strong>" if a_flag == '1' else ''
             g_flag = '1' if info.get('gen') else '0'
             g_badge = " &bull; <strong style='color:#34d399;background:#064e3b;padding:2px 7px;border-radius:4px;border:1px solid #10b981;'>&#9889; Whole-Home Generator</strong>" if info.get('gen') else ''
             f_badge = " • <strong style='color:#4ade80'>&#128021; Fenced Yard</strong>" if info.get("fenced") else ""
             html.append(
-                a_flag = '1' if info.get('lot_sqft', 0) >= 43560 or '1acre' in STATE_FILE else '0'
-            a_badge = " &bull; <strong style='color:#86efac;background:#14532d;padding:2px 7px;border-radius:4px;border:1px solid #22c55e;'>&#127794; 1+ Acre</strong>" if a_flag == '1' else ''
-            f"<div class='{card_cls}' data-state='{st}' data-fenced='{f_flag}' data-acre='{a_flag}' data-gen='{g_flag}' data-url='{url}' data-title='{safe_t}' data-price='{info['price']}'>"
+                f"<div class='{card_cls}' data-state='{st}' data-fenced='{f_flag}' data-acre='{a_flag}' data-gen='{g_flag}' data-url='{url}' data-title='{safe_t}' data-price='{info['price']}'>"
                 f"<div class='info'><a class='title' href='{url}' target='_blank'>{info['title']}</a>"
                 f"<div class='meta'><strong>{info['price']}</strong> • {info['specs']} • {sub_txt}{f_badge}{g_badge}{a_badge}{g_badge}{g_badge}</div></div>"
                 f"<div class='actions'><button type='button' class='btn-star' onclick='toggleStar(this)'>&#9734; Save</button><button type='button' class='btn-hide' onclick='hideCard(this)'>&#10005; Hide</button>"
@@ -295,6 +295,8 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
 
 
 

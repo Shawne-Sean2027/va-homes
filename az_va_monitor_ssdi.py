@@ -163,13 +163,13 @@ def build_html(new_homes, still_active):
             z_link = make_zillow_url(info['title'])
             r_link = make_realtor_url(info['title'])
             f_flag = "1" if info.get("fenced") else "0"
+            a_flag = '1' if info.get('lot_sqft', 0) >= 43560 or '1acre' in STATE_FILE else '0'
+            a_badge = " &bull; <strong style='color:#86efac;background:#14532d;padding:2px 7px;border-radius:4px;border:1px solid #22c55e;'>&#127794; 1+ Acre</strong>" if a_flag == '1' else ''
             g_flag = '1' if info.get('gen') else '0'
             g_badge = " &bull; <strong style='color:#34d399;background:#064e3b;padding:2px 7px;border-radius:4px;border:1px solid #10b981;'>&#9889; Whole-Home Generator</strong>" if info.get('gen') else ''
             f_badge = " • <strong style='color:#4ade80'>&#128021; Fenced Yard</strong>" if info.get("fenced") else ""
             html.append(
-                a_flag = '1' if info.get('lot_sqft', 0) >= 43560 or '1acre' in STATE_FILE else '0'
-            a_badge = " &bull; <strong style='color:#86efac;background:#14532d;padding:2px 7px;border-radius:4px;border:1px solid #22c55e;'>&#127794; 1+ Acre</strong>" if a_flag == '1' else ''
-            f"<div class='{card_cls}' data-state='{st}' data-fenced='{f_flag}' data-acre='{a_flag}' data-gen='{g_flag}' data-url='{url}' data-title='{safe_t}' data-price='{info['price']}'>"
+                f"<div class='{card_cls}' data-state='{st}' data-fenced='{f_flag}' data-acre='{a_flag}' data-gen='{g_flag}' data-url='{url}' data-title='{safe_t}' data-price='{info['price']}'>"
                 f"<div class='info'><a class='title' href='{url}' target='_blank'>{info['title']}</a>"
                 f"<div class='meta'><strong>{info['price']}</strong> • {info['specs']} • {sub_txt}{f_badge}{g_badge}{a_badge}{g_badge}{g_badge}</div></div>"
                 f"<div class='actions'><button type='button' class='btn-star' onclick='toggleStar(this)'>&#9734; Save</button><button type='button' class='btn-hide' onclick='hideCard(this)'>&#10005; Hide</button>"
@@ -296,6 +296,8 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
 
 
 
