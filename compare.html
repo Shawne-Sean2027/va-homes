@@ -1,173 +1,61 @@
 ﻿<!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VA Watchlist Cost Comparison</title>
+<title>Compare Watchlist Costs — VA Home Monitor</title>
 <style>
-  body { font-family: 'Segoe UI', sans-serif; max-width: 1150px; margin: 25px auto; padding: 20px; background: #0f172a; color: #e2e8f0; }
-  h2 { color: #93c5fd; margin-bottom: 4px; }
-  .sub { color: #94a3b8; font-size: 14px; margin-bottom: 18px; }
-  .top-bar { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px; }
-  .btn { padding: 9px 15px; border-radius: 6px; border: 1px solid #334155; background: #1e293b; color: #93c5fd; font-weight: 600; font-size: 13px; text-decoration: none; cursor: pointer; }
-  .btn.primary { background: #2563eb; color: #fff; border-color: #2563eb; } .btn.wait { background: #4c1d95; color: #ddd6fe; border-color: #7c3aed; } .btn.wait.active { background: #7c3aed; color: #fff; } .w-btn { padding: 5px 9px; border-radius: 5px; font-size: 12px; font-weight: 700; border: 1px solid #6d28d9; background: #2e1065; color: #ddd6fe; cursor: pointer; margin-right: 4px; } .w-btn.saved { background: #7c3aed; color: #fff; }
-  .summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-bottom: 22px; }
-  .stat { background: #1e293b; padding: 14px 16px; border-radius: 8px; border: 1px solid #334155; }
-  .stat-lbl { font-size: 12px; color: #94a3b8; text-transform: uppercase; }
-  .stat-val { font-size: 20px; font-weight: 700; color: #93c5fd; margin-top: 4px; }
-  table { width: 100%; border-collapse: collapse; background: #1e293b; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.35); }
-  th { background: #020617; color: #93c5fd; text-align: left; padding: 12px 14px; font-size: 13px; border-bottom: 2px solid #334155; }
-  td { padding: 12px 14px; border-bottom: 1px solid #334155; font-size: 14px; vertical-align: middle; }
-  tr:hover { background: #263349; }
-  a.addr { color: #93c5fd; font-weight: 600; text-decoration: none; }
-  a.addr:hover { text-decoration: underline; }
-  .pill { display: inline-block; padding: 4px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; }
-  .p1 { background: #064e3b; color: #6ee7b7; }
-  .p2 { background: #78350f; color: #fde68a; }
-  .p3 { background: #4c1d95; color: #ddd6fe; }
-  .p4 { background: #7f1d1d; color: #fecaca; }
-  .links a { display: inline-block; padding: 5px 9px; border-radius: 5px; font-size: 12px; font-weight: 600; color: #fff; text-decoration: none; margin-right: 4px; }
-  .lz { background: #0284c7; } .lr { background: #b91c1c; }
-.u-btn { padding: 5px 9px; border-radius: 5px; font-size: 12px; font-weight: 700; border: 1px solid #d97706; background: #451a03; color: #fde68a; cursor: pointer; margin-right: 4px; }
-  .u-btn:hover { background: #b45309; color: #fff; }
-  .util-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; margin: 12px 0; }
-  .util-card { background: #0f172a; border: 1px solid #334155; border-radius: 8px; padding: 12px; font-size: 13px; line-height: 1.5; }
-  .util-card strong { color: #93c5fd; display: block; margin-bottom: 3px; font-size: 13px; text-transform: uppercase; }
-.f-btn { padding: 5px 9px; border-radius: 5px; font-size: 12px; font-weight: 700; border: 1px solid #4f46e5; background: #312e81; color: #c7d2fe; cursor: pointer; margin-right: 4px; }
-  .f-btn:hover { background: #4338ca; color: #fff; }
-.o-btn { padding: 5px 9px; border-radius: 5px; font-size: 12px; font-weight: 700; border: 1px solid #059669; background: #064e3b; color: #6ee7b7; cursor: pointer; margin-right: 4px; }
-  .o-btn:hover { background: #047857; color: #fff; }
-  #offerModal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.8); z-index: 999; align-items: center; justify-content: center; padding: 16px; }
-  .offer-box { background: #1e293b; color: #e2e8f0; max-width: 680px; width: 100%; max-height: 90vh; overflow-y: auto; padding: 24px; border-radius: 12px; border: 1px solid #334155; box-shadow: 0 12px 30px rgba(0,0,0,0.6); }
-  .offer-box h3 { margin: 0 0 6px 0; color: #93c5fd; font-size: 18px; }
-  .offer-lbl { font-size: 12px; font-weight: 700; color: #94a3b8; text-transform: uppercase; margin: 14px 0 6px 0; display: flex; justify-content: space-between; align-items: center; }
-  textarea.draft { width: 100%; height: 155px; background: #0f172a; color: #e2e8f0; border: 1px solid #334155; border-radius: 6px; padding: 10px; font-family: 'Segoe UI', sans-serif; font-size: 13px; line-height: 1.45; box-sizing: border-box; resize: vertical; }
-  .copy-mini { background: #2563eb; color: #fff; border: none; padding: 5px 10px; border-radius: 5px; font-size: 12px; font-weight: 600; cursor: pointer; }
-  .close-offer { margin-top: 16px; width: 100%; padding: 10px; background: #334155; color: #fff; border: none; border-radius: 6px; font-weight: 600; cursor: pointer; }
-.m-btn { padding: 5px 9px; border-radius: 5px; font-size: 12px; font-weight: 700; border: 1px solid #0284c7; background: #0c4a6e; color: #bae6fd; cursor: pointer; margin-right: 4px; }
-  .u-btn { padding: 5px 9px; border-radius: 5px; font-size: 12px; font-weight: 700; border: 1px solid #d97706; background: #451a03; color: #fde68a; cursor: pointer; margin-right: 4px; }
-  .f-btn { padding: 5px 9px; border-radius: 5px; font-size: 12px; font-weight: 700; border: 1px solid #4f46e5; background: #312e81; color: #c7d2fe; cursor: pointer; margin-right: 4px; }
-  .carrier-links { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
-  .carrier-links a { background: #0f172a; color: #93c5fd; border: 1px solid #334155; padding: 6px 10px; border-radius: 6px; font-size: 12px; font-weight: 600; text-decoration: none; }
-  .util-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 10px; margin: 12px 0; }
-  .util-card { background: #0f172a; border: 1px solid #334155; border-radius: 8px; padding: 12px; font-size: 13px; line-height: 1.5; }
-  .util-card strong { color: #93c5fd; display: block; margin-bottom: 3px; font-size: 12px; text-transform: uppercase; }
+  body{font-family:system-ui,-apple-system,sans-serif;background:#0f172a;color:#f8fafc;margin:0;padding:18px;}
+  .wrap{max-width:1320px;margin:0 auto;}
+  h1{margin:0 0 6px 0;font-size:22px;color:#38bdf8;}
+  .sub{color:#94a3b8;font-size:13px;margin-bottom:14px;}
+  .bar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px;}
+  .btn{background:#1e293b;color:#f8fafc;border:1px solid #475569;padding:8px 14px;border-radius:8px;cursor:pointer;font-weight:600;font-size:13px;text-decoration:none;}
+  .btn.active{background:#b45309;border-color:#f59e0b;color:#fff;}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin-bottom:16px;}
+  .stat{background:#1e293b;border:1px solid #334155;border-radius:10px;padding:12px;}
+  .stat-lbl{font-size:11px;text-transform:uppercase;color:#94a3b8;font-weight:700;}
+  .stat-val{font-size:20px;font-weight:800;color:#4ade80;margin-top:4px;}
+  table{width:100%;border-collapse:collapse;background:#1e293b;border-radius:10px;overflow:hidden;font-size:13px;}
+  th{background:#020617;color:#93c5fd;text-align:left;padding:10px 12px;font-size:12px;text-transform:uppercase;}
+  td{padding:11px 12px;border-top:1px solid #334155;vertical-align:top;}
+  a.addr{color:#38bdf8;font-weight:700;text-decoration:none;font-size:14px;}
+  .pill{display:inline-block;padding:3px 8px;border-radius:999px;font-size:11px;font-weight:700;}
+  .p1{background:#065f46;color:#6ee7b7;} .p2{background:#1e3a8a;color:#93c5fd;} .p3{background:#78350f;color:#fde68a;} .p4{background:#7f1d1d;color:#fca5a5;}
+  .links{display:flex;flex-wrap:wrap;gap:5px;max-width:340px;}
+  .links a,.links button{background:#334155;color:#f8fafc;border:1px solid #475569;padding:5px 9px;border-radius:5px;font-size:12px;font-weight:600;text-decoration:none;cursor:pointer;}
+  .links a.lz{background:#1d4ed8;} .links button.lr{background:#b91c1c;} .links button.saved{background:#b45309;border-color:#f59e0b;}
+  .modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.8);z-index:999;align-items:center;justify-content:center;padding:16px;}
+  .modal-box{background:#1e293b;border:1px solid #475569;border-radius:12px;max-width:560px;width:100%;padding:20px;color:#f8fafc;}
+  textarea{width:100%;height:140px;background:#0f172a;color:#f8fafc;border:1px solid #475569;border-radius:8px;padding:10px;font-size:12.5px;margin:8px 0;box-sizing:border-box;}
+  .util-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0;}
+  .util-card{background:#0f172a;border:1px solid #334155;border-radius:8px;padding:10px;font-size:12.5px;}
+  .util-card strong{display:block;color:#38bdf8;margin-bottom:3px;}
+  .u-links{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0;}
+  .u-links a{background:#334155;color:#fff;padding:6px 10px;border-radius:6px;text-decoration:none;font-size:12px;font-weight:600;border:1px solid #475569;}
 </style>
 </head>
 <body>
-  <h2>VA Watchlist Cost Comparison (Ranked Lowest Monthly Payment First)</h2>
-  <div class="sub">Veterans United 620 FICO @ 6.875% &bull;  Down &bull;  VA 100% Vet Property Tax &bull;  HOA &bull; Seller-Paid Closing Costs</div>
-
-  <div class="top-bar">
-    <a class="btn primary" href="index.html">Back to Base List</a>
-    <a class="btn" href="acreage.html">1+ Acre List</a>
-    <a class="btn" href="nocar.html">No-Car List</a>
-    <a class="btn" href="ssdi.html">No-Car + SSDI List</a>
-    <button class="btn wait" id="waitTabBtn" onclick="toggleWaitFilter()">&#9203; Worth the Wait Only (0)</button><button class="btn" id="sortModeBtn" onclick="toggleSortMode()">Sort: Best Value ($/SqFt)</button><button class="btn" onclick="loadComparison()">Refresh Sync</button>
+<div class="wrap">
+  <h1>Compare Watchlist Costs &amp; Best Value Ranking</h1>
+  <div class="sub">Ranked Best Value ($/SqFt w/ +15% Whole-Home Generator Boost) &bull; VA 620 Zero-Down &bull; $0 Vet Tax &bull; Nearest VA Clinic</div>
+  <div class="bar">
+    <a class="btn" href="index.html">&larr; Back to Main List</a>
+    <button type="button" class="btn" id="sortModeBtn" onclick="toggleSortMode()">Sort: Best Value ($/SqFt)</button>
+    <button type="button" class="btn" id="waitTabBtn" onclick="toggleWaitFilter()">&#9203; Worth the Wait Only (0)</button>
   </div>
-
-  <div class="summary" id="summaryCards"></div>
-
+  <div class="stats" id="summaryCards"></div>
   <table>
-    <thead>
-      <tr>
-        <th>Rank</th>
-        <th>Property Address</th>
-        <th>List Price</th>
-        <th>Est. P&amp;I + Ins / Mo</th>
-        <th>Escrow Start &amp; Closing Refund</th>
-        <th>Budget Fit</th>
-        <th>Quick Links</th>
-      </tr>
-    </thead>
-    <tbody id="cmpBody">
-      <tr><td colspan="7" style="text-align:center;padding:24px;color:#94a3b8;">Loading your synced Watchlist homes...</td></tr>
-    </tbody>
+    <thead><tr><th>Rank</th><th>Property &amp; Nearest VA Clinic</th><th>Price &amp; $/SqFt</th><th>Est. Monthly</th><th>Escrow &amp; Closing</th><th>VU 620 Status</th><th>Action Tools</th></tr></thead>
+    <tbody id="cmpBody"><tr><td colspan="7" style="text-align:center;padding:24px;color:#94a3b8;">Loading your synced Watchlist homes...</td></tr></tbody>
   </table>
+</div>
 
-<div id="moveModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.8);z-index:999;align-items:center;justify-content:center;padding:16px;">
-    <div class="offer-box">
-      <h3 id="mvTitle">Full-Service Moving Quote</h3>
-      <div style="font-size:13px;color:#94a3b8;" id="mvSub"></div>
-      <div class="offer-lbl"><span>Quote Request (Full Pack + Load + Move + Unload)</span><button type="button" class="copy-mini" onclick="copyBox('moveDraft', this)">Copy Quote</button></div>
-      <textarea id="moveDraft" class="draft" style="height:190px;"></textarea>
-      <div class="carrier-links">
-        <a href="https://www.unitedvanlines.com/moving-quotes" target="_blank">United Van Lines</a>
-        <a href="https://www.mayflower.com/moving-quotes" target="_blank">Mayflower</a>
-        <a href="https://www.allied.com/moving-quotes" target="_blank">Allied Van Lines</a>
-        <a href="https://www.twomenandatruck.com/moving-quote" target="_blank">Two Men &amp; a Truck</a>
-        <a href="https://www.pods.com/get-a-quote" target="_blank">PODS</a>
-      </div>
-      <button type="button" class="close-offer" onclick="document.getElementById('moveModal').style.display='none'">Close</button>
-    </div>
-  </div>
+<div class="modal" id="offerModal"><div class="modal-box"><h3 id="offTitle" style="margin:0 0 4px 0;">Draft Offer</h3><div id="offSub" style="font-size:12px;color:#93c5fd;"></div><textarea id="agentDraft"></textarea><button type="button" class="btn" onclick="copyBox('agentDraft', this)">Copy Agent Offer Email</button><textarea id="vuDraft"></textarea><button type="button" class="btn" onclick="copyBox('vuDraft', this)">Copy Veterans United Request</button><button type="button" class="btn" style="float:right;background:#dc2626;" onclick="document.getElementById('offerModal').style.display='none'">Close</button></div></div>
+<div class="modal" id="moveModal"><div class="modal-box"><h3 id="mvTitle" style="margin:0 0 4px 0;">Moving Quote</h3><div id="mvSub" style="font-size:12px;color:#93c5fd;"></div><textarea id="moveDraft"></textarea><button type="button" class="btn" onclick="copyBox('moveDraft', this)">Copy Moving Quote Request</button><button type="button" class="btn" style="float:right;background:#dc2626;" onclick="document.getElementById('moveModal').style.display='none'">Close</button></div></div>
+<div class="modal" id="utilModal"><div class="modal-box"><h3 id="utTitle" style="margin:0 0 4px 0;">Utilities</h3><div id="utSub" style="font-size:12px;color:#93c5fd;"></div><div class="util-grid" id="utGrid"></div><div class="u-links" id="utLinks"></div><textarea id="utilDraft"></textarea><button type="button" class="btn" onclick="copyBox('utilDraft', this)">Copy Utility Inquiry</button><button type="button" class="btn" style="float:right;background:#dc2626;" onclick="document.getElementById('utilModal').style.display='none'">Close</button></div></div>
+<div class="modal" id="flightModal"><div class="modal-box"><h3 id="flTitle" style="margin:0 0 4px 0;">Flight Check</h3><div id="flSub" style="font-size:12px;color:#93c5fd;margin-bottom:10px;"></div><div id="flDetails" style="font-size:13px;line-height:1.6;margin-bottom:10px;"></div><div class="u-links" id="flLinks"></div><button type="button" class="btn" style="margin-top:10px;background:#dc2626;" onclick="document.getElementById('flightModal').style.display='none'">Close</button></div></div>
 
-  <div id="utilModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.8);z-index:999;align-items:center;justify-content:center;padding:16px;">
-    <div class="offer-box">
-      <h3 id="utTitle">Utilities &amp; 1G+ Internet</h3>
-      <div style="font-size:13px;color:#94a3b8;" id="utSub"></div>
-      <div class="util-grid" id="utGrid"></div>
-      <div class="offer-lbl"><span>Ask Seller for Exact Utility Sheet</span><button type="button" class="copy-mini" onclick="copyBox('utilDraft', this)">Copy Request</button></div>
-      <textarea id="utilDraft" class="draft" style="height:110px;"></textarea>
-      <div class="carrier-links" id="utLinks"></div>
-      <button type="button" class="close-offer" onclick="document.getElementById('utilModal').style.display='none'">Close</button>
-    </div>
-  </div>
-
-  <div id="flightModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.8);z-index:999;align-items:center;justify-content:center;padding:16px;">
-    <div class="offer-box">
-      <h3 id="flTitle">Flight Options from Memphis (MEM)</h3>
-      <div style="font-size:13px;color:#94a3b8;margin-bottom:10px;" id="flSub"></div>
-      <div id="flDetails" style="background:#0f172a;padding:14px;border-radius:8px;border:1px solid #334155;font-size:14px;line-height:1.55;margin-bottom:12px;"></div>
-      <div class="carrier-links" id="flLinks"></div>
-      <button type="button" class="close-offer" onclick="document.getElementById('flightModal').style.display='none'">Close</button>
-    </div>
-  </div>
-
-<div id="offerModal">
-    <div class="offer-box">
-      <h3 id="offTitle">VA Offer &amp; Veterans United Request</h3>
-      <div style="font-size:13px;color:#94a3b8;" id="offSub"></div>
-
-      <div class="offer-lbl">
-        <span>1. Send to Your Real Estate Agent (Offer Terms)</span>
-        <button type="button" class="copy-mini" onclick="copyBox('agentDraft', this)">Copy for Agent</button>
-      </div>
-      <textarea id="agentDraft" class="draft"></textarea>
-
-      <div class="offer-lbl">
-        <span>2. Send to Your Veterans United Loan Officer</span>
-        <button type="button" class="copy-mini" onclick="copyBox('vuDraft', this)">Copy for Veterans United</button>
-      </div>
-      <textarea id="vuDraft" class="draft"></textarea>
-
-      <button type="button" class="close-offer" onclick="document.getElementById('offerModal').style.display='none'">Close</button>
-    </div>
-  </div>
-
-<script src="compare_app.js?v=20"></script>
+<script src="compare_app.js?v=24"></script>
 </body>
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
