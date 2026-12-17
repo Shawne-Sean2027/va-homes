@@ -166,6 +166,8 @@ def build_html(new_homes, still_active):
             slpa_lvl, slpa_lbl = get_slpa_info(info['title'], st)
             p_mins, p_str, p_url = get_parents_drive(info['title'], st)
             va_name, va_dist = get_va_info, get_base_info(info['title'], st)
+            base_name, base_dist = get_base_info(info['title'], st)
+            base_badge = f" &bull; <strong style='color:#fde047;'>🎖️ {base_name} ({base_dist})</strong>"
             va_badge = f" &bull; <strong style='color:#67e8f9;'>🏥 {va_name} ({va_dist})</strong>"
             p_color = '#4ade80' if p_mins <= 90 else ('#fbbf24' if p_mins <= 270 else '#cbd5e1')
             p_badge = f" ? <a href='{p_url}' target='_blank' style='color:{p_color};text-decoration:none;font-weight:600;' title='Open route to 19118 Midland Dr, Shawnee KS'>?? {p_str} to Parents</a>"
