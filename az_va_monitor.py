@@ -236,7 +236,7 @@ def build_html(new_homes, still_active):
     """)
     js_block = """
         <script>
-const WL_KEY = 'va_watchlist'; window.addEventListener('DOMContentLoaded',()=>{let w=JSON.parse(localStorage.getItem(WL_KEY)||'[]');const live=new Set([...document.querySelectorAll('[data-id]')].map(e=>e.dataset.id));if(live.size){w=w.filter(id=>live.has(String(id)));localStorage.setItem(WL_KEY,JSON.stringify(w));}});
+const WL_KEY = 'va_watchlist';
 const VU_RATE = 6.875;
 const DTI_CAP = 2217;
 const DTI_OK = 'under your $2,217/mo (50% stretch) cap with your $475 car payment.';

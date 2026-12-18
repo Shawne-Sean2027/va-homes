@@ -172,7 +172,7 @@ async function pullCloudSync(){
     if (lastAction.startsWith('unstar:')) { delete rWL[lastAction.slice(7)]; lastAction = ''; }
     const mergedWL = Object.assign({}, rWL, lWL);
     const mergedHid = Object.assign({}, rHid, getHidden());
-    localStorage.setItem('va_watchlist', JSON.stringify(mergedWL));
+    window._syncTag = ' ✓'; localStorage.setItem('va_watchlist', JSON.stringify(mergedWL));
     localStorage.setItem('va_hidden', JSON.stringify(mergedHid));
     refreshWLUI();
     if (Object.keys(mergedWL).length > Object.keys(rWL).length || Object.keys(mergedHid).length > Object.keys(rHid).length) {
@@ -337,17 +337,3 @@ function initHomeBaseBar(){
   updateHomeBaseLinks();
 }
 window.addEventListener('DOMContentLoaded', initHomeBaseBar);
-
-window.addEventListener('DOMContentLoaded', async () => {
-  try {
-    const res = await fetch(SYNC_API + SYNC_BIN + '/latest', { headers: { 'X-Master-Key': SYNC_KEY, 'X-Bin-Meta': 'false' } });
-    if (!res.ok) return;
-    const data = await res.json();
-    const wl = Object.assign({}, getWL(), data.wl || {});
-    const hid = Object.assign({}, getHidden(), data.hid || {});
-    Object.keys(wl).forEach(u => {
-      if (hid[u] || /pending|contract|contingent|sold/i.test(JSON.stringify(wl[u]))) delete wl[u];
-    });
-    saveWL(wl); pushCloudSync();
-  } catch(e) {}
-});
