@@ -337,3 +337,21 @@ function initHomeBaseBar(){
   updateHomeBaseLinks();
 }
 window.addEventListener('DOMContentLoaded', initHomeBaseBar);
+async function forceSyncAllDevices(btn){
+  if (btn) btn.innerText = 'Syncing...';
+  await pullCloudSync();
+  await pushCloudSync();
+  await pullCloudSync();
+  if (btn) { btn.innerText = 'Synced ✓'; setTimeout(() => { btn.innerText = '🔄 Sync Devices'; }, 2500); }
+}
+window.addEventListener('DOMContentLoaded', () => {
+  const wlTab = document.getElementById('wlTab');
+  if (wlTab && !document.getElementById('btnForceSync')) {
+    const b = document.createElement('button');
+    b.id = 'btnForceSync'; b.type = 'button'; b.className = 'tab';
+    b.style.cssText = 'background:#1e3a8a;color:#93c5fd;border-color:#3b82f6;';
+    b.innerText = '🔄 Sync Devices';
+    b.onclick = () => forceSyncAllDevices(b);
+    wlTab.parentNode.insertBefore(b, wlTab.nextSibling);
+  }
+});
