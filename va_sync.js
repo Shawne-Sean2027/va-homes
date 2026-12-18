@@ -55,7 +55,7 @@ function toggleStar(btn){
   const wl = getWL();
   if (wl[url]) { delete wl[url]; lastAction = 'unstar:' + url; }
   else { wl[url] = { title: title, price: price, tier: getTierTag(), saved: new Date().toLocaleDateString() }; }
-  saveWL(wl);
+  saveWL(wl); pushCloudSync();
   pushCloudSync();
 }
 
@@ -63,7 +63,7 @@ function unstarByUrl(url){
   const wl = getWL();
   delete wl[url];
   lastAction = 'unstar:' + url;
-  saveWL(wl);
+  saveWL(wl); pushCloudSync();
   pushCloudSync();
 }
 
@@ -345,6 +345,6 @@ window.addEventListener('DOMContentLoaded', async () => {
     Object.keys(wl).forEach(u => {
       if (hid[u] || /pending|contract|contingent|sold/i.test(JSON.stringify(wl[u]))) delete wl[u];
     });
-    saveWL(wl);
+    saveWL(wl); pushCloudSync();
   } catch(e) {}
 });
