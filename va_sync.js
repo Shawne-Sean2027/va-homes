@@ -10,7 +10,7 @@
 })();
 const SYNC_BIN = '';
 const SYNC_KEY = '$2a$10$1PGjX5QqpkGaoenRtcW5huzMz8ovFXSJuGbn60NNlK4FV52BzhL/e';
-const SYNC_API = 'https://api.jsonbin.io/v3/b/';
+const SYNC_API = 'https://firebaseio.com';
 let currentFilter = 'ALL';
 let lastAction = '';
 
@@ -173,9 +173,9 @@ function refreshWLUI(){
 
 async function pullCloudSync(){
   try {
-    const res = await fetch(SYNC_API + SYNC_BIN + '/latest', { headers: { 'X-Master-Key': SYNC_KEY, 'X-Bin-Meta': 'false' } });
+    const res = await fetch(SYNC_API);
     if (!res.ok) return;
-    const data = await res.json();
+    const data = (await res.json()) || {};
     const rWL = data.wl || {};
     const rHid = data.hid || {};
     const lWL = getWL();
@@ -193,15 +193,15 @@ async function pullCloudSync(){
 
 async function pushCloudSync(){
   try {
-    const res = await fetch(SYNC_API + SYNC_BIN + '/latest', { headers: { 'X-Master-Key': SYNC_KEY, 'X-Bin-Meta': 'false' } });
-    const cur = res.ok ? await res.json() : { wl: {}, hid: {}, wait: {} };
+    const res = await fetch(SYNC_API);
+    const cur = (res.ok ? await res.json() : null) || { wl: {}, hid: {}, wait: {} };
     const rWL = cur.wl || {};
     if (lastAction.startsWith('unstar:')) { delete rWL[lastAction.slice(7)]; lastAction = ''; }
     const mergedWL = Object.assign({}, rWL, getWL());
     const mergedHid = Object.assign({}, cur.hid || {}, getHidden());
-    await fetch(SYNC_API + SYNC_BIN, {
+    await fetch(SYNC_API, {
       method: 'PUT',
-      headers: { 'Content-Type': 'application/json', 'X-Master-Key': SYNC_KEY },
+      headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ wl: mergedWL, hid: mergedHid, wait: cur.wait || {} })
     });
   } catch(e) {}
@@ -290,11 +290,11 @@ async function unhideAll(){
   localStorage.removeItem('va_hidden');
   refreshWLUI();
   try {
-    const res = await fetch(SYNC_API + SYNC_BIN + '/latest', { headers: { 'X-Master-Key': SYNC_KEY, 'X-Bin-Meta': 'false' } });
+    const res = await fetch(SYNC_API);
     const cur = res.ok ? await res.json() : { wl: {}, wait: {} };
-    await fetch(SYNC_API + SYNC_BIN, {
+    await fetch(SYNC_API, {
       method: 'PUT',
-      headers: { 'Content-Type': 'application/json', 'X-Master-Key': SYNC_KEY },
+      headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ wl: cur.wl || {}, hid: {}, wait: cur.wait || {} })
     });
   } catch(e) {}
