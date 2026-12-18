@@ -145,7 +145,7 @@ function refreshWLUI(){
         const zUrl = 'https://www.zillow.com/homes/' + slug + '_rb/';
         const card = document.createElement('div');
         card.className = 'card remote-wl-card';
-        card.dataset.title = t;
+        card.dataset.title = t; card.dataset.price = p;
         card.style.display = 'flex';
         card.innerHTML =
           '<div class="info"><a class="title" href="' + u + '" target="_blank">' + t + '</a>' +
@@ -153,7 +153,7 @@ function refreshWLUI(){
           '<div class="actions">' +
           '<button type="button" class="btn-star saved" onclick="unstarByUrl(\'' + u.replace(/'/g, "\\'") + '\')">&#9733; Saved</button>' +
           '<a class="btn-zillow" href="' + zUrl + '" target="_blank">Open on Zillow</a>' +
-          '<button type="button" class="btn-realtor" onclick="copyAndOpenRealtor(this)">Open on Realtor.com</button>' +
+          '<button type="button" class="btn-va" onclick="calcVU(this)">VU Payment</button>' +
           '</div>';
         if (tabsDiv && tabsDiv.parentNode) tabsDiv.parentNode.insertBefore(card, tabsDiv.nextSibling);
       }
