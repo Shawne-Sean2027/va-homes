@@ -207,7 +207,7 @@ async function pushCloudSync(){
   } catch(e) {}
 }
 
-window.addEventListener('DOMContentLoaded', () => { refreshWLUI(); pullCloudSync(); setInterval(pullCloudSync, 30000); });
+refreshWLUI(); pullCloudSync(); setInterval(pullCloudSync, 15000);
 function calcVU(btn){
   const c = btn ? btn.closest('.card') : document.querySelector('.card');
   if (!c) return;
