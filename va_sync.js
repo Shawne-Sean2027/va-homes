@@ -182,7 +182,7 @@ async function pullCloudSync(){
     if (lastAction.startsWith('unstar:')) { delete rWL[lastAction.slice(7)]; lastAction = ''; }
     const mergedWL = Object.assign({}, rWL, lWL);
     const mergedHid = Object.assign({}, rHid, getHidden());
-    window._syncTag = ' ✓'; localStorage.setItem('va_watchlist', JSON.stringify(mergedWL));
+    window._syncTag = ' ✓[' + Object.keys(mergedWL).length + ']'; localStorage.setItem('va_watchlist', JSON.stringify(mergedWL));
     localStorage.setItem('va_hidden', JSON.stringify(mergedHid));
     refreshWLUI();
     if (Object.keys(mergedWL).length > Object.keys(rWL).length || Object.keys(mergedHid).length > Object.keys(rHid).length) {
@@ -200,7 +200,7 @@ async function pushCloudSync(){
     const mergedWL = Object.assign({}, rWL, getWL());
     const mergedHid = Object.assign({}, cur.hid || {}, getHidden());
     await fetch(SYNC_API, {
-      method: 'PUT',
+      method: 'PATCH',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ wl: mergedWL, hid: mergedHid, wait: cur.wait || {} })
     });
@@ -293,7 +293,7 @@ async function unhideAll(){
     const res = await fetch(SYNC_API);
     const cur = (res.ok ? await res.json() : null) || { wl: {}, wait: {} };
     await fetch(SYNC_API, {
-      method: 'PUT',
+      method: 'PATCH',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ wl: cur.wl || {}, hid: {}, wait: cur.wait || {} })
     });
