@@ -1,4 +1,4 @@
-﻿const SYNC_BIN = '6b1e2c8d9ae09061bbaaee85';
+﻿const SYNC_BIN = '';
 const SYNC_KEY = '$2a$10$1PGjX5QqpkGaoenRtcW5huzMz8ovFXSJuGbn60NNlK4FV52BzhL/e';
 const SYNC_API = 'https://api.jsonbin.io/v3/b/';
 let currentFilter = 'ALL';
