@@ -30,7 +30,7 @@ function copyAndOpenRealtor(btn){
       ta.setSelectionRange(0, 99999);
       document.execCommand('copy');
       document.body.removeChild(ta);
-    } catch(e) {}
+    } catch(e) { window._syncTag = ' !' + (e.message||'err'); refreshWLUI(); }
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(addr).catch(() => {});
     }
@@ -188,7 +188,7 @@ async function pullCloudSync(){
     if (Object.keys(mergedWL).length > Object.keys(rWL).length || Object.keys(mergedHid).length > Object.keys(rHid).length) {
       pushCloudSync();
     }
-  } catch(e) {}
+  } catch(e) { window._syncTag = ' !' + (e.message||'err'); refreshWLUI(); }
 }
 
 async function pushCloudSync(){
@@ -204,7 +204,7 @@ async function pushCloudSync(){
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ wl: mergedWL, hid: mergedHid, wait: cur.wait || {} })
     });
-  } catch(e) {}
+  } catch(e) { window._syncTag = ' !' + (e.message||'err'); refreshWLUI(); }
 }
 
 refreshWLUI(); pullCloudSync(); setInterval(pullCloudSync, 15000);
@@ -278,7 +278,7 @@ function verifyISP(btn){
       ta.value = addr; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.left = '-9999px';
       document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0, 99999);
       document.execCommand('copy'); document.body.removeChild(ta);
-    } catch(e) {}
+    } catch(e) { window._syncTag = ' !' + (e.message||'err'); refreshWLUI(); }
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(addr).catch(() => {});
   }
   if (btn) { const orig = btn.innerText; btn.innerText = 'Checking FCC...'; setTimeout(() => { btn.innerText = orig; }, 2200); }
@@ -297,7 +297,7 @@ async function unhideAll(){
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ wl: cur.wl || {}, hid: {}, wait: cur.wait || {} })
     });
-  } catch(e) {}
+  } catch(e) { window._syncTag = ' !' + (e.message||'err'); refreshWLUI(); }
 }
 
 document.addEventListener('click', function(e){
