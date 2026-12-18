@@ -2056,5 +2056,26 @@
     "gen": false,
     "lot_sqft": 44431,
     "date_added": "2026-12-16"
+  },
+  "https://www.realtor.com/realestateandhomes-detail/6310-Mount-Vernon-Dr_Joplin_MO_64804_M92277-03344": {
+    "title": "6310 Mount Vernon Dr, Joplin, MO 64804",
+    "price": "$319,823",
+    "state": "MO",
+    "status": "Active",
+    "specs": "3 bd | 2.0 ba | 1,712 sqft | 104,544 sqft lot | Built 1995 | 2 Garage",
+    "url": "https://www.realtor.com/realestateandhomes-detail/6310-Mount-Vernon-Dr_Joplin_MO_64804_M92277-03344",
+    "fenced": false,
+    "story1": false,
+    "ada": false,
+    "rv": false,
+    "solar": false,
+    "pool": false,
+    "credit": false,
+    "casita": false,
+    "shop": false,
+    "bsmt": true,
+    "gen": false,
+    "lot_sqft": 104544,
+    "date_added": "2026-12-18"
   }
 }
