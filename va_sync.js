@@ -4,7 +4,7 @@
       const d = JSON.parse(decodeURIComponent(escape(atob(location.hash.slice(6)))));
       localStorage.setItem('va_watchlist', JSON.stringify(Object.assign({}, getWL(), d.wl||{})));
       localStorage.setItem('va_hidden', JSON.stringify(Object.assign({}, getHidden(), d.hid||{})));
-      history.replaceState(null,'',location.pathname+location.search);
+      history.replaceState(null,'',location.pathname+location.search); window.addEventListener('DOMContentLoaded', () => { refreshWLUI(); });
     }catch(e){}
   }
 })();
