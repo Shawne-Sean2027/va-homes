@@ -174,7 +174,7 @@ function refreshWLUI(){
 async function pullCloudSync(){
   try {
     const res = await fetch(SYNC_API);
-    if (!res.ok) return;
+    if (!res.ok) { window._syncTag = ' (' + res.status + ')'; refreshWLUI(); return; }
     const data = (await res.json()) || {};
     const rWL = data.wl || {};
     const rHid = data.hid || {};
