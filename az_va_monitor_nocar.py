@@ -1,4 +1,4 @@
-from slpa_jobs import get_slpa_info, get_parents_drive, get_va_info, get_base_info, get_school_info, get_kid_info
+﻿from slpa_jobs import get_slpa_info, get_parents_drive, get_va_info, get_base_info, get_school_info, get_kid_info
 import urllib.parse
 import csv, io, json, os, re, sys, time, urllib.parse, urllib.request, webbrowser
 
@@ -89,7 +89,7 @@ def fetch_region_csv(region_id, city_name="", st_code=""):
     real_id = resolve_region_id(city_name, st_code, region_id)
     s = chr(47)
     host = "https:" + s + s + ("w" * 3) + ".redfin.com"
-    url = f"{host}{s}stingray{s}api{s}gis-csv?al=1&num_beds={MIN_BEDS}&num_baths={MIN_BATHS}&min_price={MIN_PRICE}&max_price={MAX_PRICE}&uipt=1&hoa=0&gar=true&min_num_park=2&min_year_built=1990&min_sqft=1650&status=1&v=8&region_id={real_id}&region_type={4 if "Statewide" in city_name else 6}"
+    url = f"{host}{s}stingray{s}api{s}gis-csv?al=1&status=9&num_beds={MIN_BEDS}&num_baths={MIN_BATHS}&min_price={MIN_PRICE}&max_price={MAX_PRICE}&uipt=1&hoa=0&gar=true&min_num_park=2&min_year_built=1990&min_sqft=1650&status=1&v=8&region_id={real_id}&region_type={4 if "Statewide" in city_name else 6}"
     try:
         with urllib.request.urlopen(urllib.request.Request(url, headers=HEADERS), timeout=20) as resp:
             return resp.read().decode("utf-8", errors="ignore")
@@ -160,6 +160,7 @@ def build_html(new_homes, still_active):
             p_num = info.get("price_num") or int(re.sub(r'[^0-9]', '', info['price']) or 0)
             safe_t = info['title'].replace("'", "\\'")
             card_cls = "card" if label == "new" else "card old"
+            if any(x in str(info.get("status","")).lower() for x in ["pending","contract","contingent","sold"]): continue
             sub_txt = f"{info['status']} • $0 HOA" if label == "new" else f"First found: {info.get('date_added','')}"
             z_link = make_zillow_url(info['title'])
             r_link = make_realtor_url(info['title'])
