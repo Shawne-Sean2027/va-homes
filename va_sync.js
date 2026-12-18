@@ -145,7 +145,7 @@ function refreshWLUI(){
         const zUrl = 'https://www.zillow.com/homes/' + slug + '_rb/';
         const card = document.createElement('div');
         card.className = 'card remote-wl-card';
-        card.dataset.title = t; card.dataset.price = p;
+        card.dataset.title = t; card.dataset.price = p; card.dataset.price = p;
         card.style.display = 'flex';
         card.innerHTML =
           '<div class="info"><a class="title" href="' + u + '" target="_blank">' + t + '</a>' +
