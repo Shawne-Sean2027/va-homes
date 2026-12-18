@@ -365,3 +365,9 @@ window.addEventListener('DOMContentLoaded', () => {
     wlTab.parentNode.insertBefore(b, wlTab.nextSibling);
   }
 });
+setInterval(() => {
+  const t = document.getElementById('wlTab');
+  if (t && window._syncTag && !t.innerHTML.includes(window._syncTag)) {
+    t.innerHTML = t.innerHTML.replace(/\)\s*$/, ')' + window._syncTag);
+  }
+}, 500);
