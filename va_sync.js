@@ -175,6 +175,9 @@ async function pullCloudSync(){
     localStorage.setItem('va_watchlist', JSON.stringify(mergedWL));
     localStorage.setItem('va_hidden', JSON.stringify(mergedHid));
     refreshWLUI();
+    if (Object.keys(mergedWL).length > Object.keys(rWL).length || Object.keys(mergedHid).length > Object.keys(rHid).length) {
+      pushCloudSync();
+    }
   } catch(e) {}
 }
 
