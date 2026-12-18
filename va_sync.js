@@ -334,3 +334,17 @@ function initHomeBaseBar(){
   updateHomeBaseLinks();
 }
 window.addEventListener('DOMContentLoaded', initHomeBaseBar);
+
+window.addEventListener('DOMContentLoaded', async () => {
+  try {
+    const res = await fetch(SYNC_API + SYNC_BIN + '/latest', { headers: { 'X-Master-Key': SYNC_KEY, 'X-Bin-Meta': 'false' } });
+    if (!res.ok) return;
+    const data = await res.json();
+    const wl = Object.assign({}, getWL(), data.wl || {});
+    const hid = Object.assign({}, getHidden(), data.hid || {});
+    Object.keys(wl).forEach(u => {
+      if (hid[u] || /pending|contract|contingent|sold/i.test(JSON.stringify(wl[u]))) delete wl[u];
+    });
+    saveWL(wl);
+  } catch(e) {}
+});
