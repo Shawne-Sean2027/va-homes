@@ -10,7 +10,7 @@
 })();
 const SYNC_BIN = '';
 const SYNC_KEY = '$2a$10$1PGjX5QqpkGaoenRtcW5huzMz8ovFXSJuGbn60NNlK4FV52BzhL/e';
-const SYNC_API = 'https://firebaseio.com';
+const SYNC_API = 'https://base-to-home-sync-default-rtdbabout:sanitizedva_sync.json';
 let currentFilter = 'ALL';
 let lastAction = '';
 
