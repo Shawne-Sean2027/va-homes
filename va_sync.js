@@ -1,4 +1,7 @@
-﻿(function(){
+﻿const fbEnc = u => btoa(unescape(encodeURIComponent(u))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+const fbDec = k => { try { return decodeURIComponent(escape(atob(k.replace(/-/g,'+').replace(/_/g,'/')))); } catch(e){ return k; } };
+const mapKeys = (obj, fn) => { const out={}; Object.keys(obj||{}).forEach(k=>{ out[fn(k)]=obj[k]; }); return out; };
+(function(){
   if(location.hash.startsWith('#sync=')){
     try{
       const d = JSON.parse(decodeURIComponent(escape(atob(location.hash.slice(6)))));
@@ -176,8 +179,8 @@ async function pullCloudSync(){
     const res = await fetch(SYNC_API);
     if (!res.ok) { window._syncTag = ' (' + res.status + ')'; refreshWLUI(); return; }
     const data = (await res.json()) || {};
-    const rWL = data.wl || {};
-    const rHid = data.hid || {};
+    const rWL = mapKeys(data.wl, fbDec);
+    const rHid = mapKeys(data.hid, fbDec);
     const lWL = getWL();
     if (lastAction.startsWith('unstar:')) { delete rWL[lastAction.slice(7)]; lastAction = ''; }
     const mergedWL = Object.assign({}, rWL, lWL);
@@ -195,14 +198,14 @@ async function pushCloudSync(){
   try {
     const res = await fetch(SYNC_API);
     const cur = (res.ok ? await res.json() : null) || { wl: {}, hid: {}, wait: {} };
-    const rWL = cur.wl || {};
+    const rWL = mapKeys(cur.wl, fbDec);
     if (lastAction.startsWith('unstar:')) { delete rWL[lastAction.slice(7)]; lastAction = ''; }
     const mergedWL = Object.assign({}, rWL, getWL());
-    const mergedHid = Object.assign({}, cur.hid || {}, getHidden());
+    const mergedHid = Object.assign({}, mapKeys(cur.hid, fbDec), getHidden());
     await fetch(SYNC_API, {
       method: 'PATCH',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ wl: mergedWL, hid: mergedHid, wait: cur.wait || {} })
+      body: JSON.stringify({ wl: mapKeys(mergedWL, fbEnc), hid: mapKeys(mergedHid, fbEnc), wait: cur.wait || {} })
     });
   } catch(e) { window._syncTag = ' !' + (e.message||'err'); refreshWLUI(); }
 }
