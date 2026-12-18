@@ -1,4 +1,14 @@
-﻿const SYNC_BIN = '';
+﻿(function(){
+  if(location.hash.startsWith('#sync=')){
+    try{
+      const d = JSON.parse(decodeURIComponent(escape(atob(location.hash.slice(6)))));
+      localStorage.setItem('va_watchlist', JSON.stringify(Object.assign({}, getWL(), d.wl||{})));
+      localStorage.setItem('va_hidden', JSON.stringify(Object.assign({}, getHidden(), d.hid||{})));
+      history.replaceState(null,'',location.pathname+location.search);
+    }catch(e){}
+  }
+})();
+const SYNC_BIN = '6b1e2c8d9ae09061bbaaee85';
 const SYNC_KEY = '$2a$10$1PGjX5QqpkGaoenRtcW5huzMz8ovFXSJuGbn60NNlK4FV52BzhL/e';
 const SYNC_API = 'https://api.jsonbin.io/v3/b/';
 let currentFilter = 'ALL';
@@ -342,7 +352,7 @@ async function forceSyncAllDevices(btn){
   await pullCloudSync();
   await pushCloudSync();
   await pullCloudSync();
-  if (btn) { btn.innerText = 'Synced ✓'; setTimeout(() => { btn.innerText = '🔄 Sync Devices'; }, 2500); }
+  try{const enc=btoa(unescape(encodeURIComponent(JSON.stringify({wl:getWL(),hid:getHidden()}))));navigator.clipboard.writeText(location.origin+location.pathname+'#sync='+enc);}catch(e){} if (btn) { btn.innerText = 'Synced + Link Copied ✓'; setTimeout(() => { btn.innerText = '🔄 Sync Devices'; }, 2500); }
 }
 window.addEventListener('DOMContentLoaded', () => {
   const wlTab = document.getElementById('wlTab');
