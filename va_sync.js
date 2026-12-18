@@ -291,7 +291,7 @@ async function unhideAll(){
   refreshWLUI();
   try {
     const res = await fetch(SYNC_API);
-    const cur = res.ok ? await res.json() : { wl: {}, wait: {} };
+    const cur = (res.ok ? await res.json() : null) || { wl: {}, wait: {} };
     await fetch(SYNC_API, {
       method: 'PUT',
       headers: { 'Content-Type': 'application/json' },
